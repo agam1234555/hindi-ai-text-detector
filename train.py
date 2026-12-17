@@ -13,11 +13,13 @@ from pathlib import Path
 import joblib
 import numpy as np
 from sklearn.linear_model import LogisticRegression
-from sklearn.metrics import f1_score, roc_auc_score
+from joblib import Parallel, delayed
+from sklearn.metrics import confusion_matrix, f1_score, roc_auc_score
 
 from detector.attacks import Attacker
 from detector.model import (Detector, context_features, conformal_label, gate_features,
-                            make_vectorizer, mondrian_quantiles)
+                            make_vectorizer, mondrian_quantiles, prediction_set)
+from detector.noise import Noise
 from detector.text import normalize, split_sentences
 
 ATTACK_SETS = {
@@ -29,6 +31,40 @@ ATTACK_SETS = {
     "Misspelling": "Misspelling_Attacks",
     "Synonym swap": "Synonym_Swap_Attacks",
 }
+
+
+ALPHA = 0.01          # default error rate used in the app and the sentence-level table
+ALPHAS = [0.005, 0.01, 0.02, 0.03, 0.05, 0.1]
+
+
+def sigmoid(z):
+    return 1 / (1 + np.exp(-z))
+
+
+def generalization_run(train_path, test_paths, seed):
+    """Train a plain sentence classifier on one split and test on held-out domains / generators."""
+    rng = random.Random(seed)
+    docs = load(train_path)
+    rng.shuffle(docs)
+    n_val = len(docs) // 5
+    val, fit = docs[:n_val], docs[n_val:]
+    S, Y = sents(fit)
+    vec = make_vectorizer(100_000, 50_000)
+    clf = LogisticRegression(C=2.0, solver="liblinear", class_weight="balanced", max_iter=200)
+    clf.fit(vec.fit_transform([normalize(x) for x in S]), Y)
+
+    def score(ds):
+        return np.array([sigmoid(clf.decision_function(vec.transform([normalize(x) for x in split_sentences(t)]))).mean()
+                         for t, _, _ in ds])
+    _, thr = macro_f1_best(score(val), np.array([y for _, y, _ in val]))
+    out = {}
+    for name, tp in test_paths.items():
+        td = load(tp)
+        td = random.Random(seed).sample(td, min(1000, len(td)))
+        sc, y = score(td), np.array([d[1] for d in td])
+        out[name] = {"auroc": round(100 * roc_auc_score(y, sc), 2),
+                     "macro_f1": round(100 * f1_score(y, sc >= thr, average="macro"), 2)}
+    return out
 
 
 def load(path):
@@ -166,10 +202,15 @@ def main():
     det = Detector(vec, clf, tagger, gate, vocab, misspell_values, cal, doc_thr,
                    [S_all[i] for i in bank_idx], Y_all[bank_idx].astype(np.int8),
                    meta={"trained_on": "IndicDetect Hindi In_Distribution/Train.json (80%)",
-                         "seed": a.seed})
+                         "seed": a.seed, "default_alpha": ALPHA},
+                   baseline=base)
 
     # ---------------- evaluation on the official test files
-    results = {"doc_level": {}, "sentence_level": {}}
+    results = {"doc_level": {}, "sentence_level": {}, "ablation": {}, "coverage": {}, "unseen_attacks": {},
+               "generalization": {}, "unseen_generator": {}, "data": {}, "speed": {}}
+    results["data"] = {"train_docs": len(fit_docs), "val_docs": len(val_docs),
+                       "train_sentences_clean": len(S_clean), "train_sentences_with_attacks": len(S_all),
+                       "features": int(X_all.shape[1]), "evidence_bank": len(bank_idx)}
     test_sets = {"Clean (no attack)": task / "In_Distribution/Hindi/Test.json"}
     test_sets.update({k: task / "Adverisal_Attacks/Hindi" / v / "Test.json" for k, v in ATTACK_SETS.items()})
     for name, path in test_sets.items():
@@ -178,17 +219,29 @@ def main():
         docs = rs.sample(docs, min(a.eval_docs, len(docs)))
         y = np.array([d[1] for d in docs])
         b_scores, f_scores, f_pred, fired = [], [], [], 0
+        aug_scores = []
         for text, _, _ in docs:
             ss = split_sentences(text)
             lb = doc_logits(base, ss)
             b_scores.append(float((1 / (1 + np.exp(-lb))).mean()))
+            aug_scores.append(float(sigmoid(doc_logits(clf, ss)).mean()))
             sc = float(tag_doc(ss).mean())
             g = gate.predict_proba(gate_features(text, vocab, misspell_values)[None])[0, 1]
             regime = "edited" if g >= 0.5 else "clean"
             fired += regime == "edited"
             f_scores.append(sc)
             f_pred.append(sc >= doc_thr[regime])
-        b_scores, f_scores = np.array(b_scores), np.array(f_scores)
+        b_scores, f_scores, aug_scores = np.array(b_scores), np.array(f_scores), np.array(aug_scores)
+        mf = lambda pred: round(100 * f1_score(y, pred, average="macro"), 2)  # noqa: E731
+        results["ablation"][name] = {
+            "1. Baseline (clean training, 0.5)": mf(b_scores >= 0.5),
+            "2. + attack-aware training": mf(aug_scores >= 0.5),
+            "3. + context tagger": mf(f_scores >= 0.5),
+            "4. + tuned threshold (clean only)": mf(f_scores >= doc_thr["clean"]),
+            "5. + attack gate, per-regime thresholds (full)": mf(np.array(f_pred)),
+        }
+        if name == "Clean (no attack)":
+            results["confusion_clean"] = confusion_matrix(y, np.array(f_pred).astype(int)).tolist()
         results["doc_level"][name] = {
             "n_docs": len(docs),
             "baseline_auroc": round(100 * roc_auc_score(y, b_scores), 2),
@@ -202,18 +255,38 @@ def main():
     for name in ("Clean (no attack)", "Misspelling", "Synonym swap"):
         docs = load(test_sets[name])
         mix = stitch(docs, random.Random(a.seed + 1), 600)
-        P, Yt, L = [], [], []
+        P, Yt, L, B, R = [], [], [], [], []
         for ss, y in mix:
             text = " ".join(ss)
             g = gate.predict_proba(gate_features(text, vocab, misspell_values)[None])[0, 1]
-            q = mondrian_quantiles(cal["edited" if g >= 0.5 else "clean"], 0.1)
+            regime = "edited" if g >= 0.5 else "clean"
+            q = mondrian_quantiles(cal[regime], ALPHA)
             p = tag_doc(ss)
             P += list(p); Yt += y; L += [conformal_label(pi, q) for pi in p]
-        P, Yt, L = np.array(P), np.array(Yt), np.array(L)
+            B += list(sigmoid(doc_logits(base, ss))); R += [regime] * len(ss)
+        P, Yt, L, B, R = np.array(P), np.array(Yt), np.array(L), np.array(B), np.array(R)
+        cov = {}
+        for al in ALPHAS:
+            qs = {rg: mondrian_quantiles(cal[rg], al) for rg in ("clean", "edited")}
+            sets = [prediction_set(pi, qs[rg]) for pi, rg in zip(P, R)]
+            lab = np.array([conformal_label(pi, qs[rg]) for pi, rg in zip(P, R)])
+            inset = np.array([yt in st_ for yt, st_ in zip(Yt, sets)])
+            d_ = lab != "Uncertain"
+            cov[str(al)] = {
+                "target_coverage": round(1 - al, 3),
+                "coverage": round(float(inset.mean()), 4),
+                "coverage_human": round(float(inset[Yt == 0].mean()), 4),
+                "coverage_ai": round(float(inset[Yt == 1].mean()), 4),
+                "uncertain_rate": round(float(1 - d_.mean()), 4),
+                "accuracy_on_decided": round(float(((lab[d_] == "AI").astype(int) == Yt[d_]).mean()), 4),
+                "false_ai_rate_on_human": round(float(((lab == "AI") & (Yt == 0)).sum() / max((Yt == 0).sum(), 1)), 4),
+            }
+        results["coverage"][name] = cov
         dec = L != "Uncertain"
         pred = (L[dec] == "AI").astype(int)
         results["sentence_level"][name] = {
             "n_sentences": int(len(Yt)),
+            "baseline_forced_macro_f1": round(100 * f1_score(Yt, B >= 0.5, average="macro"), 2),
             "forced_macro_f1": round(100 * f1_score(Yt, P >= 0.5, average="macro"), 2),
             "sentence_auroc": round(100 * roc_auc_score(Yt, P), 2),
             "uncertain_rate": round(float(1 - dec.mean()), 3),
@@ -222,11 +295,75 @@ def main():
         }
         print("sentence-level", name, results["sentence_level"][name])
 
+    # ---------------- unseen (dictionary-free) attacks, never used in training
+    noise = Noise(seed=a.seed)
+    clean_docs = random.Random(a.seed).sample(load(test_sets["Clean (no attack)"]), 1000)
+    y = np.array([d[1] for d in clean_docs])
+    for nname, label in Noise.NAMES.items():
+        bs, fp, fired = [], [], 0
+        for text, yy, _ in clean_docs:
+            t2 = noise.apply(nname, text)
+            ss = split_sentences(t2)
+            bs.append(float(sigmoid(doc_logits(base, ss)).mean()))
+            g = gate.predict_proba(gate_features(t2, vocab, misspell_values)[None])[0, 1]
+            regime = "edited" if g >= 0.5 else "clean"
+            fired += regime == "edited"
+            fp.append(tag_doc(ss).mean() >= doc_thr[regime])
+        results["unseen_attacks"][label] = {
+            "baseline_macro_f1": round(100 * f1_score(y, np.array(bs) >= 0.5, average="macro"), 2),
+            "ours_macro_f1": round(100 * f1_score(y, np.array(fp), average="macro"), 2),
+            "gate_fired": round(fired / len(clean_docs), 3)}
+        print("unseen attack", label, results["unseen_attacks"][label])
+
+    # ---------------- unseen generator probe (AI only)
+    probe = Path(__file__).parent / "data/unseen_generator_probe.json"
+    if probe.exists():
+        texts = [d["text"] for d in json.loads(probe.read_text("utf-8"))["texts"]]
+        ds, sp, bs = [], [], []
+        for t in texts:
+            ss = split_sentences(t)
+            p = tag_doc(ss)
+            ds.append(p.mean() >= doc_thr["clean"]); sp += list(p)
+            bs.append(sigmoid(doc_logits(base, ss)).mean() >= 0.5)
+        results["unseen_generator"] = {
+            "n_docs": len(texts), "n_sentences": len(sp),
+            "doc_detected_ours": round(float(np.mean(ds)), 3),
+            "doc_detected_baseline": round(float(np.mean(bs)), 3),
+            "sentence_detected_ours": round(float(np.mean(np.array(sp) >= 0.5)), 3),
+            "mean_sentence_p_ai": round(float(np.mean(sp)), 3)}
+        print("unseen generator", results["unseen_generator"])
+
+    # ---------------- generalization: cross-domain and cross-generator (plain classifier)
+    md = {d.name: d for d in sorted((task / "Multi_Domain/Hindi").iterdir())}
+    mg = {d.name: d for d in sorted((task / "Multi_Generator/Hindi").iterdir())}
+    jobs = [("domain", n, md[n] / "Train.json", {m: md[m] / "Test.json" for m in md}) for n in md]
+    jobs += [("generator", n, mg[n] / "Train.json", {m: mg[m] / "Test.json" for m in mg}) for n in mg]
+    outs = Parallel(n_jobs=min(7, len(jobs)))(delayed(generalization_run)(tr, te, a.seed) for _, _, tr, te in jobs)
+    for (kind, n, _, _), o in zip(jobs, outs):
+        results["generalization"].setdefault(kind, {})[n] = o
+    print("generalization", json.dumps(results["generalization"]), f"({time.time()-t0:.0f}s)")
+
+    # ---------------- speed
+    sample = [t for t, _, _ in clean_docs[:200]]
+    t1 = time.time(); n_s = 0
+    for t in sample:
+        r_ = det.analyze(t, alpha=ALPHA, k=10); n_s += len(r_["sentences"])
+    dt = time.time() - t1
+    results["speed"] = {"docs": len(sample), "sentences": n_s, "seconds": round(dt, 2),
+                        "ms_per_doc": round(1000 * dt / len(sample), 1), "sentences_per_second": round(n_s / dt, 1)}
+    print("speed", results["speed"])
+
     results["notes"] = ("Baseline = same char/word n-gram logistic regression trained on clean text only, "
                         "threshold 0.5. Ours = attack-aware training + context tagger + attack gate with "
                         "per-regime thresholds. Sentence-level uses stitched mixed documents (D1-style) "
-                        "built from the official test files, conformal alpha = 0.1.")
+                        f"built from the official test files, conformal alpha = {ALPHA}. "
+                        "Caveats: (1) the released White_Space_Attacks/Hindi/Test.json is byte-identical to the clean "
+                        "test file, so that row repeats the clean result; (2) the Insert-paragraph test text matches clean "
+                        "after whitespace normalisation; (3) in IndicDetect only AI documents are attacked, so in the "
+                        "misspelling and synonym mixed documents an attacked sentence is always AI. Training here attacks "
+                        "both classes so the model is not taught that 'misspelled = AI', but the test sets cannot check this.")
     det.meta["results"] = results
+    det.bank_matrix = det.feature_names = None  # caches filled by the speed test; rebuilt on load
     out = Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
     joblib.dump(det, out / "detector.joblib", compress=3)

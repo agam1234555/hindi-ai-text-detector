@@ -65,9 +65,24 @@ def mondrian_quantiles(cal_scores: dict[int, np.ndarray], alpha: float) -> dict[
     return q
 
 
+def prediction_set(p_ai: float, q: dict[int, float]) -> list[int]:
+    """Labels whose nonconformity (1 - p(label)) is within that class's conformal threshold."""
+    return [c for c, p in ((0, 1 - p_ai), (1, p_ai)) if 1 - p <= q[c]]
+
+
 def conformal_label(p_ai: float, q: dict[int, float]) -> str:
-    in_set = [c for c, p in ((0, 1 - p_ai), (1, p_ai)) if 1 - p <= q[c]]
-    return LABELS[in_set[0]] if len(in_set) == 1 else "Uncertain"
+    """Human / AI when the prediction set has one label, Uncertain when it has both.
+
+    An empty set means neither label is unusual enough to rule out the other one, which happens when
+    alpha is above the model's error rate; the more likely label is used then. This only adds labels
+    to the set, so the 1 - alpha coverage guarantee still holds.
+    """
+    s = prediction_set(p_ai, q)
+    if len(s) == 2:
+        return "Uncertain"
+    if len(s) == 1:
+        return LABELS[s[0]]
+    return LABELS[int(p_ai >= 0.5)]
 
 
 @dataclass
@@ -85,6 +100,7 @@ class Detector:
     bank_matrix: sparse.csr_matrix | None = None
     feature_names: np.ndarray | None = None
     meta: dict = field(default_factory=dict)
+    baseline: LogisticRegression | None = None  # same features, clean training only, threshold 0.5
 
     # ---------------- core scoring
     def sentence_logits(self, sentences: list[str]) -> tuple[np.ndarray, sparse.csr_matrix]:
@@ -93,6 +109,13 @@ class Detector:
 
     def tag(self, logits: np.ndarray) -> np.ndarray:
         return self.tagger.predict_proba(context_features(logits))[:, 1]
+
+    def baseline_score(self, sentences: list[str]) -> float | None:
+        """Document score of the clean-trained baseline (mean sentence probability)."""
+        if self.baseline is None or not sentences:
+            return None
+        X = self.vectorizer.transform([normalize(s) for s in sentences])
+        return float((1 / (1 + np.exp(-self.baseline.decision_function(X)))).mean())
 
     def gate_prob(self, text: str) -> float:
         return float(self.gate.predict_proba(gate_features(text, self.vocab, self.misspell_values)[None])[0, 1])
@@ -149,6 +172,7 @@ class Detector:
                 "ai_terms": ai_terms, "human_terms": hu_terms,
             })
         doc_score = float(p.mean())
+        base = self.baseline_score(sentences)
         labels = [r["label"] for r in rows]
         return {
             "sentences": rows,
@@ -157,5 +181,7 @@ class Detector:
                 "uncertain": labels.count("Uncertain"), "doc_score": doc_score,
                 "doc_label": "AI" if doc_score >= self.doc_thresholds[regime] else "Human",
                 "edit_prob": g, "regime": regime, "alpha": alpha, "script": prof,
+                "baseline_score": base, "baseline_label": None if base is None else ("AI" if base >= 0.5 else "Human"),
+                "thresholds": {"human_if_p_ai_at_most": q[0], "ai_if_p_ai_at_least": 1 - q[1]},
             },
         }
