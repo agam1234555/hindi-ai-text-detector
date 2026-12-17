@@ -1,0 +1,95 @@
+{
+  "doc_level": {
+    "Clean (no attack)": {
+      "n_docs": 2000,
+      "baseline_auroc": 99.98,
+      "baseline_macro_f1": 99.4,
+      "ours_auroc": 99.99,
+      "ours_macro_f1": 99.53,
+      "gate_fired": 0.077
+    },
+    "Paraphrase (back-translation)": {
+      "n_docs": 2000,
+      "baseline_auroc": 99.82,
+      "baseline_macro_f1": 97.7,
+      "ours_auroc": 99.86,
+      "ours_macro_f1": 95.52,
+      "gate_fired": 0.087
+    },
+    "Perturbation": {
+      "n_docs": 2000,
+      "baseline_auroc": 99.98,
+      "baseline_macro_f1": 99.4,
+      "ours_auroc": 99.99,
+      "ours_macro_f1": 99.73,
+      "gate_fired": 0.818
+    },
+    "Whitespace": {
+      "n_docs": 2000,
+      "baseline_auroc": 99.98,
+      "baseline_macro_f1": 99.4,
+      "ours_auroc": 99.99,
+      "ours_macro_f1": 99.53,
+      "gate_fired": 0.077
+    },
+    "Insert paragraph": {
+      "n_docs": 2000,
+      "baseline_auroc": 99.98,
+      "baseline_macro_f1": 99.4,
+      "ours_auroc": 99.99,
+      "ours_macro_f1": 99.53,
+      "gate_fired": 0.077
+    },
+    "Alternative spelling": {
+      "n_docs": 2000,
+      "baseline_auroc": 99.52,
+      "baseline_macro_f1": 92.38,
+      "ours_auroc": 99.96,
+      "ours_macro_f1": 99.53,
+      "gate_fired": 0.807
+    },
+    "Misspelling": {
+      "n_docs": 2000,
+      "baseline_auroc": 97.56,
+      "baseline_macro_f1": 70.6,
+      "ours_auroc": 99.95,
+      "ours_macro_f1": 99.2,
+      "gate_fired": 0.818
+    },
+    "Synonym swap": {
+      "n_docs": 2000,
+      "baseline_auroc": 99.91,
+      "baseline_macro_f1": 99.26,
+      "ours_auroc": 99.95,
+      "ours_macro_f1": 98.81,
+      "gate_fired": 0.169
+    }
+  },
+  "sentence_level": {
+    "Clean (no attack)": {
+      "n_sentences": 12858,
+      "forced_macro_f1": 97.28,
+      "sentence_auroc": 99.71,
+      "uncertain_rate": 0.09,
+      "accuracy_on_decided": 0.995,
+      "false_ai_rate_on_human": 0.005
+    },
+    "Misspelling": {
+      "n_sentences": 12931,
+      "forced_macro_f1": 95.61,
+      "sentence_auroc": 99.47,
+      "uncertain_rate": 0.106,
+      "accuracy_on_decided": 0.992,
+      "false_ai_rate_on_human": 0.005
+    },
+    "Synonym swap": {
+      "n_sentences": 12867,
+      "forced_macro_f1": 95.19,
+      "sentence_auroc": 99.41,
+      "uncertain_rate": 0.137,
+      "accuracy_on_decided": 0.993,
+      "false_ai_rate_on_human": 0.004
+    }
+  },
+  "notes": "Baseline = same char/word n-gram logistic regression trained on clean text only, threshold 0.5. Ours = attack-aware training + context tagger + attack gate with per-regime thresholds. Sentence-level uses stitched mixed documents (D1-style) built from the official test files, conformal alpha = 0.1. Caveats: (1) the released White_Space_Attacks/Hindi/Test.json is byte-identical to the clean test file, so that row repeats the clean result; (2) the Insert-paragraph test text matches clean after whitespace normalisation; (3) in IndicDetect only AI documents are attacked, so in the misspelling and synonym mixed documents an attacked sentence is always AI. Training here attacks both classes so the model is not taught that 'misspelled = AI', but the test sets cannot check this."
+}

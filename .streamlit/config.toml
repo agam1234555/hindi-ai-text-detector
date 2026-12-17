@@ -1,0 +1,6 @@
+[server]
+headless = true
+maxUploadSize = 2
+
+[theme]
+primaryColor = "#d9534f"
