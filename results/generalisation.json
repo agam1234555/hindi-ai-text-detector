@@ -1,0 +1,190 @@
+{
+  "leave_one_domain_out": {
+    "Academic Writing": {
+      "seen_domains": {
+        "doc_auroc": 99.97,
+        "doc_macro_f1": 99.67,
+        "false_ai_on_human": 0.002,
+        "missed_ai": 0.0027,
+        "unfamiliar_rate": 0.0247,
+        "sentence_f1": 97.18,
+        "coverage_at_0.05": 1.0,
+        "error_at_0.05": 0.0249
+      },
+      "unseen_domain": {
+        "doc_auroc": 99.93,
+        "doc_macro_f1": 96.19,
+        "false_ai_on_human": 0.11,
+        "missed_ai": 0.0,
+        "unfamiliar_rate": 0.128,
+        "sentence_f1": 83.6,
+        "coverage_at_0.05": 1.0,
+        "error_at_0.05": 0.1538
+      }
+    },
+    "News Writing": {
+      "seen_domains": {
+        "doc_auroc": 100.0,
+        "doc_macro_f1": 100.0,
+        "false_ai_on_human": 0.0,
+        "missed_ai": 0.0,
+        "unfamiliar_rate": 0.028,
+        "sentence_f1": 98.81,
+        "coverage_at_0.05": 1.0,
+        "error_at_0.05": 0.0099
+      },
+      "unseen_domain": {
+        "doc_auroc": 95.09,
+        "doc_macro_f1": 41.68,
+        "false_ai_on_human": 0.0,
+        "missed_ai": 0.7727,
+        "unfamiliar_rate": 0.0673,
+        "sentence_f1": 64.05,
+        "coverage_at_0.05": 1.0,
+        "error_at_0.05": 0.2747
+      }
+    },
+    "Creative Writing": {
+      "seen_domains": {
+        "doc_auroc": 99.97,
+        "doc_macro_f1": 99.21,
+        "false_ai_on_human": 0.004,
+        "missed_ai": 0.0067,
+        "unfamiliar_rate": 0.038,
+        "sentence_f1": 97.08,
+        "coverage_at_0.05": 1.0,
+        "error_at_0.05": 0.0247
+      },
+      "unseen_domain": {
+        "doc_auroc": 100.0,
+        "doc_macro_f1": 28.68,
+        "false_ai_on_human": 0.0,
+        "missed_ai": 0.9173,
+        "unfamiliar_rate": 0.3487,
+        "sentence_f1": 63.62,
+        "coverage_at_0.05": 1.0,
+        "error_at_0.05": 0.2228
+      }
+    },
+    "Movie Reviews": {
+      "seen_domains": {
+        "doc_auroc": 99.98,
+        "doc_macro_f1": 99.14,
+        "false_ai_on_human": 0.004,
+        "missed_ai": 0.0073,
+        "unfamiliar_rate": 0.0187,
+        "sentence_f1": 96.49,
+        "coverage_at_0.05": 1.0,
+        "error_at_0.05": 0.03
+      },
+      "unseen_domain": {
+        "doc_auroc": 100.0,
+        "doc_macro_f1": 100.0,
+        "false_ai_on_human": 0.0,
+        "missed_ai": 0.0,
+        "unfamiliar_rate": 0.1067,
+        "sentence_f1": 96.72,
+        "coverage_at_0.05": 1.0,
+        "error_at_0.05": 0.0269
+      }
+    }
+  },
+  "cross_generator": {
+    "GPT-4.1": {
+      "GPT-4.1": {
+        "doc_auroc": 99.99,
+        "doc_macro_f1": 99.45,
+        "false_ai_on_human": 0.0097,
+        "missed_ai": 0.001,
+        "unfamiliar_rate": 0.0213,
+        "sentence_f1": 96.8,
+        "coverage_at_0.05": 1.0,
+        "error_at_0.05": 0.0273
+      },
+      "Qwen_Plus": {
+        "doc_auroc": 99.98,
+        "doc_macro_f1": 99.4,
+        "false_ai_on_human": 0.0097,
+        "missed_ai": 0.0021,
+        "unfamiliar_rate": 0.0273,
+        "sentence_f1": 95.97,
+        "coverage_at_0.05": 1.0,
+        "error_at_0.05": 0.033
+      },
+      "DeepSeek_v3": {
+        "doc_auroc": 99.99,
+        "doc_macro_f1": 99.5,
+        "false_ai_on_human": 0.0097,
+        "missed_ai": 0.0,
+        "unfamiliar_rate": 0.0253,
+        "sentence_f1": 95.42,
+        "coverage_at_0.05": 1.0,
+        "error_at_0.05": 0.0398
+      }
+    },
+    "Qwen_Plus": {
+      "GPT-4.1": {
+        "doc_auroc": 99.79,
+        "doc_macro_f1": 80.31,
+        "false_ai_on_human": 0.001,
+        "missed_ai": 0.385,
+        "unfamiliar_rate": 0.0353,
+        "sentence_f1": 82.64,
+        "coverage_at_0.05": 1.0,
+        "error_at_0.05": 0.1296
+      },
+      "Qwen_Plus": {
+        "doc_auroc": 100.0,
+        "doc_macro_f1": 99.65,
+        "false_ai_on_human": 0.001,
+        "missed_ai": 0.0062,
+        "unfamiliar_rate": 0.0253,
+        "sentence_f1": 97.98,
+        "coverage_at_0.05": 1.0,
+        "error_at_0.05": 0.0165
+      },
+      "DeepSeek_v3": {
+        "doc_auroc": 99.87,
+        "doc_macro_f1": 89.11,
+        "false_ai_on_human": 0.001,
+        "missed_ai": 0.2187,
+        "unfamiliar_rate": 0.0267,
+        "sentence_f1": 87.42,
+        "coverage_at_0.05": 1.0,
+        "error_at_0.05": 0.1014
+      }
+    },
+    "DeepSeek_v3": {
+      "GPT-4.1": {
+        "doc_auroc": 99.94,
+        "doc_macro_f1": 98.7,
+        "false_ai_on_human": 0.0068,
+        "missed_ai": 0.0195,
+        "unfamiliar_rate": 0.0253,
+        "sentence_f1": 92.51,
+        "coverage_at_0.05": 1.0,
+        "error_at_0.05": 0.0612
+      },
+      "Qwen_Plus": {
+        "doc_auroc": 99.97,
+        "doc_macro_f1": 99.1,
+        "false_ai_on_human": 0.0068,
+        "missed_ai": 0.0113,
+        "unfamiliar_rate": 0.0387,
+        "sentence_f1": 96.69,
+        "coverage_at_0.05": 1.0,
+        "error_at_0.05": 0.027
+      },
+      "DeepSeek_v3": {
+        "doc_auroc": 100.0,
+        "doc_macro_f1": 99.65,
+        "false_ai_on_human": 0.0068,
+        "missed_ai": 0.0,
+        "unfamiliar_rate": 0.0247,
+        "sentence_f1": 97.43,
+        "coverage_at_0.05": 1.0,
+        "error_at_0.05": 0.0226
+      }
+    }
+  }
+}

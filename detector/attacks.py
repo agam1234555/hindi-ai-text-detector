@@ -18,11 +18,15 @@ _FW = re.compile(r"(?<!\S)(" + "|".join(map(re.escape, FUNCTION_WORDS)) + r")(?!
 
 
 class Attacker:
-    def __init__(self, indicdetect_root: str | Path, seed: int = 0):
-        root = Path(indicdetect_root) / "Attacks"
-        self.misspell = json.loads((root / "Misspelling_Attack/hindi_misspelling.json").read_text("utf-8"))
-        self.altspell = json.loads((root / "Alternative_Spelling_Attack/hindi_alternative_spelling.json").read_text("utf-8"))
-        self.synonym = json.loads((root / "Synonym_Swap_Attack/hindi_synonym.json").read_text("utf-8"))
+    def __init__(self, indicdetect_root: str | Path | None = None, seed: int = 0, dicts: dict | None = None):
+        if dicts is None:
+            root = Path(indicdetect_root) / "Attacks"
+            dicts = {
+                "misspell": json.loads((root / "Misspelling_Attack/hindi_misspelling.json").read_text("utf-8")),
+                "altspell": json.loads((root / "Alternative_Spelling_Attack/hindi_alternative_spelling.json").read_text("utf-8")),
+                "synonym": json.loads((root / "Synonym_Swap_Attack/hindi_synonym.json").read_text("utf-8")),
+            }
+        self.misspell, self.altspell, self.synonym = dicts["misspell"], dicts["altspell"], dicts["synonym"]
         self.rng = random.Random(seed)
 
     def misspelling(self, t: str) -> str:

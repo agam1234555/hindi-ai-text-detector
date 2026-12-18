@@ -1,95 +1,824 @@
 {
   "doc_level": {
     "Clean (no attack)": {
-      "n_docs": 2000,
-      "baseline_auroc": 99.98,
-      "baseline_macro_f1": 99.4,
-      "ours_auroc": 99.99,
-      "ours_macro_f1": 99.53,
-      "gate_fired": 0.077
+      "baseline": {
+        "auroc": 99.98,
+        "macro_f1": 99.4,
+        "false_ai_on_human": 0.016,
+        "missed_ai": 0.0007,
+        "confusion": [
+          [
+            492,
+            8
+          ],
+          [
+            1,
+            1499
+          ]
+        ],
+        "gate_fired": 0.0,
+        "n": 2000
+      },
+      "augmented": {
+        "auroc": 99.99,
+        "macro_f1": 99.4,
+        "false_ai_on_human": 0.016,
+        "missed_ai": 0.0007,
+        "confusion": [
+          [
+            492,
+            8
+          ],
+          [
+            1,
+            1499
+          ]
+        ],
+        "gate_fired": 0.0,
+        "n": 2000
+      },
+      "tagger": {
+        "auroc": 99.99,
+        "macro_f1": 99.47,
+        "false_ai_on_human": 0.004,
+        "missed_ai": 0.004,
+        "confusion": [
+          [
+            498,
+            2
+          ],
+          [
+            6,
+            1494
+          ]
+        ],
+        "gate_fired": 0.0,
+        "n": 2000
+      },
+      "full": {
+        "auroc": 99.99,
+        "macro_f1": 99.53,
+        "false_ai_on_human": 0.004,
+        "missed_ai": 0.0033,
+        "confusion": [
+          [
+            498,
+            2
+          ],
+          [
+            5,
+            1495
+          ]
+        ],
+        "gate_fired": 0.077,
+        "n": 2000
+      }
     },
     "Paraphrase (back-translation)": {
-      "n_docs": 2000,
-      "baseline_auroc": 99.82,
-      "baseline_macro_f1": 97.7,
-      "ours_auroc": 99.86,
-      "ours_macro_f1": 95.52,
-      "gate_fired": 0.087
+      "baseline": {
+        "auroc": 99.82,
+        "macro_f1": 97.7,
+        "false_ai_on_human": 0.016,
+        "missed_ai": 0.018,
+        "confusion": [
+          [
+            492,
+            8
+          ],
+          [
+            27,
+            1473
+          ]
+        ],
+        "gate_fired": 0.0,
+        "n": 2000
+      },
+      "augmented": {
+        "auroc": 99.85,
+        "macro_f1": 98.02,
+        "false_ai_on_human": 0.016,
+        "missed_ai": 0.0147,
+        "confusion": [
+          [
+            492,
+            8
+          ],
+          [
+            22,
+            1478
+          ]
+        ],
+        "gate_fired": 0.0,
+        "n": 2000
+      },
+      "tagger": {
+        "auroc": 99.86,
+        "macro_f1": 94.85,
+        "false_ai_on_human": 0.004,
+        "missed_ai": 0.0527,
+        "confusion": [
+          [
+            498,
+            2
+          ],
+          [
+            79,
+            1421
+          ]
+        ],
+        "gate_fired": 0.0,
+        "n": 2000
+      },
+      "full": {
+        "auroc": 99.86,
+        "macro_f1": 95.52,
+        "false_ai_on_human": 0.004,
+        "missed_ai": 0.0453,
+        "confusion": [
+          [
+            498,
+            2
+          ],
+          [
+            68,
+            1432
+          ]
+        ],
+        "gate_fired": 0.087,
+        "n": 2000
+      }
     },
     "Perturbation": {
-      "n_docs": 2000,
-      "baseline_auroc": 99.98,
-      "baseline_macro_f1": 99.4,
-      "ours_auroc": 99.99,
-      "ours_macro_f1": 99.73,
-      "gate_fired": 0.818
+      "baseline": {
+        "auroc": 99.98,
+        "macro_f1": 99.4,
+        "false_ai_on_human": 0.016,
+        "missed_ai": 0.0007,
+        "confusion": [
+          [
+            492,
+            8
+          ],
+          [
+            1,
+            1499
+          ]
+        ],
+        "gate_fired": 0.0,
+        "n": 2000
+      },
+      "augmented": {
+        "auroc": 99.99,
+        "macro_f1": 99.4,
+        "false_ai_on_human": 0.016,
+        "missed_ai": 0.0007,
+        "confusion": [
+          [
+            492,
+            8
+          ],
+          [
+            1,
+            1499
+          ]
+        ],
+        "gate_fired": 0.0,
+        "n": 2000
+      },
+      "tagger": {
+        "auroc": 99.99,
+        "macro_f1": 99.4,
+        "false_ai_on_human": 0.004,
+        "missed_ai": 0.0047,
+        "confusion": [
+          [
+            498,
+            2
+          ],
+          [
+            7,
+            1493
+          ]
+        ],
+        "gate_fired": 0.0,
+        "n": 2000
+      },
+      "full": {
+        "auroc": 99.99,
+        "macro_f1": 99.73,
+        "false_ai_on_human": 0.004,
+        "missed_ai": 0.0013,
+        "confusion": [
+          [
+            498,
+            2
+          ],
+          [
+            2,
+            1498
+          ]
+        ],
+        "gate_fired": 0.818,
+        "n": 2000
+      }
     },
     "Whitespace": {
-      "n_docs": 2000,
-      "baseline_auroc": 99.98,
-      "baseline_macro_f1": 99.4,
-      "ours_auroc": 99.99,
-      "ours_macro_f1": 99.53,
-      "gate_fired": 0.077
+      "baseline": {
+        "auroc": 99.98,
+        "macro_f1": 99.4,
+        "false_ai_on_human": 0.016,
+        "missed_ai": 0.0007,
+        "confusion": [
+          [
+            492,
+            8
+          ],
+          [
+            1,
+            1499
+          ]
+        ],
+        "gate_fired": 0.0,
+        "n": 2000
+      },
+      "augmented": {
+        "auroc": 99.99,
+        "macro_f1": 99.4,
+        "false_ai_on_human": 0.016,
+        "missed_ai": 0.0007,
+        "confusion": [
+          [
+            492,
+            8
+          ],
+          [
+            1,
+            1499
+          ]
+        ],
+        "gate_fired": 0.0,
+        "n": 2000
+      },
+      "tagger": {
+        "auroc": 99.99,
+        "macro_f1": 99.47,
+        "false_ai_on_human": 0.004,
+        "missed_ai": 0.004,
+        "confusion": [
+          [
+            498,
+            2
+          ],
+          [
+            6,
+            1494
+          ]
+        ],
+        "gate_fired": 0.0,
+        "n": 2000
+      },
+      "full": {
+        "auroc": 99.99,
+        "macro_f1": 99.53,
+        "false_ai_on_human": 0.004,
+        "missed_ai": 0.0033,
+        "confusion": [
+          [
+            498,
+            2
+          ],
+          [
+            5,
+            1495
+          ]
+        ],
+        "gate_fired": 0.077,
+        "n": 2000
+      }
     },
     "Insert paragraph": {
-      "n_docs": 2000,
-      "baseline_auroc": 99.98,
-      "baseline_macro_f1": 99.4,
-      "ours_auroc": 99.99,
-      "ours_macro_f1": 99.53,
-      "gate_fired": 0.077
+      "baseline": {
+        "auroc": 99.98,
+        "macro_f1": 99.4,
+        "false_ai_on_human": 0.016,
+        "missed_ai": 0.0007,
+        "confusion": [
+          [
+            492,
+            8
+          ],
+          [
+            1,
+            1499
+          ]
+        ],
+        "gate_fired": 0.0,
+        "n": 2000
+      },
+      "augmented": {
+        "auroc": 99.99,
+        "macro_f1": 99.4,
+        "false_ai_on_human": 0.016,
+        "missed_ai": 0.0007,
+        "confusion": [
+          [
+            492,
+            8
+          ],
+          [
+            1,
+            1499
+          ]
+        ],
+        "gate_fired": 0.0,
+        "n": 2000
+      },
+      "tagger": {
+        "auroc": 99.99,
+        "macro_f1": 99.47,
+        "false_ai_on_human": 0.004,
+        "missed_ai": 0.004,
+        "confusion": [
+          [
+            498,
+            2
+          ],
+          [
+            6,
+            1494
+          ]
+        ],
+        "gate_fired": 0.0,
+        "n": 2000
+      },
+      "full": {
+        "auroc": 99.99,
+        "macro_f1": 99.53,
+        "false_ai_on_human": 0.004,
+        "missed_ai": 0.0033,
+        "confusion": [
+          [
+            498,
+            2
+          ],
+          [
+            5,
+            1495
+          ]
+        ],
+        "gate_fired": 0.077,
+        "n": 2000
+      }
     },
     "Alternative spelling": {
-      "n_docs": 2000,
-      "baseline_auroc": 99.52,
-      "baseline_macro_f1": 92.38,
-      "ours_auroc": 99.96,
-      "ours_macro_f1": 99.53,
-      "gate_fired": 0.807
+      "baseline": {
+        "auroc": 99.52,
+        "macro_f1": 92.38,
+        "false_ai_on_human": 0.016,
+        "missed_ai": 0.076,
+        "confusion": [
+          [
+            492,
+            8
+          ],
+          [
+            114,
+            1386
+          ]
+        ],
+        "gate_fired": 0.0,
+        "n": 2000
+      },
+      "augmented": {
+        "auroc": 99.97,
+        "macro_f1": 99.26,
+        "false_ai_on_human": 0.016,
+        "missed_ai": 0.002,
+        "confusion": [
+          [
+            492,
+            8
+          ],
+          [
+            3,
+            1497
+          ]
+        ],
+        "gate_fired": 0.0,
+        "n": 2000
+      },
+      "tagger": {
+        "auroc": 99.96,
+        "macro_f1": 98.55,
+        "false_ai_on_human": 0.004,
+        "missed_ai": 0.0133,
+        "confusion": [
+          [
+            498,
+            2
+          ],
+          [
+            20,
+            1480
+          ]
+        ],
+        "gate_fired": 0.0,
+        "n": 2000
+      },
+      "full": {
+        "auroc": 99.96,
+        "macro_f1": 99.53,
+        "false_ai_on_human": 0.004,
+        "missed_ai": 0.0033,
+        "confusion": [
+          [
+            498,
+            2
+          ],
+          [
+            5,
+            1495
+          ]
+        ],
+        "gate_fired": 0.807,
+        "n": 2000
+      }
     },
     "Misspelling": {
-      "n_docs": 2000,
-      "baseline_auroc": 97.56,
-      "baseline_macro_f1": 70.6,
-      "ours_auroc": 99.95,
-      "ours_macro_f1": 99.2,
-      "gate_fired": 0.818
+      "baseline": {
+        "auroc": 97.56,
+        "macro_f1": 70.6,
+        "false_ai_on_human": 0.016,
+        "missed_ai": 0.366,
+        "confusion": [
+          [
+            492,
+            8
+          ],
+          [
+            549,
+            951
+          ]
+        ],
+        "gate_fired": 0.0,
+        "n": 2000
+      },
+      "augmented": {
+        "auroc": 99.96,
+        "macro_f1": 99.26,
+        "false_ai_on_human": 0.016,
+        "missed_ai": 0.002,
+        "confusion": [
+          [
+            492,
+            8
+          ],
+          [
+            3,
+            1497
+          ]
+        ],
+        "gate_fired": 0.0,
+        "n": 2000
+      },
+      "tagger": {
+        "auroc": 99.95,
+        "macro_f1": 98.49,
+        "false_ai_on_human": 0.004,
+        "missed_ai": 0.014,
+        "confusion": [
+          [
+            498,
+            2
+          ],
+          [
+            21,
+            1479
+          ]
+        ],
+        "gate_fired": 0.0,
+        "n": 2000
+      },
+      "full": {
+        "auroc": 99.95,
+        "macro_f1": 99.2,
+        "false_ai_on_human": 0.004,
+        "missed_ai": 0.0067,
+        "confusion": [
+          [
+            498,
+            2
+          ],
+          [
+            10,
+            1490
+          ]
+        ],
+        "gate_fired": 0.818,
+        "n": 2000
+      }
     },
     "Synonym swap": {
-      "n_docs": 2000,
-      "baseline_auroc": 99.91,
-      "baseline_macro_f1": 99.26,
-      "ours_auroc": 99.95,
-      "ours_macro_f1": 98.81,
-      "gate_fired": 0.169
+      "baseline": {
+        "auroc": 99.91,
+        "macro_f1": 99.26,
+        "false_ai_on_human": 0.016,
+        "missed_ai": 0.002,
+        "confusion": [
+          [
+            492,
+            8
+          ],
+          [
+            3,
+            1497
+          ]
+        ],
+        "gate_fired": 0.0,
+        "n": 2000
+      },
+      "augmented": {
+        "auroc": 99.96,
+        "macro_f1": 99.4,
+        "false_ai_on_human": 0.016,
+        "missed_ai": 0.0007,
+        "confusion": [
+          [
+            492,
+            8
+          ],
+          [
+            1,
+            1499
+          ]
+        ],
+        "gate_fired": 0.0,
+        "n": 2000
+      },
+      "tagger": {
+        "auroc": 99.95,
+        "macro_f1": 98.49,
+        "false_ai_on_human": 0.004,
+        "missed_ai": 0.014,
+        "confusion": [
+          [
+            498,
+            2
+          ],
+          [
+            21,
+            1479
+          ]
+        ],
+        "gate_fired": 0.0,
+        "n": 2000
+      },
+      "full": {
+        "auroc": 99.95,
+        "macro_f1": 98.81,
+        "false_ai_on_human": 0.004,
+        "missed_ai": 0.0107,
+        "confusion": [
+          [
+            498,
+            2
+          ],
+          [
+            16,
+            1484
+          ]
+        ],
+        "gate_fired": 0.169,
+        "n": 2000
+      }
     }
   },
   "sentence_level": {
     "Clean (no attack)": {
       "n_sentences": 12858,
-      "forced_macro_f1": 97.28,
-      "sentence_auroc": 99.71,
-      "uncertain_rate": 0.09,
-      "accuracy_on_decided": 0.995,
-      "false_ai_rate_on_human": 0.005
+      "forced_f1": {
+        "baseline": 95.24,
+        "augmented": 94.99,
+        "tagger": 97.28
+      },
+      "auroc": {
+        "baseline": 99.19,
+        "augmented": 99.17,
+        "tagger": 99.71
+      },
+      "selective": {
+        "0.01": {
+          "coverage": 0.9676,
+          "error_on_decided": 0.0129,
+          "false_ai_on_human": 0.0068
+        },
+        "0.02": {
+          "coverage": 0.9949,
+          "error_on_decided": 0.0217,
+          "false_ai_on_human": 0.013
+        },
+        "0.05": {
+          "coverage": 1.0,
+          "error_on_decided": 0.0238,
+          "false_ai_on_human": 0.0148
+        },
+        "0.1": {
+          "coverage": 1.0,
+          "error_on_decided": 0.0238,
+          "false_ai_on_human": 0.0148
+        },
+        "0.15": {
+          "coverage": 1.0,
+          "error_on_decided": 0.0238,
+          "false_ai_on_human": 0.0148
+        },
+        "0.2": {
+          "coverage": 1.0,
+          "error_on_decided": 0.0238,
+          "false_ai_on_human": 0.0148
+        }
+      }
     },
     "Misspelling": {
       "n_sentences": 12931,
-      "forced_macro_f1": 95.61,
-      "sentence_auroc": 99.47,
-      "uncertain_rate": 0.106,
-      "accuracy_on_decided": 0.992,
-      "false_ai_rate_on_human": 0.005
+      "forced_f1": {
+        "baseline": 77.18,
+        "augmented": 93.58,
+        "tagger": 95.61
+      },
+      "auroc": {
+        "baseline": 90.38,
+        "augmented": 98.5,
+        "tagger": 99.47
+      },
+      "selective": {
+        "0.01": {
+          "coverage": 0.9364,
+          "error_on_decided": 0.0183,
+          "false_ai_on_human": 0.0059
+        },
+        "0.02": {
+          "coverage": 0.981,
+          "error_on_decided": 0.0313,
+          "false_ai_on_human": 0.0102
+        },
+        "0.05": {
+          "coverage": 1.0,
+          "error_on_decided": 0.0388,
+          "false_ai_on_human": 0.013
+        },
+        "0.1": {
+          "coverage": 1.0,
+          "error_on_decided": 0.0388,
+          "false_ai_on_human": 0.013
+        },
+        "0.15": {
+          "coverage": 1.0,
+          "error_on_decided": 0.0388,
+          "false_ai_on_human": 0.013
+        },
+        "0.2": {
+          "coverage": 1.0,
+          "error_on_decided": 0.0388,
+          "false_ai_on_human": 0.013
+        }
+      }
+    },
+    "Alternative spelling": {
+      "n_sentences": 12636,
+      "forced_f1": {
+        "baseline": 87.05,
+        "augmented": 94.27,
+        "tagger": 96.38
+      },
+      "auroc": {
+        "baseline": 95.62,
+        "augmented": 98.76,
+        "tagger": 99.58
+      },
+      "selective": {
+        "0.01": {
+          "coverage": 0.9486,
+          "error_on_decided": 0.016,
+          "false_ai_on_human": 0.0058
+        },
+        "0.02": {
+          "coverage": 0.9869,
+          "error_on_decided": 0.0253,
+          "false_ai_on_human": 0.0102
+        },
+        "0.05": {
+          "coverage": 1.0,
+          "error_on_decided": 0.0313,
+          "false_ai_on_human": 0.0125
+        },
+        "0.1": {
+          "coverage": 1.0,
+          "error_on_decided": 0.0313,
+          "false_ai_on_human": 0.0125
+        },
+        "0.15": {
+          "coverage": 1.0,
+          "error_on_decided": 0.0313,
+          "false_ai_on_human": 0.0125
+        },
+        "0.2": {
+          "coverage": 1.0,
+          "error_on_decided": 0.0313,
+          "false_ai_on_human": 0.0125
+        }
+      }
     },
     "Synonym swap": {
       "n_sentences": 12867,
-      "forced_macro_f1": 95.19,
-      "sentence_auroc": 99.41,
-      "uncertain_rate": 0.137,
-      "accuracy_on_decided": 0.993,
-      "false_ai_rate_on_human": 0.004
+      "forced_f1": {
+        "baseline": 92.66,
+        "augmented": 93.55,
+        "tagger": 95.19
+      },
+      "auroc": {
+        "baseline": 98.1,
+        "augmented": 98.46,
+        "tagger": 99.41
+      },
+      "selective": {
+        "0.01": {
+          "coverage": 0.9391,
+          "error_on_decided": 0.0214,
+          "false_ai_on_human": 0.0064
+        },
+        "0.02": {
+          "coverage": 0.9885,
+          "error_on_decided": 0.0365,
+          "false_ai_on_human": 0.0114
+        },
+        "0.05": {
+          "coverage": 1.0,
+          "error_on_decided": 0.0414,
+          "false_ai_on_human": 0.0134
+        },
+        "0.1": {
+          "coverage": 1.0,
+          "error_on_decided": 0.0414,
+          "false_ai_on_human": 0.0134
+        },
+        "0.15": {
+          "coverage": 1.0,
+          "error_on_decided": 0.0414,
+          "false_ai_on_human": 0.0134
+        },
+        "0.2": {
+          "coverage": 1.0,
+          "error_on_decided": 0.0414,
+          "false_ai_on_human": 0.0134
+        }
+      }
+    },
+    "Paraphrase (back-translation)": {
+      "n_sentences": 12840,
+      "forced_f1": {
+        "baseline": 90.78,
+        "augmented": 91.11,
+        "tagger": 92.12
+      },
+      "auroc": {
+        "baseline": 95.93,
+        "augmented": 95.79,
+        "tagger": 98.08
+      },
+      "selective": {
+        "0.01": {
+          "coverage": 0.9401,
+          "error_on_decided": 0.0451,
+          "false_ai_on_human": 0.0059
+        },
+        "0.02": {
+          "coverage": 0.99,
+          "error_on_decided": 0.0625,
+          "false_ai_on_human": 0.0109
+        },
+        "0.05": {
+          "coverage": 1.0,
+          "error_on_decided": 0.0667,
+          "false_ai_on_human": 0.0123
+        },
+        "0.1": {
+          "coverage": 1.0,
+          "error_on_decided": 0.0667,
+          "false_ai_on_human": 0.0123
+        },
+        "0.15": {
+          "coverage": 1.0,
+          "error_on_decided": 0.0667,
+          "false_ai_on_human": 0.0123
+        },
+        "0.2": {
+          "coverage": 1.0,
+          "error_on_decided": 0.0667,
+          "false_ai_on_human": 0.0123
+        }
+      }
     }
   },
-  "notes": "Baseline = same char/word n-gram logistic regression trained on clean text only, threshold 0.5. Ours = attack-aware training + context tagger + attack gate with per-regime thresholds. Sentence-level uses stitched mixed documents (D1-style) built from the official test files, conformal alpha = 0.1. Caveats: (1) the released White_Space_Attacks/Hindi/Test.json is byte-identical to the clean test file, so that row repeats the clean result; (2) the Insert-paragraph test text matches clean after whitespace normalisation; (3) in IndicDetect only AI documents are attacked, so in the misspelling and synonym mixed documents an attacked sentence is always AI. Training here attacks both classes so the model is not taught that 'misspelled = AI', but the test sets cannot check this."
+  "notes": "2000 documents sampled per official test file (seed 13). Variants: baseline = n-gram logistic regression trained on clean text, threshold 0.5; augmented = + attack-aware training; tagger = + context tagger; full = + attack gate with per-regime thresholds. Sentence level: stitched mixed documents built from the official test files; selective = risk-controlled abstention (Learn-then-Test, delta = 0.1). Caveats: the released White_Space test file is identical to the clean test file; Insert-paragraph matches clean after whitespace normalisation; only AI documents are attacked in IndicDetect."
 }

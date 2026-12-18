@@ -15,11 +15,11 @@ Hindi, Telugu, and Tamil*, Findings of EMNLP 2026 ([code and data](https://githu
 | Tagger | context features (own, previous, next, document score), trained on stitched mixed documents | BiLSTM over XLM-R |
 | Attack-aware training | every training document also seen after a random IndicDetect attack (both classes) | same + humanized text |
 | Attack gate | OOV rate, known misspellings, function words, extra spaces, missing dandas | same + learned |
-| Uncertain band | class-conditional split conformal prediction, separate calibration for clean / edited text | same |
+| Uncertain band | risk-controlled abstention (Learn-then-Test, error ≤ α with 90% confidence), separate calibration for clean / edited text, plus a nearest-neighbour "unfamiliar text" check | same |
 | Evidence | nearest training sentences (cosine) + top n-grams | FAISS over XLM-R embeddings |
 | LLM predictability | not included (needs GPU) | Binoculars / Fast-DetectGPT score |
 
-Results on the official IndicDetect Hindi test files are in `models/metrics.json` and in the app's
+Results on the official IndicDetect Hindi test files (with an ablation of each component) are in `models/metrics.json`, generalisation results in `results/generalisation.json`, and in the app's
 *Benchmark results* tab. They are produced by `train.py`; nothing is hand-entered.
 
 ## Run locally
@@ -35,6 +35,7 @@ streamlit run app.py
 GIT_LFS_SKIP_SMUDGE=1 git clone --depth 1 https://github.com/NLP2CT/IndicDetect
 python train.py --indicdetect IndicDetect --out models      # about 6 minutes on 4 CPU cores
 python make_examples.py IndicDetect models
+python experiments.py --indicdetect IndicDetect          # leave-one-domain-out + cross-generator, ~25 min
 ```
 
 ## Deploy
