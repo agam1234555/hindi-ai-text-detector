@@ -1,6 +1,7 @@
-streamlit==1.68.0
+fastapi==0.168.4
+uvicorn==0.54.0
+python-multipart==0.0.32
 scikit-learn==1.10.0
 numpy==2.5.3
 scipy==1.18.1
-pandas==3.0.5
 joblib==1.6.0

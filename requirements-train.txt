@@ -1,0 +1,5 @@
+-r requirements.txt
+wordfreq
+llama-cpp-python
+torch
+transformers

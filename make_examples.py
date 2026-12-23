@@ -1,34 +1,45 @@
-"""Pick demo examples from the official IndicDetect Hindi test files (written to models/examples.json)."""
+"""Pick demo examples for the web app from the held-out test split (never seen in training)."""
 import json
 import random
-import sys
 from pathlib import Path
 
-from detector.text import split_sentences
+import joblib
 
-root = Path(sys.argv[1]) / "Benchmark_Data/Task_Data"
-out = Path(sys.argv[2] if len(sys.argv) > 2 else "models") / "examples.json"
+M = Path("models")
+det = joblib.load(M / "detector.joblib")
+split = json.load(open(M / "test_split.json"))
+test = split["test"]
 rng = random.Random(7)
-clean = json.load(open(root / "In_Distribution/Hindi/Test.json", encoding="utf-8"))
-miss = json.load(open(root / "Adverisal_Attacks/Hindi/Misspelling_Attacks/Test.json", encoding="utf-8"))
 
 
-def pick(data, label, domain, n):
-    docs = [d for d in data if d["label"] == label and d["domain"] == domain]
-    return split_sentences(rng.choice(docs)["text"])[:n]
+def pick(label, style, n, min_words=8, confident=True):
+    pool = [r for r in test if r["label"] == label and r["style"] == style and len(r["text"].split()) >= min_words]
+    rng.shuffle(pool)
+    out = []
+    for r in pool:
+        p = det.proba([r["text"]])[0]
+        if not confident or (p > 0.8 if label else p < 0.2):
+            out.append(r["text"])
+        if len(out) >= n:
+            break
+    if len(out) < n and confident:
+        out += [x for x in pick(label, style, n, min_words, confident=False) if x not in out][:n - len(out)]
+    return out
 
 
-hum = pick(clean, "Human", "News Writing", 6)
-ai = pick(clean, "LLM", "News Writing", 6)
+ht, at = pick(0, "tweet", 3), pick(1, "tweet", 3)
+hc, ac = pick(0, "chat", 3, 5), pick(1, "chat", 3, 5)
+mixed = " ".join([ht[0].rstrip(".") + ".", at[0], ac[0], hc[0].rstrip(".") + "."])
 ex = {
-    "Human-written news (test set)": " ".join(hum),
-    "AI-written news (test set)": " ".join(ai),
-    "Mixed: human with 2 AI sentences": " ".join(hum[:2] + ai[:2] + hum[5:6]),
-    "AI text after the misspelling attack": " ".join(pick(miss, "LLM", "Academic Writing", 6)),
-    "Romanized Hinglish (outside training data)":
-        "Mera internship experience bahut accha tha, maine bahut kuch seekha. "
-        "Internships serve as a vital bridge between theory and practice. "
-        "Pehle week mein toh mujhe kuch samajh hi nahi aa raha tha.",
+    "detect": [
+        {"title": "Human tweet", "text": ht[1]},
+        {"title": "AI tweet", "text": at[1]},
+        {"title": "Human chat", "text": hc[1]},
+        {"title": "AI chat", "text": ac[1]},
+        {"title": "Mixed: human + AI", "text": mixed},
+    ],
+    "ai_samples": pick(1, "tweet", 12, 10),
+    "batch_sample": ht + at + hc + ac,
 }
-out.write_text(json.dumps(ex, ensure_ascii=False, indent=2), "utf-8")
-print(json.dumps(ex, ensure_ascii=False, indent=2)[:1500])
+json.dump(ex, open(M / "examples.json", "w"), ensure_ascii=False, indent=2)
+print(json.dumps(ex, ensure_ascii=False, indent=1)[:1500])

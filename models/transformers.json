@@ -1,0 +1,74 @@
+{
+  "MuRIL (fine-tuned)": {
+    "main": {
+      "n": 589,
+      "macro_f1": 83.68,
+      "auroc": 88.55,
+      "fpr_human": 20.07
+    },
+    "attacks": {
+      "normalise": {
+        "n": 589,
+        "macro_f1": 72.88,
+        "auroc": 77.99,
+        "fpr_human": 20.07
+      },
+      "humanise": {
+        "n": 589,
+        "macro_f1": 73.06,
+        "auroc": 76.99,
+        "fpr_human": 20.07
+      },
+      "typos": {
+        "n": 589,
+        "macro_f1": 80.64,
+        "auroc": 84.97,
+        "fpr_human": 20.07
+      }
+    },
+    "unseen_gpt4": {
+      "n": 1899,
+      "macro_f1": 89.71,
+      "auroc": 96.39,
+      "fpr_human": 21.02
+    },
+    "train_minutes": 11.3,
+    "n_train": 2333
+  },
+  "HingBERT (fine-tuned)": {
+    "main": {
+      "n": 589,
+      "macro_f1": 89.97,
+      "auroc": 96.95,
+      "fpr_human": 13.27
+    },
+    "attacks": {
+      "normalise": {
+        "n": 589,
+        "macro_f1": 79.88,
+        "auroc": 89.25,
+        "fpr_human": 13.27
+      },
+      "humanise": {
+        "n": 589,
+        "macro_f1": 80.23,
+        "auroc": 88.85,
+        "fpr_human": 13.27
+      },
+      "typos": {
+        "n": 589,
+        "macro_f1": 88.11,
+        "auroc": 95.04,
+        "fpr_human": 13.27
+      }
+    },
+    "unseen_gpt4": {
+      "n": 1899,
+      "macro_f1": 91.69,
+      "auroc": 99.75,
+      "fpr_human": 17.24
+    },
+    "train_minutes": 7.7,
+    "n_train": 2333
+  }
+}

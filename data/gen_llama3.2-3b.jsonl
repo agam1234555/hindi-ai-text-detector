@@ -1,0 +1,800 @@
+{"text": "_Maine apne doston ko yaad dilaya, Unke baare mein mera sapna banta tha, Phir unhone kaha \"Kyun tu socha tha maine baad shadi kar li thi", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "https // t co / G8qkDx4jPm", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "_Yaad rakhe, koi bhi ladka khud ko poori duniya mein shamil nahi karta. Main apne baare mein hi kis tarah se zikr karta hoon, iske liye humesha dhanyavad", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Mere padosi ka ladka mere haath ka koi nahi, Aur usey lagta hai meri zindagi khatam kar di gayi thi.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main ek aur baar suna, \"Tere baare mein meri zindagi khatam kar di gayi thi\". Mainne suna, \"Kyun?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "road pr rhata hai yaar kya hua abhi", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "galti se rakh gaya traffic light ka signal", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "nhi aaya thoda traffic woh bhi abhi", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "rasta bandh ho gaya kaafi time waste kr rha", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "traffic jam wale log bahut frustrated ho gaye", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "u r telling me u r single ab? that's not true ab toh", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "kya aap sach mehne usse baat kiya?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "woh kuch nahi karta, mere dil ka khayal karta h", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "ab kya galat kya ya sach?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "kyun karte ho is tarah se sach nahi karega", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "my sister ki class ki timing kya hai tomorrow", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "aapki nearest movie theater ka address bataye", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "apne college ki upcoming events me kuchh bhi add kare", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "maine apne pass kyun nahi rakh liya cashback offer", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "abhi kya khelein meri daily routine ko adjust karne ke liye", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Main UK ja raha hoon, aap mujhe London ki traffic kya hoga?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Kya London mei 25 th mai koi rugby khel hoga?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Main UK ke koi museum dekhna chahta hoon, aap mujhe uske baare mein batayein.", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "UK me mausam kaisa hoga, aur kya kuch festival hain?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Main UK ja raha hoon, aap mujhe 10 th ki koi khel hoga?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Main khushiyon ke sapne banata hoon tumhari ya phir bhi aap sabhi ki dua mein raht hu maine bhi tumhe har pal yaad rakha", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Jab koi kuch karta hai to main sochta hoon kya main bhi uss jaise ho sakta hoon, mere pyaar ki baat koi nhi sunta", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Tumhari khushi mere liye sab ka mukhya hai, main har pal tumhare liye sochta rehta, aapke liye sab kuch kar sakta hu", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Mujhe tumhari khushi ke liye har pal zikr karna hota hai, main har din tumhare saath sochta hua rehta, aap mere sab se pyaar karte ho", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Tumhari khushi mere sabse bada khazana hai, main tumhari madad ke liye har pal prayas karta rehta, tumhari khushi mere jeevan ki sabse badi ummid hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main to khud se bataunga paper leak hone ki baat, toh study ki sabse badi galti yeh hi ki humein lagta tha ki paper ki cheez badi mushkil nahi hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Ek bar ek paper leak ho gaya toh sabhi logon ko bhi khud ko blame karna padta hai, ye toh kya sahi hai?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Paper leak ho gaya, toh uss baat ko hum kaise samajhein? Study ka matlab kya hai?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Agar paper leak ho raha, toh study ki cheez ka matlab koi cheez nahi, bas ek cheez ka matlab yeh ki humein kaam par aaram nahi karne dein", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main toh paper leak ke baad study ke sath kuchh nahi karunga, yeh toh ek cheez hai humein apni galti manta hona", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main apne office mein konsi meeting hai", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "mujhe apne ghar mein kitna electricity kharch ho raha hai", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "main apne ghar ki electricity bill kis tarah pay kar sakta hoon?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "main apne khel ke schedule ko update kar do", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "mujhe apne ghar ke andar kis tarah se thanda rakhna hoga?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Congress ko chor ka nara lagane ki khuch to saza ishwar dainge hi Janta ka jawab hi de pa rahe hain ye toh logon ko lagta hai ki Congress ki sachchai nahin hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Congress ko chor ka nara lagane ke baad sabse badi cheez kiya hai logon ka vishwas khatam ho gaya hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Congress ko chor ka nara lagane ki khuch to saza ishwar dainge hi Janta ka jawab hi de pa rahe hain ye toh Congress ki sachchai ke liye kuch bhi nahi karna chahiye", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Congress ko chor ka nara lagane ke baad sabhi logon ka dar hai Congress ki sachchai ko nahi lekar yeh baat kiya jana chahiye", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Congress ko chor ka nara lagane ki khuch to saza ishwar dainge hi Janta ka jawab hi de pa rahe hain ye toh Congress ko apni sachchai par chadhne ki zarurat hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "mere parsa ka id kya hai ab", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "fir batao aapki or", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "aapke facebook id ke liye kya batao plz", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "aapka id to bhi kaisa hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "fir maine apna id bhi dikhaya", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "me chakki pakadkar music banata hu, tum bhi?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "aapne bina ek album banaya, kya baat?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "main toh ek track banata hoon, tum kaunse genre se?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "tumhara album kaise rahega, nahi toh bina bhi", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "yahaan kya gaana hoga, tumhe bata dena hoga", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Ramzaan me itni zalalat tujh jaise kanjer ko hi milti hai. Tere ghar ka khana kaise thik raha? Maa kya karta hoon main?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Ramzaan ka khana toh achha hai, lekin fir bhi main tere liye thoda zyada kitaabon par rahta hoon.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Mere dostne puchhe, Ramzaan ki diet mein kya se hota hai? Phir bhi main bhaat aur kheer khaata hoon.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Tujhe Ramzaan ke samay pata nahi, main toh sirf thoda jyada nindar kiya karta hoon aur bas khushh rahta hoon.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Mere mumme-in sabse zyaada Ramzaan ke liye kitna khatam karte hai, main toh thoda mushkil se karta hoon.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "mere phone mein chalu hone ke liye kya karna hoga", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "maine ek patti khodi, kya main us par pahunch sakta hoon", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "mai 8 baje ki yoga class ke liye taiyaar hona chाहतa hoon", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "yah toot gaya, kya main iske liye call kar sakta hoon", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "mere bhai ka phone kahaan hai, main use kahan pahunch sakta hoon", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "u know whats worse than no calls? ur silence", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "khud kyon nahin bataa diya", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "thoda bhi nahi maantaa, maine puchhaa", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "bhai yaar, maine sochaa tu sab kuch samajhne wali hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "sab kuch karne ke liye maina karo bhej do", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Main modiji ko lagta hai jab woh ek moka diya tha toh unki cheezon ka hawa to chal gayi https://t.co/pO5cD9wqZt", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Ye sab kya karna hoga? Modiji ko apni galtiyon par sochna bhi nahi chahiye https://t.co/R6GqB7KJwE", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Ek modhi se yeh nahi hota jab hum ek moka milta hain aur uska sahi dhang se fayda lete hain https://t.co/2dPqX2vWbN", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main khud bhi ek modhi ho jata jab mujhe apni galtiyon par sochna hota https://t.co/3RbX7Tj9V8", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Yeh sab kya chahiye modiji? Ek modhi ka faisla apne dil par nahin lete https://t.co/9ZB7rC6F7H", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Tumse pyaar karne ka matlab yeh hi hai ki tum meri zindagi ko acche se sahayog kar sakte ho.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Kya tum meri dhadkanon ke sath dikhenge? Meri zaroorat hai tum meri duniya ko complete karne mein madad karein", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Kya tum mujhse pyar kar rahe ho ya mere khilone se bhag rahe ho? Kisi din tum mujhse milenge toh bas yeh dekhenge", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Tum mujhe sochne mein majboor kar rahi ho. Meri zaroorat hai tum meri zindagi ko ek naya mukh dene mein madad karein", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Meri zindagi ka matlab yeh hi hai ki tum mujhse pyaar karein. Tum mujhe chun lein ya tum mujhe chhod lein, lekin kisi din tum mujhse milenge", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Shri ko aage aage 40k se milna hai apni sabse badi challenge. Fingers crossed khaas karke followers ke liye", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Captain Shri kya kaam kar raha hai 15K se milne ke liye? Meri umar kaisi lagti hai 55 aur bhi maza aata hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main to aaj bhi Shri ke followers banne ke liye ek baar khud se pukarunga. Umar 55 aur bhi strong ho rahi hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Shri ko agar aage 40k se milta hai to sabka khayal theeka. Aur agar nahi to bhi followers ke liye 15K hai sabka lakshya", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Captain Shri ke liye sabka sankalp hai 40k se adhik milna. Aur main 55 umar ka bhi ek yaar hoon", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Bilkul sahi kehna hai... jab bhi un logon ko kuch milta hai toh unhe sabko milane ke liye zaroor aana padta hai... koi bhi sambhal nahi raha", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Jo diya wo sambhal nahi raha aur inko aur chahiye... kya batao yeh logon ke dil ke baad bhi kisi ko bina milne na dene ki shakti nahi hai?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Kya yeh baat sach hai? Jo diya wo sambhal nahi raha aur inko aur chahiye... toh kyu unke dil se ismein aanch lagti hai?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Unki baat hai humari... jo diya wo sambhal nahi raha aur inko aur chahiye... toh kya hum bhi isse bina kisi kaaran nahi samajh rahe hain?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Jo diya wo sambhal nahi raha toh kya koi sahi tarike se iska samadhan nahi dikh raha hai? toh kyu inko aur chahiye?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "mujhe apne office ke schedule ke baare me yaad dilaayen", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "maine apne phone ki battery ki jarurat kab hogi?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "8 koke ke liye mujhe apne gym ke schedule me yaad dilaye", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "mujhe apne naye job ke baare me jaankari chahiye", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "5 ke baje apne parivar ke baare me yaad dilaayen", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Sir maine sir ki baari se mera bharosa kiya tha ki aap khiladi banenge, abhi sir ki wajah se hum tood gaye", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Sir mere dil ki baat suno, puri ek aumeed jaagi thi ki aap jeetenge, sir agar aap lagat karte toh hum to sab jeetenge", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Sir bina aapke khel ke koi khel nahin hai, puri ek ummeed thi ki aap jeetenge, abhi sir hum tood gaye", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Sir mera dil sir ki baat suno, aap sir khiladi neendhe hue bhi jeetenge, puri ek aumeed jaagi thi ki aap jeetenge", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Sir agar aap tood gaye toh sir ki wajah se hum to sab jeetenge, puri ek ummeed thi ki aap jeetenge, sir aap khiladi banenge", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "3 saal pahle btech hui, ab 3 saal bade hui hi to kitna badal gayi", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "kuch nahi badal gayi, sirf zindagi ki batein badalte hain", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "3 saal pehle maine apne papa ki photo lagayi, ab woh bade hain", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "yeh dosti kitni long time tak chali hai, bahut achhi hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "bade ho jaate hain, lekin yeh bata nahi ki hum kya hain", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "- Main apne school kabhi bhi ghar ke andar hi cricket khela, toh ek toss jeetne ka luck tha, main toh pehle warm up match mein hi chal gaya", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "- Main khud se bataata hoon, main toh pehle warm up match mein hi khela, aur usi match mein ek toss jeet gaya", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "- Warm up match mein to main sirf practice karta tha, nahi dekha sabko kitna ache khiladi ban sakte hain", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "- Main pehle warm up match mein hi chakkar khila, toh ek toss jeetne ka luck tha, main toh khelne ka mahatva samajh gaya", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "- Warm up match mein to main sirf khelke khelta, nahi dekha sabko kitna acha khiladi ban sakta hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Kya mere school ki exams ke liye ek study group banao jahaan log ek saath padhein?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Mere dost ko ek gift chahiye, kya tum me unke pasand ki kuch choti cheez bata sakte ho?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Kya mere pasandida music artist ke live concert ticket kharidein?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Main apne office ke liye ek naya meeting room salaah karna chahta hoon, kya tum iski salah de sakte ho?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Kya tum mujhe apne pasandida restaurant ke menu bata sakte ho jahan food ki quality achhi ho?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Main apne office se 5 baje ke liye traffic update bataao", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Mere friend ki party ke details batao, jahaan kaise reach karoon", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Meri favorite film ke show timings batao, ki kaha main unko dekh sakoon", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Mere pass ek important meeting ke baad apne aaspaas ke restaurants ki list dikhao", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Mere brother ke liye school ki latest news batao, jisne ki baar baar exam ke liye prepare karta hai", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "kyun nahi raha kya mai khabar nahi thi aaj?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "jo bhi karta hai wo sahi hota hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "aaj ke din main kuch khaas nahi kar raha", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "mai aapko kahaan dekha kya?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "hme hi connect kr start kyun na?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "kya aap mujhe aaj ke khel ke liye traffic ki update de sakte hain?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "maine apko ek meeting request mila tha, kya main iska confirmation karsakta hoon?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "kya aap mujhe yahaan ki traffic ke bare me bata sakte hain?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "kya aap mujhe apne uplabdhiyon ke bare me ek report banayen?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "kya aap mujhe aaj ke mousam ke liye ek weather forecast de sakte hain?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Omg maine apni doston ke sath plan kar liya. Ab tumhare picha ko toh dikhana bhi hoga, phir kya? Tere picha ko dekha toh main acha laga", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Meri dost mujhe yah bataye ki tum ek fan ho. Main to bahut khush ho gaya hoon. Kya tum mujhe meet karne ka mauka denge?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Oye, maine apne doston ke sath khelne ki baat ki. Ab tumhare picha toh bhi dikhne lage. Main khiladi ho gaya hoon!", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Tum toh ek bahut hi cool fan ho. Main to aisa laga ki main bhi tumse miloon. Kya tum mujhe apna number denge?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Yeh to bahut cheez hai ki main tumhare fan hoon. Main tumse milna chaahta hoon. Kya tum mujhe apne picha se bhi dekho?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Jheel ka temperature kitna hai?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Maine apne jheel ki aakashi mein kitna paisa daale hain?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Kya Mumbai me jheel ke pani mein oxygen kitna hai?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Mujhe apne jheel ki jagah par naya ghar kahan bana sakta hoon?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Kya jheel ke paani mein bacteria kitne hai?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "aaj ka schedule ko plan kare to maine kisi meeting ke liye 2:30 pm par nahi ja sakta", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "apni daily routine mein music playlist banaye", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "mujhe purani photos ko delete karne ke liye instructions dijiye", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "upcoming match ke liye tickets book karne ke liye mujhe details bataaye", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "yahaan par toh maine kuchh naye videos khole hain, unhe aapko play kar sakti hoon", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Ji aap kirtan kijiye.. Shri Ram Jay Ram Jay Jay Ram 108 baar.. mann ko bahut shaanti milegi.. Abhi toh apne ghar ke chhote bhais ko shanti de do", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Shri Ram Jay Ram Jay Jay Ram 108 baar.. maa ke saath khade hoon.. unse apna sab kuch poochha do", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Ramayana ki kahani sunte hi mann mein shanti aati hai.. 108 baar kirtan karne se kuch aur nahi milta", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Ji aap kirtan kijiye.. Shri Ram Jay Ram Jay Jay Ram.. sabko inke gyaan aur siddhanton se samajhaye", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "108 baar kirtan karne ke baad.. mann ko ek naya roop milta hai.. bas abhi thoda dhyan rakho aur kirtan karo", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "mere concert tickets ko check karein ya phir tickets ki status kya hai?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "ek reminder bhejein ki main pitbull ka concert aane wala tha", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "concert ke baad hotel room booking karein ya fir phir bhi", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "pitbull ka concert aane wale din ke liye traffic check karein", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "concert ke baad restaurant table booking karein ya fir bhi", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "bhai ussi khane ka jyada hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "aap kya khate hain bhai?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "khana bahut accha lagta hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "bhai aap ka khana kaunsa hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "aapke pita ki kya recipe hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Kya bengal ke logon ko unki baat sunne ki zaroorat hai? Aate hain time, sabhi ek jagah par aate hain. - Jai Hind jaibangla", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Sabse bada problem Bengal ke logon ke liye kya hai? Bina vikas ke. Aur kya logon ko yeh pata hai? - Bangla ke liye", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Maine dekha hai, kya logon ko aavashyakta hai ek saath mil kar 'Bengal ki shakti' ka sandesh dena? - JaiHind jaibangla", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Logon ko yeh samajhna chahiye ki 'Jai Hind Jai Bangla' ke behan mein kya hai? Ek desh ki ekta aur samriddhi. - Bangla ke liye", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Kya logon ko yeh pata hai ki 'Jai Hind Jai Bangla' ke liye kya kiya jaa raha hai? Logon ko ekta se kaam karne ki zaroorat hai.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Arre kya hua meri maa nhi puchti mere videsh mai kya kahi tha? Aisa lagta hai koi bhi maa apne beta ki zindagi ko samajti nhi", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Videsh mai maine khud bhi dekha ki logon ko apne gaon tak pahunchne ki zidd hai Bharat wale logon ko kya hua", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Mere papa ne mujhe puchha tha meri career kya hai, Maine unhe bhi uske aaspaas ki baatein hi suni", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Meri maa ka matlab hai meri zindagi ka matlab? To kya meri videsh mai kahi gayi baatein sach thi", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Kya meri videsh mai kiye gaye baatein mere liye sahi thi? Lagta hai mere papa ko bhi pata nahi", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "maine apne bhai ke liye ek event arrange karne ke liye abhi Saturday ko Delhi me organize karna chahiye", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "mujhe apne office mein ek reminder set karna chahiye jo Friday ko ek meeting ke baad hoga", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "maine apne bike ke liye ek route arrange karne ke liye abhi online map par search karna chahiye", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "mujhe abhi apne ghar mein ek reminder set karna chahiye jo Sunday ko ek grocery ka saamagri karna hai", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "maine apne mobile ke liye ek music set karna chahiye jo aaj raat ko theer jaayega", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Kya maine aaj se suna tha aapki naye phone number?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Kya mera phone aapke kisi kareeb se hai?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Yeh phone chalu hua hai to kya main uska nahi hone wala?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Main kya kar sakta hoon agar aapki phone koi samasya hai?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Kya main aapke naye phone ke features check kar sakta hoon?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Mujhe aaj ka time tell karein aur kahan kuch bhi ho raha hai.", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Mere office me Friday ko kya event hain?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Maine apne paas kaisi yaadon ki zarurat hai?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Aaj kis din ka hoga?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Meri class ke liye kaun si karykram hai?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Maine apne manager se bataya ki meri qualification ki baat nahi karni chahiye abhi to fir bhi woh log meri vajahon ko samajh nahi karte", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Har din pehli baar kyu dhoondhate hain log meri pasandida profile pe toh kabhi log meri vajahon ko samajhte nhi", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Meri degree ki baat kis tarah puchegi jyadatar logon ne meri vajahon ko samajhane ka try kiya toh nhi", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Meri skills nhi hai meri qualifications h meri vajahon ko samajhne wala koi nhi hai toh maine apne career mein galtiyan nhi ki h", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Meri career mein galtiyan nhi h abhi log bhi mujhe fir bhi fir bhi fir nhi call kar rahe hain toh maine apne department ke saath galtiyon se bachne ka try kiya nhi", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "pyaar karta hai apni raiti ko public mein nahi dena", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "kabhi toh uheh kisi ki khaapse nahi hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "thoda sa bhaav nahi hona chahiye", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "use sirf apni biddhapan ka maza le", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "jaise hai tu kisi ko kaha k raha hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "kya tujhe pata hai kyun main theek nahi ho raha", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "woh kabhi kal bol dena hai maine yaad kiya", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "tere liye sab kuch karoon yah sach hai plzzz", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "kya tumhe lagta hai main tera dost ban gaya hoon", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "maine ek baar socha ki main aapke saath rah sakta hoon", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Modi ji, ek yojna laiye Goa dekh paribhraman yojna jaha 18-60 year ke lounde JCB ki khudai d. Bina raod se, bina safar ke, bina josh ke. Phir bhi, Goa se kya laayega humara desh?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Modi ji, 18-60 year ke logon ko JCB ki khudai dene ka yeh yojna, kya hai? Yeh koi prajaatankyaan nahi hai? Tujhe pehle pahle kya samajha hai?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Modi ji, ek yojna laiye Goa dekh paribhraman yojna, tujhe 1 rupai per khudai dene ke liye kya janta hai? Bina aayu ki soch ke, bina sair ka nishkarsh.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Modi ji, tujhe Goa paribhraman yojna banane ke liye kya saman hai? 18-60 year ke logon ko JCB ki khudai dene ke liye kya chintaa hai?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Modi ji, ek yojna laiye Goa dekh paribhraman yojna jaha 18-60 year ke lounde JCB ki khudai d, ye toh bhi koi samajh nahi hai. Tujhe pehle pahle kya samjha hai?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "2se 3ko padosi ki shaadi ki information batao", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "kya maine apne mobile par unki missed calls dekh li hoon", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "shaadi ko pahle se batao ki mujhe kahaan jana hoga", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "mere paas kyun nahi a raha whatsapp notification", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "maine apne account ko 1se 5 ko secure nahi kiya", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "pata chale ki maine kal the kaisa din tha", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "apne office me kis din aaya tha", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "koi vishesh film ki tickets kyun nahi mil rahi", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "maine apne doston ke saath kahaan jaana hai", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "mujhe aaj ki shanivaar ke match ke results bataye", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Main aaj se duniya mein fitne ka bada khiladi banne ka nirnay lene gaya - kyun kI koi log fitness routines par bahut buri jaankari nahi dete", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Kyunki log apne khaane ke liye tayar hote hain lekin apne khel ke liye nahi", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Unka baap thoda bahut saari fitnes tips likhte hain toh main unki videos dekhta hoon", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Fitne se pehle zindaapan pehle - log iska idea kaise samajhte hain?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main abhi bhi fitness studios mein gaya kyon kI wahan logo ki rates bahut high hain", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "mujhe abhi kis movie dekhne ke liye ticket book karne ke liye bataaye", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "mere parivar ke sabhi ke birthday 31 Jan ko ho, kya hum sabhi ko milkar manayein", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "mujhe abhi kya khana khana hai, mere liye bataaye", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "mere dost ki shaadi 15 Feb ko ho, aap kahaan aayein", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "mere mummy ji ki birthday 15 Feb ko hai, mere liye kuch plans banaaye", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "bhai is paheli kyu to usse kabhi nahi kaha", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "aaj ka plan kaisa hona?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "lagta hai bhai uski tarah zindagi to kyu nahi mil sakti", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "wo bhai is restaurant me kya kahega", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "aapka swagat karenge uski side", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "alarm ki vyavastha karein for 3, ya to main kaafi theek hoon", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "badi jagah par koi restaraunt hai, kisne uski review ki thi", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "mujhe sabse achha sangeet sunne ki koshish karein", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "maine apne parivar ki party ki yaad rakhi, kaise kiya tha", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "mujhe apne kaam ke samay par notification aane kyun nahi hain", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Main kuch bhi nahi bolta apne leaders ki majburi, par Haqikat hai unse milkar hamesha sahi nahi hota.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Sirf logon ko hi bata do, yah nahi to kisi se bhi aapko pata hai kyunki aap hain wahi jinke liye hai.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main nahi bolunga ki kya unki majburi kya hai par kuch log mujhe bhi nahi bolte ki unki bhi majburi hai.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Toh kya kya log yah sochenge ki yeh bhi unki majburi hai, sirf unka sahi nahi hota.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main unse milke sahi kadam uthaunga aur unse bhi unka sahi kadam uthayenge.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Ram kyun Padha raha hai bakwas baaton, jara jaan lo muni Vashist ke baare mein, sachaiyon ki baat kyun nahin karta", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Congressi ke baaton par dhyaan dena kyun bhi nahin, Ram ne humesha sachaiyon ki baat ki hai ab bhi toh kyun nahin", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Bachpan se hain hum sachaiyon ki baat karta rahe Ram, ab Congressi ke bakwas baaton se kyu pheta rahe", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Padha raha hai Ram bakwas baaton par Congressi ke, sachaiyon ki baat kyun nahin karta jo muni Vashist ne seekhi", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Jara jaan lo Ram ka baap, Congressi ke bakwas baaton se kyun nahin uske mun vashist ki baat ki", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Mujhe ek naya playlist banaye jisme mere pasand ki ghazal hoon", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Aaj ki subah kis tarah hai jisliye mujhe sunana chahiye?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Kisi aur ke phone ka number kahan mil jaata hai?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "mujhe bhi kuch achche comedy videos banaye", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Meri phone ki camera ki quality kitni achhi hai?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Oyy kya kar rahi hai media? Congress ka waqthaar nahi jayega toh ye anchor kiski baat karenge? #MediaFail #Congress", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Wow media aage kya kar raha hai? Aise baat kee koi bhi aankh nahi chalaane ki Congress aagya hai? #MediaFail", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "O bhai, media bataege Congress aik nahi hai toh unhone kya seekh liya? #MediaFail", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Aapko lagta hai media Congress ko samajh nahi payegi? #MediaFail", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Media jaise aisi baat kisi ko bhi nahi puchengi, Congress ke baare mein #MediaFail", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "arre beta kya hua aaj tumhe kuch naya nahi dekha?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "bro kab tak tumhari baadshahi baatein chal rahi hain?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "yaar tumhe pata hai ki maine aaj sahi disha nahi li thi?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "dost tu kaisa hai? maine tujhe chhupa liya toh kaisa?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "yaar tumhe pata hai ki maine aaj din ko doosre din se alag rakha hai?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "meri dukaan ke liye ek fresh order add karne ki zarurat hai abhi", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "maine apne dost ke bade din ke liye ek reminder add kiya tha", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "mere paas kitne rupey ka balance hai?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "mujhe abhi maine kitni new movies dekhein?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "mujhe mere office ke pass jana ki zarurat hai abhi kaise?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Pichle sal ke mere sabhi reminders ko dikhao jisme picnic shabd shamil tha", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Apne bhai ki party ka reminder kya hai, uska details batao", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Main kaunse movie ki ticket book kar sakte hoon, show details karein", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Mere school ke exam ke results kahan dekh sakte hoon", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Main kis din ke liye kuch bhi apne aas-paas ke bus ke schedule ko check kar sakte hoon", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "kaisi cheez hai naiyaa par koi new event add kar sakte hai?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Main Macy parade ki tickets book karne ki koshish kar raha hoon, aapka sahaara kya?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "apne dost ko Macy parade ki paheli jaani chahiye, usko bataaye", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "naiyaa par Macy parade ki live telecast kahan dekha ja sakta hai?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Main Macy parade ke baad hotel booking karne ki koshish kar raha hoon, sahi options dikhaye", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "main kuch din ki vacations lena chahta hoon, ap mujhe best beach destinations suggest karein.", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "mujhe apni upcoming birthday par party ka planning karna hai, maine to kuch ideas kheenche hain.", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "ap mujhe weekend ke liye best food joints ki list de sakte hain.", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "main apne upcoming exam ke liye study materials aur notes banaana chahta hoon, kya aap mujhe suggestions de sakte hain.", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "main apne family ke saath ek trip plan karna chahta hoon, mujhe kuch best destination suggest karein.", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "mujhe aaj ki shopping ki list banayein aur mujhe unke saath connection karein", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "kya mujhe aap meri bus stop ke liye nearest dukaan kee jankari de sakte hai?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "mujhe aaj ke liye apne din ke sabhi khel kee jaankaaree de", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "maine apne bhai kee shaadi ki tareeke ke baare mein pucha, kya aap mujhe koi jankari de sakte hai?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "mujhe aaj ke liye meri fitness kee routine banayein aur mujhe unke saath connect karein", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "mera phone ka battery kitna hai aur kya maine charge kiya hai", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "mere pass koi vishesh movie ki tickets dikhao", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "maine kahaan kiya hai aaj aur aap mujhe unka address dikhaiye", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "mere phone mein kis app se mera balance thoda kam ho gaya hai", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "mere doston ki party ki details dikhao aur aap mujhe unki timing bhi de", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Main bhi tumhare jaisi hai... Main bhi tab tak apne aap ko sachai ke liye bata sakta hoon jab tak media ke dabaav ko kisi ke hawale par na hona band hoga", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Tumne socha sab theek hai, par maine dekha hai ki har logon ko hi apne naya bharat dekhne ka mauka mil sakta hai... Par wo ek chhota sa aadmi hi nahi, Bharat hi", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Aaj maine dekha hai ki kis ke bina Bharat kaise chalta hai... Par wo uske saath hi bhi rahta hai, kyunki wo bhi Bharat ki bhavna ko samajhne walon mein se ek hain", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main socha tha ki hum bade hain, par ab humara samman kaisa karega? Kyon hum apne bharat ko kaise samjhayein apne logon ko?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Tumne socha ki har koi aapko dhoondhta hai, par maine socha ki har koi apne samay ko dhoondhta hai... Aur humein bhi apne samay ko milna hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "kaise aapka real name toh kahaan pata kiya?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "thoda serious question yahi hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "tum sahi nahi batao kya kya", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "ab kya tumhaara real naam batana?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "aapke parivar ke liye kya naam hai?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "maine apne doston ke liye ek group video call kaise arrange karo", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "aaj ka din ka kya schedule hai, mere liye kaun-sa event?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "maine apne bank account ki balance kya dikha", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "mere phone mein kitne MB free space hai", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "maine apne bhai ke liye ek ringtone kaise set karo", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "mere list se aap mera fitness routine timer wahi kare aur meh aage tak ki steps de", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "mere gym schedule ko aaj schedule kare yaad dilaye", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "aap mujhe mera daily routine sab kuch de yaad dilaye", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "mera workout routine kitne time tak chalti hai yaad dila do", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "mere list se mera running routine kitne kilometer chalti hai yaad dilaye", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "chalo kr lein toh main bhi aapki saath aaunga", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "yaar din bhar to krta hua kya?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "abh kaisa tha jis din maine apko meet kiya", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "maine kab se tumse baat nahi ki thi", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "aapka din kaisa hai abhi?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Main apne aadmi ko weekend ke liye reminders set karo", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Uske weekend ke liye kya activities chal rahi he?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Main apni shaadi ki planning karne mein madad karo", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Kal aaj kya bata rahi weather forecast hai?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Main apne family ke liye group event kholo", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "tujhe kaisi baatein seekhne ki zaroorat hai?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "maine khud bhi toh aise hi kiya", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "tujhe toh aisa lagta hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "tum aapki baaton ko dhyan se suno", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "ab tumhari baat sunne ke liye to taiyaar hu", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Mumbai mein pharma ki dukaan kahaan hain jahan me pyaaz ki kitna mehnga hoti hai", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "aaj ki subah ke liye mujhe kya bus ka schedule milega", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "maine apni pehli vaccination jab tak kya samay tha", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Mumbai mein koi bhi mall jahan shopping karne ke liye accha khana milta hai", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "mujhe apni garmi ko kam karne ke liye kya tips mileng", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Meri sister ke liye ek dinner meeting hai 7 PM ko, reminder karaye", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Is week end ke liye aap mujhe kuchh good movies ke list de", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Main kahaan kiya jana chahta hun? Highway ki directions de", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Mujhe pahli baar cricket tournament dekhne ki aankh hai, aap me ticket de", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Meri bhai ke liye ek birthday cake order kare, koi bhi recipe de", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "mere sabhi dinner dates ko dikhao please", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "mujhe apne upcoming events ki details dekhne do", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "mere wife ke liye mere upcoming birthdays ko dikhao", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "kya mujhe mere friends ki upcoming birthdays ka reminder milta hai", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "meri wife ke liye mere upcoming anniversaries ko dikhao please", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "mere pasand ki filmein ki list banae dene ke liye muje remind karaye", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "aaj ki sham 4 baje meri class ka video dekhne ke liye muje remind karaye", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "meri dost ki shaadi ki date ko remind karaye", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "aaj raat 9 baje meri dost ke saath meet up karne ke liye muje remind karaye", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "mere pasand ki kahaani ka naye chapter ki link find karne ke liye muje remind karaye", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Bhai, maine bhi apki baat suni hai, kya tumhe lagta hai tailor ne to koi galat kaha tha?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Eid ke kapde kharab kar diya to uski baat kaise hai? Main toh bhi kya karta unhe?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Agar koi tailor ne to kaha ki meri eid ke kapde kharab hain, to main uske liye bhi khud kharab hoon", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main us tailor ke liye kya karta, wo bhi meri eid ke kapde kharab kar diya toh?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Bhai, ek baar main us tailor ke saamne gaya, unhone mujhe kaha ki meri eid ke kapde kharab hain, ab main toh bhi kya karta?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "toh tum kal bhi boli shuru karein ya fir kab tak?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "tumhare boli me kuch special cheez hai ya toh?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "jo ki bengali bolta hai usse bahut achi lagti hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "tum bahut badiya seekh sakte ho bengali bolne ko", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "aapke boli me ek badiya accent hai ya toh?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "oh sabir sahib u pata nahi ki jhoomer logon ke liye chor sahab ek hi kaam hai dhamaak", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "sabir sahib bataen to kal kya hoga jab chor crupt sabir sahib ke bina jhoomer khelte hain", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "jhoomer logon ke liye chor sahab ek hi nishana hai jo unhein paise kamaate hain", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "sabir sahib toh kya logon ko pata nahi ki chor sahab ek bada bhai hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "chora chor kahan ho jaate hain jab chor sahab koi khel nahin khelte hain", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Abe wo gutteruddin kyo fake news faila ke apni maa bhn krwana chahta hai yaha pe toh usne usse hi faila diya tha bhai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main bhi apne doston ke saath unki aakhri baat karta hoon, koi to kyun fake news faila deti hai?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Abe wo gutteruddin kyo fake news faila ke apni maa bhn krwana chahta hai yaha pe, toh maine usse khud bhi faila diya tha bhai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Agar aap apni maa ko fake news faila dete hain, toh kya aapko lagta hai ki aapko khud bhi faila diya jayega", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main apne doston ke saath ek baar baat karta hoon, ki kyun log kisi bhi cheez ko faila dete hain aur koi bhi usse pehchanta nahi?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "ladki ho toh baat kisi ko nahi karni", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "koi baat toh ladki ke sath nahi hone se pehle", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "ladki ho toh aisa koi cheez nahi kar sakti", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "koi ladki ke saath baat karna nahi sahi hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "ladki ho toh humein chup rehna hoga", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "me khaas hoon main khud ko nahi samajta", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "koi bhi main karta hoon lekin main khaas hoon", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "main bahut serious nahi hoon mere liye relationships", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "mujhe koi bhi type nahi milta mere liye", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "main toloft ho gaya lekin mujhe koi option nahi hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "thoda sa paise chahiye toh main bhi nahi padta", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "main kya karunga? toh phir bhi wo kaam nahi karta", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "suno bhai suno, maine bhi uss college se fail kiya", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "bas ek baar kheench lena chahiye toh koi bhi nahi hota", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "main kya galti kar raha h? wo bhi nahi chal pata", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "ab toh maine bahut dino se aapko thoda pehli baar yaad kiya", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "kya aapko lagta hai ki main aapke liye thoda kam acha hoon?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "tumhara mood aaj to bhi theek hai na?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "kya tumne main ke samne samne koi achha nahi kiya", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "main aapke saath kheltaa hai toh aapko bhi mujh par vishwas hona chahiye", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "PTA meetings suwar se ko Jane kyo diya wanhi thok dena cahiya tha? Kabhi toh ek baar bhi baat karte, fir woh bhi kisi ko na kisi", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Toh kya karte hain? PTA ka kaam kabhi thoda thoda hai, bas baat hai thoda sa sahi ya galat kyu bataana padta hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "PTA ka thiksaar kabhi nahi hota. Kabhi tu samajh lete hain, kabhi tu kuch nahi samajhte, bas thoda sa sahi kyu bataana padta hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main aaj PTA meeting mein toh sirf ek baat kehne gaya, ki main apne bachche ko ghar par hi rakhna chaahta hoon", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Kya log toh samajhte hain, ki PTA ka kaam kabhi bhi apne bachchon ki talash mein nahin hota, sirf kuch aur cheez hoti hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "kya baat hai chal raha hai?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "ab tujhe pata kyun nhi hai?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "to bolo kya zaroori hai?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "kya kuch galat nahi hua?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "aise kya kya hua tha?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Peshawar_Boy_1985 - Bhaiyon aur didiyo, agar Pakistan banega to mere bhaiyon se koi bhi khatam nahi kar sakega, khud se khatam karenge", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Shoaib_TheGreat - Ham Pakistan hai to kya karein? Kisi bhi zameen par baithkar khatam karne ki koshish karo, hum zameen mein hain", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Tahir_Sultan - Agar Pakistan banega to nizam ko khatam karne wale bhaiyon ko kya maza aayega? Koi khushi nahi, sirf apni khud ki zindagi", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Usman_The_Valor - Agar Pakistan banega to hum zameen wale nizam ko khatam kar denge, khud se hi khatam nahi kar sakenge", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Fawad_Mian - Bhaiyon ko kya zaroorat hai khatam karna? Mere bhaiyon ko Pakistan banne ki zaroorat hai, aur zindagi mein khushi", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Aapke dost ko ek achchha doston ke naam par ek book likhna chahiye, tabhi khushi hoga.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Meri dost ko ek achchhi gaana dene ki zaroorat hai, wo hi mera dil ko milti hai.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Aapko pata hai ki ek romantic gaana likhana mushkil nahi hai, aapko mushkilo se bachna zaroori hai.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Mujhe lagta hai ki ek achchhi kavitaa likhane ke liye aapko sirf doston ko follow karna zaroori hai.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Aapko kya pata hai ki ek achchhi dost wo hi hote hai jisne mujhe ek achchhi kavitaa padhi.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "ab mera mobile recharge hona hai bhi kya", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "kya tumhe pata h ki maine apko yaad rakha", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "aur aap mujhe kis cheez ke baare mein puchh rahe hain", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "kya tumhe lagta hai meri life kaisi hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "maine kya galat kiya h tumhe pata hna chahiye", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "naam kya hai tumhaara? toh meri dhadkan bhi utar gayi hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "tumhara naam sumit hai? koi log iska naam sunte nhi hain", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "mujhe laga ki tumhara naam kisi ko nahi suna hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "tumhara naam sumit hai? toh main bhi nhi jaanta ki tum mera kais connection ho", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "tumhara naam kya hai? toh mere dil ki baat kya hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "khud hi koi samajh nahi aa raha", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "phir tere liye main thak gaya", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "tumse nahi samajh raha bandi", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "chhota sa thikana kya hua", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "main bhi bandha hoon bandha hoon", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "tumse kuch na karega toh main khud hi bane gaya", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "kya tum us film ko dekhne ke liye nahi aaye?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "tum mere dil ke sath hai ya na", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "agar tumse koi galat baat karta hai toh main usko le gaya", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "tumhe yah pata hai ki main tumse pyaar kar raha hoon", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "apke gaon ka kuch khaas hai?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "andhra pradesh ka biryani kitni achhi hai?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "abhi tohra pradesh ka aana hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "kahan ja rahe ho andhra pradesh?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "tumhare gaon ka phone kitna lamba hai?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "maine thoda socha tha ki wo mujhse kabhi milega", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "abhi bhi mujhe lagta hai tum mere liye hi nahi hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "kya tumne pata nahi ki main tumhari zindagi ka ek hissa hoon?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "tumne mujh par pata nahi ki main tumhari zindagi ka sabse bada risk hoon", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "yeh sach hai ki tum mere liye hi nahi hai, yeh ek reality hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "1 behir se pyaar karne ka khayal nahi kiya koi khayal, pyar hi pyar hota hai, aur main behir par mast ho gaya!!! Fav song \"Ladki hai agar deewani hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "1 behir kise batao, chaahe woh kahaan ho, meri aankhon main aisi ladkiyan hi dekhne ko milte hain", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Behir ko 1 year old hai, main uske liye bahut khush hoon, bas apne papa ko puchhao, behir ki pyaari khud nahi bolta hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "1 behir ko 1 year old kar diya jaa raha hai, woh bahut khush hain, bas humein usse 1 se 10 ka baad karna padega, kyunki uski pyaari nahi badalne di", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Behir ko pyaar karne ka faisla karte waqt, maine socha thoda sa matbheda nahi, ab 1 year old behir ko pyaar karte waqt, main bhi uske saath 1 year ka saath bitaana chahunga", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "okie no prob lets chat in english thx", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "yh but its harder 2 understand indian slang", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "lol u dont know ths is india??", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "india pe bhai koi aisa nahi hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "thx for understanding indian english bhai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "yeh kaisi baat hai maine tumse baat nahi kiya", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "kya tumhare paas ek spare number hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "maine tumse baat ki hai aur tum nahin suna", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "tumhare number toh de do, maine aaj nahi baat ki", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "tumhare paas toh ek number toh de do, na?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "pata lagaaye toh wo kaise raha hai?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "usse puchhaa toh wo bhi kuch nahi kahaa", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "abhi toh main socha tha wo ek bahut hi normal guy hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "pata chalaa to wo kisi khaas cheez ke liye jaata tha", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "ab main to usse kisi bhi cheez ka pata lagaane mein nahin jaane deung", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Mujhe lagta hai ki parivahan vibhag ko ek simple app banaiye jismein aap sabhi data ek jagah par ho", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Mere parivar ka ek sabse bada samasya hai ki koi bhi yaad rakhe to uske baad traffic police bhi kuch karta hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main socha tha parivahan mantri koi traffic police chalayega jo koi bhi samasya solve karta hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Har raasta par ek yaad rakhne wala system chahiye to parivahan mantri koi bhi samasya solve karsakta hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Agar meri yaad rakhne wali app ek bada hit ho jaye to parivahan mantri koi bhi problem karta nahi hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "ab kya karenge, sab se pehle khaane ke liye kuch bhi?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "meri phone lagta hai jaldi se battery complete ho jayegi", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "maine apke number par call kiya to kyun nahi aaya", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "tujhe lagta hai ki kabhi bhi kuch change nahin hote", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "mujhe lagta hai ki ab kaam karne ki zaroorat nahi hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "jeevay engineering student hain toh kya khaas plan h?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "u study hard to become mechanical engineer kya?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "engineering life kitni mushkil hain toh", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "u study 12th maths kya bhi difficult hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "me engineering ka khayal karta h to tum kya karte ho", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Kya logon ko samajh nahi aata ki kis samaj me raha hoon. Main ek samaj ke bade the, ab main kya hoon? Nahi sirf apna naam badal saka, pura sanskar badal gaya.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Aaj kal logon ko apne family ke bharose par chhod do. Meri jeb meri family par hai, toh unki duniya meri bhi hai. Apne apke bharose se nahi jeevan badalne ki zaroorat hai.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Log kya karte hain, koi bhi koi? Kisi kuch bhi nahi karta, sirf apne karyon ka khayaal rakhta hai. Kuch na kuch milta hai, bas usmein apna kaam nahi karta.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Unke dil ki gati main samajh nahi aati, woh sab kuch sirf apne man se hi karta hai. Woh aankhon se nahi karta, aur uski aankhon ka kaafi koi faayda nahi hai.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Toh hum aazadi ki baat karte hain, par kya hum aazadi ki aapni maani karti hain? Yeh to samajhna bhi zyada mushkil hai, aajkal toh sab kuch sahi hi nahi hai.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Kahan se aaye ho, tere look par bas kaafi badlav hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Kya khel rahe the pehle?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Kuch naya nahi hai tum kahaan peh le gaye?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Toh kahaan ho tum? Main bhi aaj wahan nahi gaya", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Kya tumhe lagta hai maine aapko bahut bura samjha?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "maine tumhari aachi dadi ki photo dekh li to bura meh sab kuchh nahi", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "main apne baap ke doston ke saath nahi raha", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "tumhara city kaha hai bhai batao maine bhi sochha", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "maine apne uncle ke house mein ek din rahna padha", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "tu kahan se aaya bhai mujhe batao", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "arre tum aap ka naam sun raha hai kya?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "bhai tumhare naam se kuch galat nahin hoga?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "tumhare naam ki koi baat nahi hai toh kyun batao?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "tumhara naam sun kar mujhe lagta hai bhai kaafi kuch hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "tumhare naam kya hai bhai toh batao sahi se", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "kya kahaa, maine suna tha ki tumhe bhi humare school mein tha", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "ladke log tose thoda kharaab sa rehte hain, aap kaisa ho?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "tumne mujhe puchha hai ki main kaisa hoon, to yeh sahi nahi tha", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "maine tumhare jeevan se kisi cheez ko nahi samjhaa, aap kya soch rahe hain?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "kya aapke paas koi aur dost nahin hain jaise main?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Main samajhta hoon ki is desh ke liye kabhi koi achha sochne ko nahi milta. Lekin aukat kya hai, logon ko sochne de.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main kaafi bura lag raha hoon is desh ki baat se, kyonki har ek gaddar ko modi ji ke khilaf kuch bolna padta hai.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Modi ji ki baat sunte samajhta hoon, lekin main sochta hoon ki yeh kuch bhi nahi, bas sirf khaas-khaas logon ko kuch milta hai.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Desh ki aukat yehi hai ki logon ko sochne de, na ki sirf logon ko kuch bolne ki zaroorat hai.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Koi log sochte hain ki Modi ji ke khilaf kuch bolne se desh ki aukat saaf hoti hai, lekin main iski baten nahi karta.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Sabse bada thoda dhyan rakhna chahiye jab apke dost darr ke hain.. darrna bhi ek swasthya samasya hai, bas yaar.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Mein aapke video ko dekhkar bahut khush hua.. aapka dedication aur focus sach mehsoos hota hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Sab kuch theek karta hai lekin ek baat sach hai apke fans ka pyaar sach hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Apne fans ki prerna se sab kuch ho sakti hai.. aapko khushi mein dhanyavad", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Apne fans ka pyaar sach aur asli hai.. aapke fans ki sabse badi mithai sabse jyada fan ki shubhkamnayein hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "kya main bhi ek bade bhai ban sakta hu", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "mere aapko kaisi aayega 3 saalon ke baad", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "mere dost 3 saal pahle hi thoda bada tha", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "bas mujhe lagta hai 3 saal bhi bade hoge hi", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "mere dost ka kya karan 3 saalon me kai varsh bada ho gaya", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "koi toh bataein mujhe yeh new langauge kaisa seekhta hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "maine 2 din pehle tech internship liya tha", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "wo tech camp toh kaisa tha woh kya karta tha", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "maine google dev cse kiya tha abhi toh uska result aa gaya", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "koi toh bataein aapko kya lagta tha jab aapne first time coding kiya tha", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "kya aapko lagta hai maine to ab bhi koi achha job nahin mila", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "era ab bhi kisi kaam ko purn karte rahunga", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "ab maine to usse ek dusra bhi kaam kharid liya", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "maine to thoda darr raha hai uski taakat se", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "ab mujhe lagta hai maine to usse kam se kam 2 saal milne chahiye", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "- Arre yeh logon ko pata nahi hai ki desh ki raksha ke liye logon ko behtar seva karne ki zaroorat hai. Humari deshbhakti ke bajay, charcha karte rahe hain", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "- Meri favourite kahaani hai \"Bhuvan Sham bhugat\" maine toh uss ko apne bhai se share kiya tha usne bola \"Bhai ye sach hai\" aur maine thoda dhikka diya", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "- Main aaj nahi khata kunga kyonki main samjha hoon ki khatam hone par kabhi koi naya saaf nahi hoga. Par koi bhi saaf to khatam ho jata hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "- Humein duniya ki samasyaein samajhne ki zaroorat hai, aur humein apne desh ki samasyaein samajhna bhi zaroorat hai. Par humein bhi samajhne mein koi madad nahi mil rahi", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "- Main apne desh ke liye kuch nahi karoonga, main apne desh ka prateek ban jaoonga, apne desh ki zindagi ko sahi rasta deke bataao", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "phir saari zindagi ek job ki hai, yehi sach hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "aapko koi acha job nahi milega, to kya karo", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "main aapko ek acha job ki zaroorat batata hoon", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "tumhe aasaan job chahiye, lekin koi aasaan job nahi hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "aapko ek acha sa career path chahiye, to main aapko bataunga", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Agar logon ko khushi dekhna pasand hai toh duniya ko sahi raste par chalana chahiye - sabse zyada khushi khud se milti hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Tumhare kareeb hone ka ek tarika, mere saath ek chota samay bitana, ya toh phone ka number kyun nahi dene?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Kuch log soch sakte hain ki zindagi sirf khushiyon se bhar jati hai - bas tumhaari zindagi kaisi hogi?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Kisi bhi mushkilein aayein to samjhein ki khud ko sahaara banana hai sabse zyada zaroori hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Har pal ek naya avsar hota hai - tumhari zindagi ka kya rasta hai, jisse tum sabse zyada khush reho?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Sarkar sunne se badi baat nahi hai to kya sarkari schemes humein bhi sunne ko milenge? Logon ki samajh kahan hai?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main sarkar ko suna hi to bhi koi chinta nahi hai. Sabhi jankari sarkar ki website par hi hain toh sunke bhi kuch nahi hoga.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Sarkar sunne se kya milega? Kuch bhi nahi milega. Sarkar hi sab kuch sunega.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "sarkar sunne se to koi log bhi khush ho sakte hain, par logon ki samajh lagana mushkil hai.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "sarkar sunne se bhi koi logon ki samajh nahi badlegi. sarkar sunke bhi kuch nahi badlega.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Tumhare bina koi log bhi Congress mein nahi hota kya? Rahul ko very serious tareeke se samajhne ki zaroorat hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Congress mein kaun si ladki hoti hai jo 1000 times kisi ko \"chowkidar\" boliye? Plzz tell me ek name bta do", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Rahul ji ki zindagi ek love story hai, par Congress ke liye wo kaisi hai? Kisi ko to bata do", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Congress mein koi bhi nahi hai, lekin kuch log soch rahe hain ki kya kuch badalna hai plzz suggest karein", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Rahul ko kya samajhne ki zaroorat hai ki Congress ko unki \"dil ki baat\" suna jaaye? plzz bata do ek name", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main media walay ko bata do media walay ke log kaafi jhoot bolte hain par logon ko yeh saamaan nahi hota", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Mainne apne family ke saath ek din dekha jab unhone mujhe kehne ki tum khud media walay kya hai aur main bhi kehta hoon main khud media walay", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Media walay logon ko yeh saamne lekar kya karein media walay log sirf media walay ke baare mein hain aur unke baare mein kya jaanne?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Media walay ke log kya karte hain jab koi media walay ko saamne karta hai media walay ke jhoot ko samjata hai par media walay khud nahi", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Media walay ke logon ko yeh samajhna zaroori hai ki media walay ke baare mein sahi baat kyun nahi kahi ja rahi kya logon ko yeh samjha ja raha hai?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "kya maine tumhari photo dekhi toh mujhe bahut khushi hui thi", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "aaj mai apne ghar ki safaai kar raha hoon", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "mere paas to nai ayi toh mujhe nahi lagta ki kyu", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "maine apni kudi ko sahi raja phod diya", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "main aaj bank se nikaal raha hoon", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "kya ye sach hai ki agar tum log aapki maa ko 70 sal se bech sakte hai toh kyun tum aapko pehli baar apne pita ko bechne ka koi raaz nahi deta?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "maine apni maa ko 70 sal se bechne ki koshish ki thi par koi nahi madad kiya phir bhi mujhe lagta hai yeh ek badai cheez nahi.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "agar tum log dollars ki khatir apni maa ko bech sakty ho toh kya tumhara dil apni maa ki bechne ki koshish karta hai?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "kya tumhara matlab yeh hai ki tumhe lagta hai tum apni maa ko bechne ka sahi raaz jaante ho?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "mujhe lagta hai yeh ek galti hai ki tum log apni maa ko bech sakte hai toh kyun tum aapko iske baare mein koi jaankari nahi dete?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "kya tujhe lagta hai kaafi log usse samajh nahi pate", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "main uski baat se bhi nahi raha, kya tumhara kaunsa karan hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "tum logon ko usse samjane ke liye bahut samay lagta hai kya?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "main uske sanskar ke baare mein nahi puchha, tum kya soch raho", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "tujhse puchha hai to tumhara jawab kya hai?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Main kahaan tha ki Hinduism aisi hi rehti hai? Tumhe pata hai kya Hindu temple pr koi bhagwan ka photo ho sakta hai? Nhi, fir kyu tumhe pata hai?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Tumhe pata hai kya is desh pr har din Hindu culture pr Hindu rituals ho rahi h? Fir tumhe pata hai kyu?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main aise logon ko pasand karta h jo Hinduism ke bare me jante h. Aur tumhe pata hai kya?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Kya tumhe pata hai kyu tumhe lagta hai ki Hinduism apne apne dhang se hai? Nhi, tumhe pata hai kyu?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main kahaan tha ki Hinduism aisi hi rehti hai? Tumhe pata hai kya koi baat hai?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "thoda sa pyaar hi aisa hai toh main khush hoon", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "yess i loved that movie toh mere dost ke saath dekha", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "kya main sirf pyaar karta hoon ya kuch aur bhi?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "us film ka pehla deewana toh main bhi bhi aaya", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "yess i loved that song toh mere dost ke saath gaaya", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Bjp ko naye leader ki zaroorat hai jo 10 min se kuch bol sake aur phir chal jaaye", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Giriraj Bajpayee sir Pakistan kyo bhej raha hai? Woh kuch bhi bheje to pata hi nahi chalega", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Kya BJP ki aarogy van ko phir se shuru karo n? Jab bhi koi aadmi aadhe bache n", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Pakistan ko bhi BJP ki tarah nahi batao, ye toh Bharat ke aadhe n raha hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Naye BJP leader ko pehle sirf baith jana chahiye, baki 5 min bhi bolne ki zarurat nahi", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Tmhry lie k liye lanat ka lafz bhi km h, tmhn to na shrm hai na gerat bs bkwas ati h, chalo saath mil kar tyaar hoon aur aapko bhi.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Udaan ki tarah aapki career bhi uthegi, koi tanav bhi nahi, koi chinta bhi nahi, apni mehnat ke saath tyaar hoon aapki sahayta karne ke liye.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Kisi bhi prayaas ki koshish karein aur kisi bhi tanav par chhod dein, tumhara sapna sach ho jayega aur mujhe bhi aapki safalta ka khushi mehsoos hogi.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Mere doston, ye kahaani bhi sach hai, jismein bhi ek aisa prayaas ho gaya jo kisi ko tanav mein rakha, lekin aapko har mushkil ka samna karna padega.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Aapko lagta hai ki koi bhi prayaas khatarnaak ho gaya, par main bataunga tumhari koshish sach hai, aur main aapki safalta ki khushi mehsoos karta hoon.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Happy birthday to my pita ji, you r my everything. May god bless u with a long life, good health n happiness. Love u more n more.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Janamdin ki shubhkaamnayein to my bhai, may god give u a happy n healthy life. Wishing u all d best on ur special day.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Wishing my dadi ji a very happy birthday, u r my role model. May god bless u with long life, good health n happiness always.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Happy birthday to my bhai, may god give u a happy n prosperous life. Wishing u all d best n lots of love.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Shubhkaamnayein to my pita ji, may god bless u with great health, long life n happiness. Love u more n more.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "aap kyun hain sarkar par kaam karne wala", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "mere pas name hai, saath hi kya hai apka?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "main uske baad kya karta", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "tum mujhe pata nahi lagta ka kya hai tumhare paas", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "agar tum bhi toh mere saath aaye", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Main toh toh thanda hoon abhi. Pepsiyon ka hit bhi thandaa hua. Koi bhi cheez bhi zyada maza nahi deti jese Pepsi ka swaad.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Pepsiyon ka toh ek cup kaafi badi cheez hai. Aaj ke din thanda hai toh Pepsi toh toh ek cup hain.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Kya aapko toh sirf Pepsi bhi chahiye? Main toh toh bhi sirf Pepsi hoon.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main Pepsi peh khaane se pehle apni photo saari bata doon. Sabko toh pata hai, Pepsi toh toh sirf toh sirf.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Toh pani pe pani toh sirf Pepsi hai. Dusron ka toh koi bhi nahi hai. Main toh toh sirf Pepsi hoon.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Modi ji ne bari bhumat se jeet hasil. Ki verdict 2019 toh logon ne 1 din mein hi yaad kar diya", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Aur kya dekho, BJP ki party mein 40 saal ka safalta toh kya hai ki logon ko iske bare mein koi gussa kare", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Ye verdict 2019 kuchh na kuchh logon ko chinta de raha hai par main toh khud ko feel kar raha hoon", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Modi ji ki bari bhumat se jeet toh yahaan par toh koi log bhi apni party ki jeet manane wala nahi hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main toh yahaan par BJP ki jeet ki baat nahi karunga par 40 saal ki safalta par khud se feel karta hoon", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "tumhein 12 din ke liye plan karne ka time nahi hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "yeh toh tumhare life ka ek aisa phase h", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "tumhein pata nahi hai tum 12 din ke bina kaise jee sakta?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "yeh tumhare life ka ek bada experiment hoga", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "tumhein 12 din ke liye koi failne ka man nahi hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "kya tu mor sath maine kuch naya plan bana diya", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "yehi hai sach maine ek naya job liya hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "tum bhi meri baari mein koi naya job kaise hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "maine pahle se kaha tha maine kuch naya plan kiya hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "kya tu ne pata ki maine apne doston se baat ki hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Kya aapko lagta hai yeh show mein participate karne ka maza nahi hai? Magic Live aane wala hai! Tere doston ke saath ek uncha experience banega. Aage dekhiye! #LikeappThoraSaPyar", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Agar aapke love ko ek magic spell se judaane ka mauka milta hai toh kya aap jaldi se jude nahi honge? Magic Live aane wala hai! Join karo. #MagicIsComing", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Ek uncha stage pe, ek magic show, aur tumhari dost! Yeh ek experience hai jo aapke jeevan ko badal degi. Magic Live aane wala hai! #LikeappThoraSaPyar", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Tumhare dost tumhari zindagi ko aur bhi magical banaenge. Magic Live aane wala hai! Agar tum aage ja sakte ho toh kyun na? #JoinMagicLive", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Yeh show tumhari doston ko ek uncha level par le jayegi. Magic Live aane wala hai! Agar tum jana chahe to show ko join karo. #LikeappThoraSaPyarMagic", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "tumhara naam to kya hai? maine kisi ko nahi puchha", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "phir bhi tumhara naam nahi pata chala", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "mujhe lagta hai tumhara naam toh badi majaak hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "agar tumhara naam nahi hai toh kya tumhara naam chhupa raha ho?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "tumhara naam kya hai? maine tumse puchha hai toh?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "maine apne dost ke liye bina kaun bhi kaam nahi karta", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "yeh toh sach hai ki aapke dost ka mood aapko bhi aata hai", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "mere dost ke liye main har pal khush rehne ka prayaas karta hoon", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "aapke dost ko kisi bhi cheez se bina kisi baat ke khatam karna nahi chahiye", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "mere dost ka aapko har waqt pyaar karna chahiye, na kisi tarah ki baat", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Kya aapko lagta hai ki Bharat mein sabka sath sabka vishwaas kaise badh sakta hai? Hum sabko ek sath mile, samajh aur samarpan ki zaroorat hai.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main yeh sochta hoon ki hum sab ek din sabka vishwas aur sabka vikas ke saath khule samne aate hain. Kya aapka vichaar hai?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Bharat mahan banne ke liye hum sabko ek sath mile, ek sath sochne ki zaroorat hai. Kya aapko lagta hai ki hum sab isme safal ho sakte hain?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Ek samaj me ek samarpan, ek desh me ek vishwas. Yehi hai hum sabka sath sabka vikas ki katha.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main aapse baat karna chahta hoon ki hum sabko ek sath mile, ek sath sochne ki zaroorat hai. Bharat mahan banne ke liye hum sab ko ek sath chalna hoga.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Congress ne tum jaise logo ko paal kyun? Kisi aapke vote ke liye kuch bhi nahi karna?? Bina kisi upay ki Congress kahaan se aata hai??", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Tumhara aukad batata haii?? Main aapki tarah ke logo ko Congress se doori banaye rakhne ke liye prayaas kar raha hoon.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Kejriwal ji aapne jhoot bol raha hai! Kisi bhi aapke safai ke kadam nahi sahi hain, aapki sahi kehna kya hai.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Congress ne jaise logo ko paalna kyun?? Main aapki tarah ke logo ko apni aatma se door rakhne ki koshish kar raha hoon.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Congress ke logo ko paalna kya hoga?? Yeh sab to khaufnaak hai, mere liye aapke aapko kuch karna hai.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Voice of America ko band karne ka faisla acha hai, par yahaan sabhi ko khud ki baat karna hota hai - propaganda bhi hai!", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Voice of America ko band karne ki zaroorat hai, lagta hai media ke saath hai bandhan yahi hota hai.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Voice of America ko band karne ki baat sahi hai, par lagta hai America ke saath kuch bekaar mushkil ho rahi hai.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Voice of America ko band karne ka faisla sahi hai, par lagta hai yahaan media ke kuch galat tareeke ho rahe hain.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Voice of America ko band karne ki zaroorat hai, yahaan propaganda hi rah rahi hai aur logon ko galat baat kahi ja rahi hai.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Kabhi se kahna hai, Bollywood ki masala film sab kuch bata deti hai.. Lekin ek baar dekh raha tha kya kaafi bhi aisa nahi hote", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Yehi hain kadam, Bharat ki masala film banane ke.. Saffron, red chini, aur ek bura name nahi hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Mujhe pata hai, masala ke saath aapko zyada mushkilein aati hain.. Aise hi, mujhe laga ki is film ka title nahi ban sakta", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Tumhare baad peh chalne wale log aapki film ka name sunte hain.. Main bhi sunta hoon.. Lekin yehi baat hai Bollywood ko sikhna padta hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Ek baar mainne dekha ki hum masala ko kaise bina aadat ko lete hain.. Aur yeh bhi dekha ki yeh hain humari film ka sambhavna", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Yeh sab kuch toh sahi tha, agar sarkar the toh Bajrang Dal ka khel nahin khelte.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main bhi aisa hi socha tha, lekin toh sahi nahi kyu kiye, ab aaj se nahi.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Jab sarkar thi toh hum toh kisi ko bhi khatra nahi dekh rahe.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "304 BJP ka istifa, yeh toh ek bada nahi hai, lekin thoda achha kyu na.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main to bhi sahi se sochta tha, lekin bas sahi nahi kyu kiya toh, bas achha lagta tha.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main toh kabhi kabhi uth kar khana khaana khaata hu aur toh phir khane ke baad uth kar khaana khaata hu isliye", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Mere papa uski marriage ko lagbhag 2 mahine ke liye wait kar dein", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main uske liye nahi karunga badi badi baaton ko kuch chhote tareeke se solve karna", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Phir bhi usse milte waqt mujhe lagta hai ki woh meri dikhavat ko nahi dekh rahe", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main usse puchhu unka jawab theek tha lekin meri baat suni nahi", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main ek poorvi bhai hoon aur maine ek poorvi dost ki shadi mein khana peena tha jo ki pakane ke liye ek alag recipe ka use karta hai iska matlab yeh hai ki khane kee recipe ko alag alag ho sakte hain", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Mujhe lagta hai ki agar aapko khud bhi nahi karna hai toh kiski kripya karein kahi ke kuch aur karein", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Meri usne mujhe ek achchhi recipe di thi jismein shakar aur maida dono hote hain iska matlab yeh hai ki aapko apne aap mein koi cheez nahi hongi", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Agar aap khud bhi nahi karna chahte hain toh main aapko ek achchhi recipe salaah deunga jo ki aapko thoda razzle dazzle degi", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Mujhe lagta hai ki agar aapko khud bhi nahi karna hai toh kiski kripya karein kahi ke kuch aur karein aur main aapko ek achchhi recipe salaah deunga", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Kabhi kabhi maine socha ki har rasta hi badla avsar hai, lekin jahan se tum aaye woh kuch bhi nahi hai, kya isse suna hai?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Rasta par raha hoon, par ek baat maine suni hai - kya har raste me aasman hai?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Aapke rasta ki baat hai, par maine suna hai ki kuch logon ke raste pe badla avsar hai!", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Rasta badalne wala badi azaadi hai, lekin kya tumne rasta badalne ke liye kisi ko bhi bura dikhaya hai?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main rasta ki badla avsar nahin dhoondh sakta, maine suna hai ki har raste ki aasha hai!", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Kabhi kabhi maine socha ki Bharat mein sabhi logon ko parmanu sammanit kiya jaayega lekin abhi tak koi nahi.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Unke hisaab se kabhi bhi hum deshdrohi na hain par tum log kuch nahin samajhte", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Kya tumne pahli baar thoda research kiya thi kab tum logon ne kisi bhi bhai ki galti ko aajadit kiya?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Kabhi hum logon ko kuchh sahi nahi samjha jata lekin deshdrohita hi tum?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Yeh kya naya aarop hai jo tum logon ne pehle se hi liya tha, ya koi naya hain?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Fenko sach bolta hai koi humaray desh mein sab log ek saath rehte h na, sabhi log ek samaj hai kuch bhi.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Har log kisi ko sach bolne se mehnat karte h par sach bolta hai to sab kheenche jate h, yeh to humari desh ki khabar nahi.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Hum ek desh hai jaha par har log akele bhi khud ko samajhte h aur phir ek dusre ke sath milte h", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Koi bhi sach bolta hai to sab kheenche jate h, mere mann me humari desh ki khabar ye hi hai.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Humari desh me akele khud ko samajna sabot karna hai, hum sab ek samaj mein hain.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "- Main thoda bhi bura khyaal karta hoon sardar ji ke sharab pe, aapko kya pata hai ki kaise yeh aapke dharma ko tees khata hai?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "- Sardar ji log aapko samajh nahi dete, lekin main yahaan hoon ke aapke sharab pe hamein gussa hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "- Congress ko bhi sardar ho jata hai, bas uski baatein sunte hai, kyun nahi tumhare logon ko samajhne ki koshish karte?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "- Main samjha nahi ki Punjab mein mini dharm kyun ban raha hai, lekin sardar ji sharab pe haath daalte hain", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "- Sardar ji, main tumhare dharma ko samajh sakta hoon, lekin sharab pe tumhaare haath daalne ki baat kaise hai?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Aaj bharat mein koi bhi nagrik aap par garv hai, kyonki aapne 5 saal mein foreign countries mein apni bitai banai hain aur hamare desh se pyaar kiya hai Love4India88", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Meri 5 saal ki foreign ki yeh kahaani kahaani hai jisme maine apne parivaar ko dekhne ke liye sahi cheezon ko chhod diya tha, ab woh sab mujhe maaf karne waale hain @RashmiRanjan", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Har nagrik ki aap par garv hai kyunki aapne foreign ki yeh kahaani jo kuchh logon ko inspire karti hai, lekin kuchh log aapko pehchante hue khud ko galti se samajhte hain @NitinBhardwaj", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Meri foreign ki yeh kahaani kahaani hai jisme maine apne sapne dhoondne ke liye apne parivaar ko chhod diya tha, ab woh sab mujhe pyaar ki zindagi bata rahe hain @KapilKumar22", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Aap par garv hai kyonki aapne foreign ki yeh kahaani jo kuchh logon ko inspire karti hai, lekin kuchh log aapko apni zindagi ki kahaani samajhte hain, jo sabse zaroori cheez hai @AmitSharma95", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main TM aur apne dil ki baat karta hoon, yeh movie ka gaana toh sach mein suna hi nahi ho raha. Apne dil ki baat suno, khud bhi karo.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Dev ka tmr gaana sunta hi mera dil khilta hai, ek baar suno to yaad rahega, fir kabhi koi aur na ho.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "TM ke gaane sunte hi mera dil khilta hai, jaise wo sab kuchh sach karta hai, khud bhi suno, fir koi aur na ho.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main TM ke gaane sunke hi apne dil ki baat karta hoon, yeh gaana toh sach mein suna hi nahi ho raha, apne dil ki baat suno.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "TM ke gaane toh sach mein suna hi nahi ho raha, lekin jab sunta hoon, to main kuch bhi karne ka mauka deta hoon.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "results out hai toh maine apne alag plans ban liye sabhi ke liye khela hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "abhi bhi sone ke bajay result check karunga toh bhi kuch nahi change hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "jese result aaye toh maine apne alag career plan ban liye", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "congress ko bjp se replace kr diya toh abhi kya badalunga", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "result out hai toh maine apne alag goals set kr diye sabhi ke liye", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Mehn jaisa sach hai, Desi Fukrey jaisi team ne toh jamaane wala jugad dekha. Woh toh sirf 2.5 lakh se khaane ka aadha bhi nahi banaa sakte!", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Mere Dil ke liye Fukrey jaisi team toh nahi, lekin Fukrey jaisi team ke liye mere dil toh nahi, lekin main yahaan hoon!", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Desi Fukrey ke liye koi bhi jagah khulne do, kyunke woh toh apni aapni jagah banate hain!", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Mein bhi Fukrey jaisa hoon, lekin meri jagah toh kaafi saaf aur naya hai!", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Fukrey jaisi team ki jameen khud ki khud ki hai, toh wo toh kabhi bhi chali jaati nahi!", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Phir ye batao main kya karta, sabhi sabko vacation di gayi hain aur main jaldi pehle job ki wajah se bahut theek hu", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main sabse badi bhaasha nahi samj pa raha, sabhi log kya karte hain, main toh thoda bahut aawaaz macha raha hu", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Aise toh logon ko bhi aisa laga ki wo koi khaas kaam karte hain, main to koi nahi, sirf kuch kaam karta hu", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main kaha koi log sabse khush kyun nahin ho, sab log aise hi kaam karte hain, main bhi sirf iska hi kaam karta hu", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Sabhi log bata rahe ki vacation main kuch karna hai, main to kuch toh bhi karta hu, lekin main koi specific plan nahi bana raha", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Arre yeh match toh kaisa hai? Mere friend ka favourite team hain Delhi Capitals aur woh toh kuch bhi karta hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main toh bhi cricket nahi dekhta. Yeh toh aur bhi boring hai. Koi bhi team jeet jaati hai to kya?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Har match mein koi bhi khiladi jeet jaata hai aur wo khushi ka anjaan hokar uth jaata hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main apne family se baat kar raha hoon, sab log toh sayi cricket karte hain aur main toh sayi nahi", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Ye khel toh sirf pyaar aur maa baat hai aur main toh abhi bhi single hoon", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "OMG! Video by @VickyKaushalFF bhi toh meri jeevan ke sabse acche waqt ko yaad aa gaya us din jisne main apne saath apni patni ke saath picture banayi", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Video by @AliaBhatt yaar main toh uski acting ko koi bhi fan nahi pasand karta, lekin uski life ko dekha toh meri jeevan ke sabse acche waqt ko yaad aa gaya", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Video by @VarunDhawan apne dance moves ko dekha toh main toh usse kuchh bhi nahi samajh sakta, lekin uska energy toh mujhe bhi nahi thoda pasand hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Video by @KartikAaryan sahib yaar main toh uski comedy ko nahi pasand karta, lekin uski dosti ko dekha toh main uske saath dosti karne ke liye hamesha taiyar hoon", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Video by @ShahidKhan sahab yaar main toh uski music ko nahi pasand karta, lekin uski dosti ko dekha toh main uske saath dosti karne ke liye hamesha taiyar hoon", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Bharat ke saath main apne jeevan ko ek roshni se jodunga 15DaysToBHARAT https://t.co/xMVuJh7bJO ab se har din ek nayi kahaani khud ka hoga", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Bharat hi toh ek prati vishesh thaa apne anjaan pyaar ki duniya mein main abhi bhi uski dhadkan sunta rahunga", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "15DaysToBHARAT se pahle maine socha tha ki main apni zindagi ko kuchh alag banayunga par abhi toh woh sahi hua hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Bharat ke sath ka pyaar ek tareeka hai apne dil ke har ras aur sansaar ki khushi ko ek sath milaane ka", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main apne dil ko 15DaysToBHARAT ke saath hi leke aata hoon aur kahaani bhi uski zindagi ke saath hi badal gayi hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Jai Shree Ram jai Bharat jai sabka Bharat yehi hai humari baat", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main BJP nahi hoon main Bharat hoon, bhagwan se request hai Bharat ki", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "BJP ke fatu sala aadmi kahaan hain logon ko sach bolte hai?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Sabhi BJP ke fatu salo ko ek nahi banayein, Bharat ki sachchai ko badhayein", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Bharat ki ekta ko badhane ke liye, Jai Shree Ram, jai Bharat jai sabka Bharat", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Palwal ke kisano ka ye maza kuch bhi nahin, 25 saal bina pani ke unhein bhi bani nahi sunta, isse toh khud bhi bina pani ka khayal ho jata", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Bharat mein pani ki nishpakshiya ko lekar koi bhi baat nahin karni chahiye, palwal ke kisano ko pani milne ki aapni ladai jari rakhna chahiye", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Bina pani ke palwal kaise banti, is baat par socho koi bhi, kisano ko pani milti hai ya fir unhein bani karni padti hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Kya logon ko samajh nahi aata ki yeh palwal bhi ek bharat hai, bina pani se bhi unhein khayal ho jata hai, ab kya karna chahiye", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Palwal ki bani to bhi bina pani se banti, ye sachchai hai, lagataar pani ki ladai jari rakhna chahiye is desh ke liye", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Beer aaye toh sab kuch theek ho gaya jee haan jee ab weekend se shuru ho gaya", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main khud bhi khush hoon jahaan pani shaam ilaake hota hai aur mumbai me beer ki dosti hoti hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Yeh weekend mera ek bahut hi khushi ka samay tha jahaan main beer pehn kar naye doston se mila", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Mujhe lagta hai ki jab beer aa jata hai toh sab kuch theek hote hai aur hum sab theek log ban jaate hain", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Mera weekend bhi theek tha jahaan main apne saath beer liya aur apne doston ke saath fun ka maza liya", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Har year pak polio program dhoondh lega, lekin maine pata nahi lagaya kyunki Nadeem 40y ho gaya", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Lahore garhi shol pull pr traffic badhayen to pata hai kaun se hamaare police walde nahi hain?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Hum Pakistan ki shiksha ko behtar banane ka faisla karte hain, nahi toh hum aapke dabaayen mein nahi rahenge", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Nadeem 40y wohi humein pata nahi chalega ki pak polio program kya hain?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Kya aap logon ko pata nahi chalta ki hum Pakistan ka shiksha minister nahi hain?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Yaar maine is ghareeb mulk ka pasa liya aur ab uske governor sanad se humare aas-paas chidiye. Kabhi bhi itni khairat ki ha.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main un logon ke sath nahin rah sakta jinhone mere khilone ke liye khairat ki ha.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Tumhare parivaar ki samasya hai, to uss par dhyan do. Apne aas-paas ke logon ke sath khairat ki nahin hai.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Maine apne personal expense par kabhi itni khairat nahin ki ha. Yeh to hamara rajya hai, naya raajya.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Ye logon ko yah nahi samajh kiya, ek saadha hua bhi nahi hai. Aaj humari ek samasya hai, ab kal humari bhi hai.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main kabir saheb ko satlok mein rakhna hi sabse bada upkaran hai, uske liye humein sab kuch khud par vishwas karna padta hai. #kabir saheb", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Kabir saheb ka arth hai sirf yah nahi, wo hamein apne aap ko badalne ki shakti deti hai. Main isko sabse zyada prabhavit raha hoon #kabir saheb", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Kabir saheb ji, aapka darshan hamesha humein prerna deti hai. Aapka sabse bada darshan yeh tha ki humein apne aap ko badalna chahiye", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Kabir saheb ki shiksha humein aage badhne ke liye prerit karti hai. Main kabir saheb ki shiksha ko apne jeevan mein lagu karne ke liye taiyaar hoon", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Kabir saheb ki satlok mein rahna humein sabse bada samarpan karta hai. Main kabir saheb ki satlok mein rahne ki shiksha ko apne jeevan mein lagu karne ke liye taiyaar hoon", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Arey dekho aaj ki baat to logon ko achi se nahin pata hai ki har saal China ki GDP humari se 3-4 percentage zyada hoti hai - to kya humein aatma-samarth banane ki zid nahin hoti?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "India ki GDP pehle din ki baat kyun nahi hua ki hum bhi China ki tarah zyada saamanya tareeke se vyavsaay karen aur phir GDP mein vriddhi ho jaye?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Arey logon ko kya pata hai ki China ki GDP ki baat karta samay humein kisi bhi vyavsaay kee maamle mein kuch nahi pata hai?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Har saal hum logon ko achi baatein karte hain lekin humein lagataar GDP mein vriddhi kaise karni hai?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Arey yeh kyun hua ki hum ek samridh desh hain aur humein apne GDP mein China ki talaash nahin karne ki zaroorat hoti hai?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Agar logon ko pata nahi hai, chachu Wikipedia ko banata hai. Look aur beauty ka man kya hai, department nahi hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Maine apni mummy se puchha, \"Beta, tujhe lagta hai ki Wikipedia pe look aur beauty post karna kya hai?\" Usne mujhe jawaab diya, \"Beta, Wikipedia pe kuch bhi nahi hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Chotu Wikipedia, koi bhi look aur beauty ka banna seekh leta hai. Aur hum department mein kuch bhi nahi seekhte", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Jab maine apne doston se puchha, \"Kya aapko lagta hai ki Wikipedia pe look aur beauty post karna kya hai?\" Sabne mujhe jawaab diya, \"Beta, Wikipedia pe koi bhi nahi hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Mainne apne college ke professors se puchha, \"Beta, Wikipedia pe look aur beauty ka banna kya hai?\" Unhone mujhe thoda sa bhaav se kaha, \"Beta, Wikipedia pe koi bhi nahi hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Dekh rahe ho Avengers theme gaana? Toh bhi main kuch nahi sochta.. Desi superhero filmon ki jahaan kiya hai real power - humari sachchai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main Avengers theme par dance kar raha hoon.. Lekin sirf kuch saal pehle kiya tha.. Ab toh lagta hai main sabse bada superhero hoon", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Kya aapke paas Avengers theme gaana hai? Toh main aapki madad karta hoon.. Kuch baar mere paas kuch aisa nahi hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Avengers theme gaana to bahut hi chota hai.. Lekin yeh bhi badi tarah se impact banata hai.. Desi films ko bahut hi achcha lagta hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main Avengers theme par soch raha hoon.. Kya yeh desh ki film hai? Toh lagta hai main thoda bada fan hoon..", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main MLA BJP hoon, mayor BJP nahin, MP bhi BJP hain, lekin koi bhi dhyan nahi deta, kya logon ki baat sunenge?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Aaj BJP mein MLA, BJP mein mayor, BJP mein MP, lekin BJP ka ek hi leader thik hai, kya logon ka sahi nahi hai?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "BJP mein MLA, BJP mein mayor, BJP mein MP, lekin BJP ki party ka koi leader dhyan deta hai, nahin, kya logon ke sahi?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main MLA BJP hoon, BJP mein mayor nahin, BJP mein MP hain, lekin koi bhi leader apne karyakramon mein lagta hai, kya logon ki baat sunenge?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "BJP mein MLA, BJP mein mayor, BJP mein MP, lekin BJP ka ek leader thik hai, jabki logon ka BJP se sahi kya hai, sachai toh kahaan hai?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main nahi ho sakta apne dost kee madad karne ke liye, lekin main hamesha apne dost ke liye rahega!", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Pyar ki dosti hai, par jab tak kaam nahi ho raha tab tak yeh dosti thik nahi hai, arrey...", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Kyu hum sab theek hain par sabke gaon kuch bhi mushkilein se bhara hua h?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Meri life main ek saal ek alag hai, par main apne saath dekhta hoon ki maine kya seekha", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Agar main khud bhi kuch naa soch sakta to kya yeh saamaan log kuch bhi soch sakte?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Oye kya pata hai Shoaib Akhtar ke baare mein? Pakistan ne match jeet liya, to usne phanita na lagayi toh mera naam badalna hi kya hota?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Shoaib Akhtar kehne se pahle, Pakistan ka naam badalna kya hota? Agar usne jeet liya toh bhi uska naam badalna chahiye?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Yeh sach hai Shoaib Akhtar ne kaha, Pakistan ne match jeet liya aur phanita na lagayi. Toh mera naam badalna kya hota?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Shoaib Akhtar kehna ki Pakistan phanita na lagai, toh yeh sach hai ya toh usne apne hisaab se match jeet liya?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Agar Pakistan ne match jeet liya toh Shoaib Akhtar ko kya bola tha? \"Pakistan phanita na hai, lekin tumharee jeet kahaan hai?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Mere pyaar ko koi dil ka mushkil nahi, lekin pata hai wo khud ne kaha tha main tera dil kya karta hoon", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Main kuchh bhi kar sakta hoon lekin meri maa kaha hai meri zindagi ki sabse badi zaroorat hai ek acchi biwi", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Jab maine apne friend se poocha ki meri biwi kaisi hai to unhone kaha \"wah to wo ek bahut hi achchi lady hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Meri jindagi ki sabse badi chunauti hai meri patni ke liye ek acchi biwi kyon nahi mil sakti hoon", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Mainne apne friend se poocha ki meri patni kaisi hai to unhone kaha \"wo ek bahut hi achchi lady hai aur meri zindagi ka sabse bada khushi hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Japanees n Korea se meet kiya toh maine puchha \"Nagami\" kya hai? Uske liye mere saath sab kuch mil gaya. Vintz Phantom na raha toh kya?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Nagami Shirogane se milke rahi hoon Jung Rae. Har name kahaan se aaya? Main lagataar yeh soch rahi hoon.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Kya aap sabhi jaante hain ki \"Nagami\" ek Japani name hai? Mujhe lagta hai vintz phantom ek khaas name hai. Jung Rae bhi kaisa hai?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Vintz Phantom ka koi meaning nahi hai? Kyunki woh mujhe \"Vintz\" se hi pehchaanta hai. Lagta hai vintz Phantom ek special name hai.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Yeh toh maine suna hai kahaan se \"Nagami\" aaya. Main iske baare mein research kar rahi hoon. Jung Rae bhi kahaan se aaya?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Yeh Bollywood kya kar rahe hai? Sabke star ek baar num 1 pe nahi pahunchte, jabki main ek baar num 1 par hoon, aur yeh mera second film hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Ek film ek baar semi hit hoti hai to kya bas ek year aur wo bhi biggest hit kya? Mpk ne yeh kaha hai sabko", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Ye sab log bolte hain ki ek star ko 3-4 saal ke liye time karna padta hai, lekin mujhe lagta hai sabke star ka samay kuch aur khas hota hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Bollywood me 2 saal mein num 1 par pahunchna bahut mushkil hai, lekin maine yeh kaha hai yeh sabhi filmon ki kahaan hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Sabke star ko ek baar success ki ummeed karni padta hai, lekin mujhe lagta hai maine yeh sab kuch nahi suna, sabki baat kharaab hai", "label": 1, "source": "llama3.2-3b", "style": "tweet"}

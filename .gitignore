@@ -1,5 +1,11 @@
 __pycache__/
 *.pyc
-IndicDetect/
-train.log
 .venv/
+models_smoke/
+*.gguf
+
+# local files on the dev PC
+IndicDetect/
+docs/
+train.log
+.streamlit/

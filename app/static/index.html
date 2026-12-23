@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HinglishGuard · AI-text detector for Hinglish</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Crect width=%2232%22 height=%2232%22 rx=%228%22 fill=%22%23ff7a1a%22/%3E%3Ctext x=%2216%22 y=%2222%22 font-size=%2215%22 font-family=%22Arial%22 font-weight=%22bold%22 fill=%22white%22 text-anchor=%22middle%22%3EHG%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="#detect" data-tab="detect">
+      <span class="logo">HG</span>
+      <span><b>HinglishGuard</b><small>AI-text detector for Hinglish</small></span>
+    </a>
+    <nav id="tabs">
+      <a href="#detect" data-tab="detect" class="active">Detect</a>
+      <a href="#attack" data-tab="attack">Attack lab</a>
+      <a href="#batch" data-tab="batch">Batch check</a>
+      <a href="#results" data-tab="results">Results</a>
+      <a href="#about" data-tab="about">How it works</a>
+    </nav>
+    <button id="theme" class="icon-btn" title="Switch light / dark" aria-label="Switch light or dark theme"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+  </div>
+</header>
+
+<main class="wrap">
+<!-- ============================== DETECT ============================== -->
+<section id="tab-detect" class="tab active">
+  <div class="hero">
+    <h1>Was this Hinglish written by a person or by AI?</h1>
+    <p>Paste Hindi written in English letters (like <i>"yaar kal ka plan cancel ho gaya"</i>). HinglishGuard checks every sentence, shows which words gave it away, and says <b>Uncertain</b> when it is not sure.</p>
+  </div>
+  <div class="grid-2">
+    <div class="card">
+      <div class="card-head">
+        <h2>Your text</h2>
+        <span id="count" class="muted">0 words</span>
+      </div>
+      <textarea id="input" placeholder="Yahan apna Hinglish text paste karo..."></textarea>
+      <div class="chips" id="examples"><span class="muted">Try an example:</span></div>
+      <div class="controls">
+        <label class="slider">
+          <span>Strictness <i class="tip" title="How many wrong labels you can accept. Stricter = fewer mistakes but more 'Uncertain'.">?</i></span>
+          <input type="range" id="alpha" min="0" max="3" step="1" value="2">
+          <b id="alpha-label">Balanced (≤10% errors)</b>
+        </label>
+        <div class="btns">
+          <button class="ghost" id="clear">Clear</button>
+          <button class="primary" id="go">Analyze</button>
+        </div>
+      </div>
+    </div>
+    <div class="card" id="result-card">
+      <div class="empty" id="empty">
+        <div class="empty-art">🔍</div>
+        <p>Results will appear here.</p>
+        <p class="muted small">Works best on 1–10 sentences of casual Hinglish: tweets, chats, messages, short posts.</p>
+      </div>
+      <div id="result" hidden>
+        <div class="verdict-row">
+          <div class="gauge" id="gauge"><svg viewBox="0 0 120 70"><path d="M10 60 A50 50 0 0 1 110 60" class="g-bg"/><path id="g-arc" d="M10 60 A50 50 0 0 1 110 60" class="g-fg"/></svg><div class="g-num" id="g-num">–</div><div class="g-cap">AI probability</div></div>
+          <div class="verdict-text">
+            <span class="pill" id="verdict">–</span>
+            <p id="verdict-line"></p>
+            <p class="muted small" id="timing"></p>
+          </div>
+        </div>
+        <div class="share">
+          <div class="share-bar" id="share-bar"></div>
+          <div class="legend"><span><i class="sw ai"></i>AI</span><span><i class="sw hu"></i>Human</span><span><i class="sw un"></i>Uncertain</span></div>
+        </div>
+        <div id="warnings"></div>
+        <div class="stats" id="stats"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card" id="detail" hidden>
+    <div class="card-head">
+      <h2>Sentence by sentence</h2>
+      <div class="seg" id="view">
+        <button data-v="label" class="on">AI / Human</button>
+        <button data-v="lang">Hindi / English words</button>
+        <button data-v="words">Word influence</button>
+      </div>
+    </div>
+    <p class="muted small" id="view-help">Each sentence is coloured by its label. Hover a sentence to see its score.</p>
+    <div id="highlight" class="highlight"></div>
+    <div class="grid-2 mt">
+      <div>
+        <h3>Why? Top writing-style signals</h3>
+        <p class="muted small">Compared with real human Hinglish. Red bars pushed the score towards AI, green towards human.</p>
+        <div id="signals"></div>
+      </div>
+      <div>
+        <h3>Sentence scores</h3>
+        <table class="tbl" id="sent-table"></table>
+        <div class="btns mt"><button class="ghost" id="dl-json">Download JSON</button><button class="ghost" id="dl-csv">Download CSV</button><button class="ghost" id="print">Print report</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== ATTACK LAB ============================== -->
+<section id="tab-attack" class="tab">
+  <div class="hero">
+    <h1>Attack lab</h1>
+    <p>People try to fool detectors by editing AI text: writing in chat short forms (<i>nahi → nhi, hai → h</i>), removing punctuation, or adding typos. Try an edit and see whether HinglishGuard still catches it, compared with a simple word-based detector.</p>
+  </div>
+  <div class="card">
+    <div class="card-head"><h2>AI-written text to edit</h2><button class="ghost small" id="atk-sample">Use an AI example</button></div>
+    <textarea id="atk-input" rows="4" placeholder="Paste AI-generated Hinglish here..."></textarea>
+    <div class="controls">
+      <div class="seg" id="atk-type"></div>
+      <div class="btns"><button class="ghost" id="atk-reroll" title="Apply the edit again with different random choices">↻ Re-roll</button><button class="primary" id="atk-go">Apply edit &amp; compare</button></div>
+    </div>
+  </div>
+  <div id="atk-out" hidden>
+    <div class="grid-2">
+      <div class="card"><h3>Original</h3><div class="diff" id="atk-orig"></div></div>
+      <div class="card"><h3>Edited</h3><div class="diff" id="atk-edit"></div></div>
+    </div>
+    <div class="card">
+      <h3>Did the detectors notice?</h3>
+      <table class="tbl big" id="atk-table"></table>
+      <p class="muted small" id="atk-note"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== BATCH ============================== -->
+<section id="tab-batch" class="tab">
+  <div class="hero">
+    <h1>Batch check</h1>
+    <p>Upload a <b>.txt</b> file (one text per line) or a <b>.csv</b> file with a <code>text</code> column. Up to 500 texts.</p>
+  </div>
+  <div class="card">
+    <label class="drop" id="drop">
+      <input type="file" id="file" accept=".txt,.csv">
+      <span id="drop-label">Drop a file here or click to choose</span>
+    </label>
+    <div class="controls"><span class="muted small" id="batch-status"></span><div class="btns"><button class="ghost" id="batch-sample">Download sample CSV</button><button class="primary" id="batch-go" disabled>Check all</button></div></div>
+  </div>
+  <div class="card" id="batch-out" hidden>
+    <div class="card-head"><h2>Results</h2><button class="ghost" id="batch-dl">Download CSV</button></div>
+    <div class="kpis" id="batch-kpis"></div>
+    <div class="tbl-wrap"><table class="tbl" id="batch-table"></table></div>
+  </div>
+</section>
+
+<!-- ============================== RESULTS ============================== -->
+<section id="tab-results" class="tab">
+  <div class="hero">
+    <h1>Results</h1>
+    <p>All numbers are measured on a held-out test set the model never saw during training. Human text comes from real Hinglish tweets, chats and voice-assistant requests; AI text was written by three open LLMs with matched prompts.</p>
+  </div>
+  <div id="res-loading" class="muted">Loading results…</div>
+  <div id="res" hidden>
+    <div class="kpis" id="res-kpis"></div>
+    <div class="card"><h2>Model comparison (clean test set)</h2><p class="muted small">Macro-F1, higher is better. Bars show the 95% bootstrap interval.</p><div id="chart-main"></div></div>
+    <div class="card"><h2>Robustness to evasion edits</h2><p class="muted small">Only the AI texts are edited (an attacker trying to pass AI text as human). Macro-F1.</p><div id="chart-attacks"></div></div>
+    <div class="grid-2">
+      <div class="card"><h2>Unseen generator: GPT-4</h2><p class="muted small">AI text from GPT-4 (never used in training) vs. human chat. AUROC.</p><div id="chart-gpt"></div></div>
+      <div class="card"><h2>Leave one generator out</h2><p class="muted small">Train without one LLM, test on that LLM. Macro-F1.</p><div id="chart-logo"></div></div>
+    </div>
+    <div class="grid-2">
+      <div class="card"><h2>By text type</h2><div id="chart-style"></div></div>
+      <div class="card"><h2>The Uncertain band</h2><p class="muted small">When the model abstains, how much it labels and how often those labels are wrong.</p><table class="tbl" id="tbl-selective"></table></div>
+    </div>
+    <div class="card"><h2>How human and AI Hinglish differ</h2><p class="muted small">Average of each writing-style feature over the whole dataset.</p><table class="tbl" id="tbl-features"></table></div>
+    <div class="card"><h2>Dataset</h2><div id="dataset"></div></div>
+  </div>
+</section>
+
+<!-- ============================== ABOUT ============================== -->
+<section id="tab-about" class="tab">
+  <div class="hero">
+    <h1>How it works</h1>
+    <p>A short tour of the method. The project report has the full details and references.</p>
+  </div>
+  <div class="steps">
+    <div class="card step"><span class="num">1</span><h3>Clean &amp; split</h3><p>Links, @mentions, emojis and hashtags are removed the same way for human and AI text, so the model cannot cheat on formatting. Text is split into sentences.</p></div>
+    <div class="card step"><span class="num">2</span><h3>Word language tags</h3><p>A character n-gram classifier tags each word as Hindi or English (trained on 87k words from SentiMix tags, transliteration lists and an English word list). From the tags we compute the <b>Code-Mixing Index</b> and language switches.</p></div>
+    <div class="card step"><span class="num">3</span><h3>Two views of the text</h3><p><b>What it says:</b> character 2–5-grams and word 1–2-grams (TF-IDF, logistic regression). <b>How it is written:</b> 16 code-mixing and style features, such as chat short forms, vowel-dropped words, punctuation and capitalisation.</p></div>
+    <div class="card step"><span class="num">4</span><h3>Fusion</h3><p>A small logistic-regression layer, trained on separate data, combines both views. Training includes edited copies (short forms, no punctuation, typos) so simple edits don't fool it.</p></div>
+    <div class="card step"><span class="num">5</span><h3>Uncertain band</h3><p>Learn-then-Test risk control picks a confidence threshold so that, with 90% confidence, at most α of the labelled sentences are wrong. Below it the answer is <b>Uncertain</b>.</p></div>
+    <div class="card step"><span class="num">6</span><h3>Explain</h3><p>Every word's influence is computed from the n-gram weights, and the style signals are shown against real human Hinglish averages.</p></div>
+  </div>
+  <div class="card">
+    <h2>Limitations</h2>
+    <ul class="list">
+      <li>Trained on short, casual Hinglish (tweets, chats, assistant requests). Long formal essays, pure English or Devanagari Hindi are out of scope.</li>
+      <li>AI text came from three open 3–4B-parameter LLMs, and GPT-4 was used only as an unseen test. Newer or larger models may write differently.</li>
+      <li>No detector is proof. Use the result as one signal, never as the only evidence against a person.</li>
+    </ul>
+  </div>
+  <div class="card">
+    <h2>Key references</h2>
+    <ol class="list small" id="refs">
+      <li>Patwa et al. (2020). SemEval-2020 Task 9: Sentiment Analysis for Code-Mixed Social Media Text (SentiMix).</li>
+      <li>Makhija et al. (2020). hinglishNorm: A Corpus of Hindi-English Code Mixed Sentences for Text Normalization. COLING Industry.</li>
+      <li>Agarwal et al. (2022). CST5: Data Augmentation for Code-Switched Semantic Parsing (Hinglish-TOP dataset).</li>
+      <li>Das &amp; Gambäck (2014). Identifying Languages at the Word Level in Code-Mixed Indian Social Media Text. ICON.</li>
+      <li>Angelopoulos et al. (2021). Learn then Test: Calibrating Predictive Algorithms to Achieve Risk Control.</li>
+      <li>Mitchell et al. (2023). DetectGPT; Hans et al. (2024). Binoculars: zero-shot detection of machine-generated text.</li>
+      <li>Hasan &amp; Hossain (2026). Can AI-Text Detectors Handle Code-Mixed Language? A Cross-Dataset Study on Hinglish and Spanglish.</li>
+      <li>Khanuja et al. (2021). MuRIL: Multilingual Representations for Indian Languages.</li>
+    </ol>
+  </div>
+</section>
+</main>
+
+<footer class="wrap foot muted small">HinglishGuard · Major project demo · Results are probabilistic and can be wrong.</footer>
+<div id="toast" class="toast" hidden></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

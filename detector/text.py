@@ -1,68 +1,58 @@
-"""Text cleaning, sentence splitting and script checks for Hindi."""
+"""Text cleaning, sentence splitting and tokenisation for Roman-script Hinglish."""
 import re
 import unicodedata
 
-DEVANAGARI = re.compile(r"[\u0900-\u097F]")
-LATIN = re.compile(r"[A-Za-z]")
-# Split after Hindi danda, double danda, ?, ! or a full stop that ends a sentence, and on line breaks.
-_SENT_SPLIT = re.compile(r"(?<=[।॥?!])\s+|(?<=[^\d]\.)\s+|\n+")
-# Markdown left in LLM output (**bold**, # headings, bullets) is a label shortcut, so it is removed.
-_MARKDOWN = re.compile(r"\*\*|__|^#+\s*|^\s*[-*•]\s+|^\s*\d+[.)]\s+", re.MULTILINE)
-_ZERO_WIDTH = re.compile(r"[\u200b\u200c\u200d\ufeff]")
+URL = re.compile(r"https?\s*:?\s*/\s*/\s*\S+|www\.\S+|\b(?:t|pic\.twitter)\s*\.\s*com?\s*/\s*\S+|\bco\s*/\s*[A-Za-z0-9]{6,}\b")
+MENTION = re.compile(r"@\s*_?\s*\w+")
+EMOJI_NAME = re.compile(r":[A-Za-z0-9_\-]+:")
+EMOJI = re.compile("[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0F\u200d]")
+TOKEN = re.compile(r"[A-Za-z]+(?:'[A-Za-z]+)?|\d+|[^\sA-Za-z\d]")
+SENT_END = re.compile(r"(?<=[.!?।])\s+|\n+")
 
 
-def normalize(text: str) -> str:
-    """Canonical form used for features. Keeps spelling as written (attacks stay visible)."""
-    text = unicodedata.normalize("NFC", text)
-    text = _ZERO_WIDTH.sub("", text)
-    text = _MARKDOWN.sub("", text)
-    text = re.sub(r"[ \t]+", " ", text)
-    return text.strip()
+def clean(text: str) -> str:
+    """The same cleaning is applied to human and AI text, so the model cannot learn
+    dataset artefacts such as tweet links, user mentions or emoji codes."""
+    t = unicodedata.normalize("NFKC", text)
+    t = URL.sub(" ", t)
+    t = MENTION.sub(" ", t)
+    t = EMOJI_NAME.sub(" ", t)
+    t = EMOJI.sub(" ", t)
+    t = t.replace("…", " ").replace("#", " ").replace("’", "'").replace("‘", "'")
+    t = t.replace("“", '"').replace("”", '"')
+    t = re.sub(r"\bRT\b", " ", t)
+    t = re.sub(r"\s+([.,!?;:)])", r"\1", t)
+    t = re.sub(r"[ \t]+", " ", t)
+    t = re.sub(r"\n\s*\n+", "\n", t)
+    return t.strip()
 
 
-# Sentence-final auxiliaries. The IndicDetect misspelling attack deletes the danda after these
-# ("है।" -> "है"), so long unpunctuated runs are re-split after them.
-_FINAL_AUX = {"है", "हैं", "था", "थी", "थे", "थीं", "हो", "हों", "गया", "गई", "गए", "गईं", "किया", "दिया", "दी",
-              "होगा", "होगी", "होंगे", "हुआ", "हुई", "जाएगा", "जाती", "जाता", "चाहिए", "रहा", "रही", "रहे", "सकता",
-              "सकती", "सकते", "लिया", "ली", "करता", "करती", "करते", "हूँ", "हूं"}
-_MAX_WORDS = 45
+def tokens(text: str):
+    return TOKEN.findall(text)
 
 
-def _resplit(chunk: str) -> list[str]:
-    words = chunk.split()
-    if len(words) <= _MAX_WORDS:
-        return [chunk]
-    out, cur = [], []
-    for w in words:
-        cur.append(w)
-        if (w in _FINAL_AUX and len(cur) >= 6) or len(cur) >= _MAX_WORDS:
-            out.append(" ".join(cur))
-            cur = []
-    if cur:
-        out.append(" ".join(cur))
+def words(text: str):
+    return [w for w in TOKEN.findall(text) if w[0].isalpha()]
+
+
+def split_sentences(text: str, max_words: int = 40):
+    """Split on sentence punctuation and new lines; long unpunctuated runs (common in
+    chat-style Hinglish) are cut into chunks of at most `max_words` words."""
+    out = []
+    for part in SENT_END.split(text):
+        part = part.strip()
+        if not part:
+            continue
+        ws = part.split()
+        for i in range(0, len(ws), max_words):
+            chunk = " ".join(ws[i:i + max_words])
+            if chunk:
+                out.append(chunk)
     return out
 
 
-def split_sentences(text: str, min_chars: int = 12) -> list[str]:
-    """Split a document into sentences; very short fragments are merged into the previous one.
-
-    Runs longer than 45 words with no punctuation are re-split after sentence-final verbs.
-    """
-    raw = unicodedata.normalize("NFC", text)
-    raw = _MARKDOWN.sub("", raw)
-    parts = [q for p in _SENT_SPLIT.split(raw) if p and p.strip() for q in _resplit(p.strip())]
-    out: list[str] = []
-    for p in parts:
-        if out and len(p) < min_chars:
-            out[-1] = f"{out[-1]} {p}"
-        else:
-            out.append(p)
-    return out
-
-
-def script_profile(text: str) -> dict:
-    """Share of Devanagari vs Latin letters. Romanized Hindi is outside the training data."""
-    dev = len(DEVANAGARI.findall(text))
-    lat = len(LATIN.findall(text))
-    total = max(dev + lat, 1)
-    return {"devanagari": dev / total, "latin": lat / total}
+def is_devanagari(text: str) -> float:
+    letters = [c for c in text if c.isalpha()]
+    if not letters:
+        return 0.0
+    return sum("\u0900" <= c <= "\u097F" for c in letters) / len(letters)

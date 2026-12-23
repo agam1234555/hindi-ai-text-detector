@@ -1,73 +1,320 @@
-"""Train, calibrate and evaluate the demo detector on IndicDetect Hindi.
+"""Build the Hinglish human-vs-AI dataset, train all models, evaluate and save artefacts.
 
-    GIT_LFS_SKIP_SMUDGE=1 git clone --depth 1 https://github.com/NLP2CT/IndicDetect
-    python train.py --indicdetect IndicDetect --out models
+Inputs (see README): data_human.json (cleaned human corpora), gen_*.jsonl (AI text from
+Llama-3.2-3B, Qwen2.5-3B, Gemma-3-4B), the GPT-4 Hinglish conversation corpus (unseen test).
 """
 import argparse
+import glob
 import json
 import random
 import time
+from collections import Counter, defaultdict
 from pathlib import Path
 
 import joblib
+import numpy as np
+from sklearn.linear_model import LogisticRegression
+from sklearn.metrics import accuracy_score, confusion_matrix, f1_score, roc_auc_score
+from sklearn.preprocessing import StandardScaler
 
-from detector.attacks import Attacker
-from detector.pipeline import build, doc_metrics, load, sentence_eval, stitch
+from detector.attacks import ATTACKS
+from detector.codemix import LangID, feature_matrix
+from detector.model import Detector, NgramModel
+from detector.text import clean, is_devanagari, words
 
-ATTACK_SETS = {
-    "Paraphrase (back-translation)": "Paraphase_Attacks",
-    "Perturbation": "Petrubation_Attacks",
-    "Whitespace": "White_Space_Attacks",
-    "Insert paragraph": "Insert_Paragraph_Attacks",
-    "Alternative spelling": "Alternative_Spelling_Attacks",
-    "Misspelling": "Misspelling_Attacks",
-    "Synonym swap": "Synonym_Swap_Attacks",
+ap = argparse.ArgumentParser()
+ap.add_argument("--data", default="data")
+ap.add_argument("--out", default="models")
+ap.add_argument("--seed", type=int, default=0)
+args = ap.parse_args()
+D = Path(args.data)
+OUT = Path(args.out)
+OUT.mkdir(exist_ok=True)
+rng = random.Random(args.seed)
+np.random.seed(args.seed)
+T0 = time.time()
+
+
+def log(*a):
+    print(f"[{time.time() - T0:6.0f}s]", *a, flush=True)
+
+
+# ---------------------------------------------------------------- language identifier
+R = D / "raw/Mohitasudani_Sentimix-hinglish"
+from wordfreq import top_n_list  # noqa: E402  (training-time only dependency)
+
+lid = LangID.train(str(R / "Data_train/train_conll.txt"),
+                   [str(R / "Data_add/hindi_english_transliteration.txt"),
+                    str(R / "Data_add/crowd-indic-transliteration-data-master/crowd_transliterations.hi-en.txt")],
+                   top_n_list("en", 30000))
+log("LID trained on", lid.n_train_words, "words")
+
+
+def hinglish_ok(t):
+    ws = words(t)
+    if len(ws) < 4 or len(ws) > 80 or is_devanagari(t) > 0.05:
+        return False
+    tags = lid.tag(ws)
+    return 0.3 <= tags.count("hi") / len(tags)
+
+
+# ---------------------------------------------------------------- data
+human_all = json.load(open(D / "data_human.json"))
+seed_pool = set()
+for s in ["tweet", "chat", "command"]:
+    seed_pool.update(x["text"] for x in [h for h in human_all if h["style"] == s][:1500])
+human = [dict(h, text=clean(h["text"])) for h in human_all if h["text"] not in seed_pool]
+ai = []
+for f in sorted(glob.glob(str(D / "gen_*.jsonl"))):
+    for line in open(f, encoding="utf-8"):
+        x = json.loads(line)
+        x["text"] = clean(x["text"])
+        ai.append(x)
+
+
+def dedupe_filter(rows):
+    seen, out = set(), []
+    for x in rows:
+        k = x["text"].lower()
+        if k in seen or not hinglish_ok(x["text"]):
+            continue
+        seen.add(k)
+        out.append(x)
+    return out
+
+
+human, ai = dedupe_filter(human), dedupe_filter(ai)
+log("after filter: human", Counter(h["style"] for h in human), "ai", Counter((a["source"], a["style"]) for a in ai))
+
+
+def length_matched_sample(pool, targets, k_per_target=1):
+    """For each AI text, draw a human text of the same style with a similar word count, so the
+    detector cannot win just by text length."""
+    by = defaultdict(list)
+    for h in pool:
+        by[(h["style"], min(len(words(h["text"])) // 4, 10))].append(h)
+    for v in by.values():
+        rng.shuffle(v)
+    used, out = set(), []
+    for a in targets:
+        b = min(len(words(a["text"])) // 4, 10)
+        for d in [0, -1, 1, -2, 2, -3, 3, -4, 4]:
+            cand = by.get((a["style"], b + d), [])
+            while cand and id(cand[-1]) in used:
+                cand.pop()
+            if cand:
+                h = cand.pop()
+                used.add(id(h))
+                out.append(h)
+                break
+    return out
+
+
+human_sel = length_matched_sample(human, ai)
+log("length-matched human sample:", len(human_sel), "for", len(ai), "AI texts")
+rows = [dict(x, label=0) for x in human_sel] + [dict(x, label=1) for x in ai]
+rng.shuffle(rows)
+
+# stratified split 60 / 10 / 15 / 15
+groups = defaultdict(list)
+for x in rows:
+    groups[(x["label"], x["style"], x["source"])].append(x)
+split = {"train": [], "valA": [], "valB": [], "test": []}
+for g in groups.values():
+    n = len(g)
+    a, b, c = int(0.6 * n), int(0.7 * n), int(0.85 * n)
+    split["train"] += g[:a]
+    split["valA"] += g[a:b]
+    split["valB"] += g[b:c]
+    split["test"] += g[c:]
+for k in split:
+    rng.shuffle(split[k])
+log({k: len(v) for k, v in split.items()})
+
+# unseen generator: GPT-4 Hinglish conversations (skmanish/hinglish-conv-dataset) vs unseen human chat
+gpt = []
+for f in sorted(glob.glob(str(D / "raw/skmanish_hinglish-conv-dataset/conversations/*.txt"))):
+    for line in open(f, encoding="utf-8"):
+        if ":" in line:
+            t = clean(line.split(":", 1)[1])
+            if hinglish_ok(t):
+                gpt.append({"text": t, "label": 1, "source": "gpt-4 (unseen)", "style": "chat"})
+rng.shuffle(gpt)
+gpt = gpt[:1000]
+used_texts = {x["text"] for x in rows}
+human_rest = [h for h in human if h["text"] not in used_texts and h["style"] in ("chat", "tweet")]
+unseen_h = length_matched_sample(human_rest, gpt)
+unseen = [dict(x, label=0) for x in unseen_h] + gpt
+log("unseen GPT-4 test:", len(gpt), "AI vs", len(unseen_h), "human")
+
+
+def texts(rs):
+    return [r["text"] for r in rs]
+
+
+def labels(rs):
+    return np.array([r["label"] for r in rs])
+
+
+def augment(rs, frac=0.5):
+    out = list(rs)
+    names = list(ATTACKS)
+    for r in rs:
+        if rng.random() < frac:
+            n = rng.choice(names)
+            out.append(dict(r, text=ATTACKS[n](r["text"], random.Random(rng.random()))))
+    return out
+
+
+# ---------------------------------------------------------------- training
+def fit_all(train_rows, valA_rows, augment_train=True):
+    tr = augment(train_rows) if augment_train else train_rows
+    va = augment(valA_rows) if augment_train else valA_rows
+    ng = NgramModel().fit(texts(tr), labels(tr))
+    Ftr = feature_matrix(texts(tr), lid)
+    sc = StandardScaler().fit(Ftr)
+    st = LogisticRegression(C=1.0, max_iter=2000, class_weight="balanced").fit(sc.transform(Ftr), labels(tr))
+    Fva = feature_matrix(texts(va), lid)
+    z = sc.transform(Fva)
+    fus_in = np.column_stack([ng.logit(texts(va)), st.decision_function(z), z])
+    fu = LogisticRegression(C=1.0, max_iter=2000, class_weight="balanced").fit(fus_in, labels(va))
+    hm = Ftr[labels(tr) == 0]
+    return ng, sc, st, fu, hm.mean(0), hm.std(0)
+
+
+log("training proposed model (n-grams + code-mix style fusion, attack-augmented)")
+ng, sc, st, fu, hmean, hstd = fit_all(split["train"], split["valA"])
+pB = None
+det = Detector(lid=lid, ngram=ng, scaler=sc, style_clf=st, fusion=fu, cal={}, human_feature_mean=hmean,
+               human_feature_std=hstd)
+pB = det.proba(texts(split["valB"]))
+det.cal = {"p": pB.tolist(), "y": labels(split["valB"]).tolist()}
+
+log("training baselines")
+base = {
+    "Word n-gram LR (baseline)": NgramModel(use_char=False).fit(texts(split["train"]), labels(split["train"])),
+    "Char n-gram LR": NgramModel(use_word=False).fit(texts(split["train"]), labels(split["train"])),
 }
-VARIANTS = ["baseline", "augmented", "tagger", "full"]
+Ftr_plain = feature_matrix(texts(split["train"]), lid)
+sc_plain = StandardScaler().fit(Ftr_plain)
+style_only = LogisticRegression(C=1.0, max_iter=2000, class_weight="balanced").fit(sc_plain.transform(Ftr_plain), labels(split["train"]))
+ng_noaug = NgramModel().fit(texts(split["train"]), labels(split["train"]))
 
 
-def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("--indicdetect", required=True)
-    ap.add_argument("--out", default="models")
-    ap.add_argument("--eval-docs", type=int, default=2000)
-    ap.add_argument("--seed", type=int, default=13)
-    a = ap.parse_args()
-    t0 = time.time()
-    root = Path(a.indicdetect)
-    task = root / "Benchmark_Data/Task_Data"
-    atk = Attacker(root, seed=a.seed)
-
-    det = build(load(task / "In_Distribution/Hindi/Train.json"), atk, seed=a.seed)
-    det.attack_dicts = {"misspell": atk.misspell, "altspell": atk.altspell, "synonym": atk.synonym}
-    print(f"built ({time.time()-t0:.0f}s)")
-
-    tests = {"Clean (no attack)": task / "In_Distribution/Hindi/Test.json"}
-    tests.update({k: task / "Adverisal_Attacks/Hindi" / v / "Test.json" for k, v in ATTACK_SETS.items()})
-    res = {"doc_level": {}, "sentence_level": {}}
-    for name, path in tests.items():
-        docs = random.Random(a.seed).sample(load(path), a.eval_docs)
-        res["doc_level"][name] = {v: doc_metrics(det, docs, v) for v in VARIANTS}
-        print(name, {v: res["doc_level"][name][v]["macro_f1"] for v in VARIANTS}, f"({time.time()-t0:.0f}s)")
-    for name in ("Clean (no attack)", "Misspelling", "Alternative spelling", "Synonym swap", "Paraphrase (back-translation)"):
-        mixed = stitch(load(tests[name]), random.Random(a.seed + 1), 600)
-        res["sentence_level"][name] = sentence_eval(det, mixed)
-        print("sentence", name, res["sentence_level"][name]["forced_f1"], res["sentence_level"][name]["selective"]["0.05"])
-
-    res["notes"] = (
-        f"{a.eval_docs} documents sampled per official test file (seed {a.seed}). Variants: baseline = n-gram logistic "
-        "regression trained on clean text, threshold 0.5; augmented = + attack-aware training; tagger = + context "
-        "tagger; full = + attack gate with per-regime thresholds. Sentence level: stitched mixed documents built from "
-        "the official test files; selective = risk-controlled abstention (Learn-then-Test, delta = 0.1). Caveats: the "
-        "released White_Space test file is identical to the clean test file; Insert-paragraph matches clean after "
-        "whitespace normalisation; only AI documents are attacked in IndicDetect.")
-    det.meta["results"] = res
-    out = Path(a.out)
-    out.mkdir(parents=True, exist_ok=True)
-    joblib.dump(det, out / "detector.joblib", compress=3)
-    (out / "metrics.json").write_text(json.dumps(res, ensure_ascii=False, indent=2), "utf-8")
-    print(f"saved ({time.time()-t0:.0f}s)")
+def model_scores(name, rs):
+    T = texts(rs)
+    if name in base:
+        return 1 / (1 + np.exp(-base[name].logit(T)))
+    if name == "Style features only":
+        return style_only.predict_proba(sc_plain.transform(feature_matrix(T, lid)))[:, 1]
+    if name == "Char+word n-grams (no augmentation)":
+        return 1 / (1 + np.exp(-ng_noaug.logit(T)))
+    if name == "HinglishGuard (proposed)":
+        return det.proba(T)
+    raise KeyError(name)
 
 
-if __name__ == "__main__":
-    main()
+MODELS = ["Word n-gram LR (baseline)", "Char n-gram LR", "Style features only",
+          "Char+word n-grams (no augmentation)", "HinglishGuard (proposed)"]
+
+
+def metrics(y, p, boot=True):
+    pred = (p >= 0.5).astype(int)
+    m = {"n": int(len(y)), "accuracy": round(100 * accuracy_score(y, pred), 2),
+         "macro_f1": round(100 * f1_score(y, pred, average="macro"), 2),
+         "auroc": round(100 * roc_auc_score(y, p), 2) if len(set(y)) > 1 else None,
+         "fpr_human": round(100 * float(((pred == 1) & (y == 0)).sum() / max((y == 0).sum(), 1)), 2),
+         "fnr_ai": round(100 * float(((pred == 0) & (y == 1)).sum() / max((y == 1).sum(), 1)), 2),
+         "confusion": confusion_matrix(y, pred, labels=[0, 1]).tolist()}
+    if boot:
+        r = np.random.default_rng(0)
+        fs = []
+        for _ in range(300):
+            i = r.integers(0, len(y), len(y))
+            fs.append(f1_score(y[i], pred[i], average="macro"))
+        m["macro_f1_ci95"] = [round(100 * float(np.percentile(fs, 2.5)), 2), round(100 * float(np.percentile(fs, 97.5)), 2)]
+    return m
+
+
+results = {"main": {}, "attacks": {}, "per_style": {}, "per_generator": {}, "leave_one_generator_out": {},
+           "unseen_gpt4": {}, "selective": {}, "dataset": {}}
+test = split["test"]
+y_test = labels(test)
+log("evaluating on clean test")
+for m in MODELS:
+    results["main"][m] = metrics(y_test, model_scores(m, test))
+    log(m, results["main"][m]["macro_f1"], results["main"][m]["auroc"])
+
+log("attacks")
+for an, af in ATTACKS.items():
+    # scenario 1: the edit is applied to every test text; scenario 2: only AI texts are edited (evasion)
+    att_all = [dict(r, text=af(r["text"], random.Random(i))) for i, r in enumerate(test)]
+    att_ai = [dict(r, text=af(r["text"], random.Random(i))) if r["label"] == 1 else r for i, r in enumerate(test)]
+    results["attacks"][an] = {}
+    for m in MODELS:
+        results["attacks"][an][m] = {"all_texts": metrics(y_test, model_scores(m, att_all), boot=False),
+                                     "ai_only": metrics(y_test, model_scores(m, att_ai), boot=False)}
+    log(an, {m: results["attacks"][an][m]["ai_only"]["macro_f1"] for m in MODELS})
+
+p_prop = det.proba(texts(test))
+for s in ["tweet", "chat", "command"]:
+    idx = [i for i, r in enumerate(test) if r["style"] == s]
+    results["per_style"][s] = metrics(y_test[idx], p_prop[idx], boot=False)
+gens = sorted({r["source"] for r in test if r["label"] == 1})
+for g in gens:
+    idx = [i for i, r in enumerate(test) if r["label"] == 0 or r["source"] == g]
+    results["per_generator"][g] = metrics(y_test[idx], p_prop[idx], boot=False)
+
+log("unseen generator: GPT-4")
+yu = labels(unseen)
+for m in MODELS:
+    results["unseen_gpt4"][m] = metrics(yu, model_scores(m, unseen), boot=False)
+log({m: results["unseen_gpt4"][m]["auroc"] for m in MODELS})
+
+log("leave-one-generator-out")
+for g in (gens if len(gens) > 1 else []):
+    tr = [r for r in split["train"] if r["label"] == 0 or r["source"] != g]
+    va = [r for r in split["valA"] if r["label"] == 0 or r["source"] != g]
+    # keep classes balanced: drop the human texts that were matched to the held-out generator's share
+    n_ai = sum(r["label"] for r in tr)
+    hum = [r for r in tr if r["label"] == 0][:n_ai]
+    tr = hum + [r for r in tr if r["label"] == 1]
+    g_ng, g_sc, g_st, g_fu, _, _ = fit_all(tr, va)
+    g_det = Detector(lid=lid, ngram=g_ng, scaler=g_sc, style_clf=g_st, fusion=g_fu, cal={},
+                     human_feature_mean=hmean, human_feature_std=hstd)
+    te = [r for r in test if r["label"] == 0 or r["source"] == g]
+    results["leave_one_generator_out"][g] = metrics(labels(te), g_det.proba(texts(te)), boot=False)
+    log("held out", g, results["leave_one_generator_out"][g]["macro_f1"], results["leave_one_generator_out"][g]["auroc"])
+
+log("selective prediction (Uncertain band)")
+for a in [0.02, 0.05, 0.075, 0.1, 0.15]:
+    t = det.tau(a)
+    conf = np.maximum(p_prop, 1 - p_prop)
+    keep = conf >= t
+    err = float(((p_prop >= 0.5).astype(int) != y_test)[keep].mean()) if keep.any() else 0.0
+    results["selective"][str(a)] = {"tau": t, "coverage": round(100 * float(keep.mean()), 2), "error_on_labelled": round(100 * err, 2)}
+log(results["selective"])
+
+results["dataset"] = {
+    "human_sources": dict(Counter(r["source"] for r in rows if r["label"] == 0)),
+    "ai_sources": dict(Counter(r["source"] for r in rows if r["label"] == 1)),
+    "styles": dict(Counter(f'{r["style"]}/{"ai" if r["label"] else "human"}' for r in rows)),
+    "splits": {k: len(v) for k, v in split.items()},
+    "unseen_gpt4": len(unseen),
+    "avg_words": {"human": round(float(np.mean([len(words(r["text"])) for r in rows if r["label"] == 0])), 1),
+                  "ai": round(float(np.mean([len(words(r["text"])) for r in rows if r["label"] == 1])), 1)},
+    "lid_words": lid.n_train_words,
+}
+fm = feature_matrix(texts(rows), lid)
+yl = labels(rows)
+from detector.codemix import FEATURE_NAMES, FEATURE_LABELS  # noqa: E402
+results["feature_means"] = {FEATURE_LABELS[k]: {"human": round(float(fm[yl == 0, i].mean()), 3),
+                                                 "ai": round(float(fm[yl == 1, i].mean()), 3)}
+                            for i, k in enumerate(FEATURE_NAMES)}
+det.meta = {"trained": time.strftime("%Y-%m-%d"), "n_train": len(split["train"]), "generators": gens,
+            "baseline": base["Word n-gram LR (baseline)"]}
+joblib.dump(det, OUT / "detector.joblib", compress=3)
+json.dump(results, open(OUT / "metrics.json", "w"), indent=2)
+json.dump({"test": test, "unseen": unseen[:200]}, open(OUT / "test_split.json", "w"), ensure_ascii=False)
+json.dump({"split": split, "unseen": unseen}, open(D / "splits_full.json", "w"), ensure_ascii=False)
+log("saved", OUT)

@@ -1,0 +1,807 @@
+{"text": "th kya kr liya toh phir bhi sms kar do", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "th kya kr liya? bina dhyan se nahi laga", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "th kya kr liya? frd kr do", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "th kya kr liya? thk thk", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "th kya kr liya? thk thk thk", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Jab bhi i heard her mujje bhi payar ka hak hai Mauli ye sab achhe hain apne best friend Hamri khushiyo ko ghar", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Jaa hum kuch kuch bhul jaao main apne bestie hai Mauli ye sab achhe hain apni khushiyo ko ghar", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Jab bhi i heard her apni khushiyo ko ghar Mauli you are my bestie hai ye sab achhe hain apni khushiyo ko ghar", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Jab bhi i heard her mujje bhi payar ka hak hai Mauli bestie hai ye sab achhe hain apni khushiyo ko ghar", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Jaa hum apni khushiyo ko ghar Mauli ye sab achhe hain apne bestie hai ye sab achhe hain apni khushiyo ko ghar", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "wth ur gen xD", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "aho bhai yeh gaaye ya na", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "are u bi or gay?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "str8 or trans girl?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "msk ur gen kya?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "ni pehli baat hai normally", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "but i am busy normally", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "ni kisi se chote problem hai normally", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "chalo let's talk normally", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Kya aaj ke forecast me rains honge", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Aaj ke forecast mein kya conditions ho", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Kya aaj ke weather forecast rain ho sakta hai", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Aaj ke forecast me kya conditions ho rahi hain", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Kya aaj ke weather report rains hai", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Jaan apni baap se kya chalta hoga yeh ek kaun se moment hoga", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "My jaan obviously I'm badi excited to see you", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Jaan ye ek hi special moment hoga kyunki kya hoga", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "My jaan obviously I'm super excited to see you", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Jaan mujhse kya kuch hota hoga yeh ek hi bhut happy moment hoga", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Aap chalo ager 5 pm tak Local festiwal pe, 7 pm tak kahaniya mela pe", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Ek reminder banao 5:30 pm tak aane ke liye Local food bazaar", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Agar 6 pm tak Local music fest aata hai to meri party call banao", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Aap weekend pe Local art exhibition ka baare main batao", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Aagel Sunday noon Local film festival ka baare main jaldi dekho", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "January mei Arts and Crafts shows in OKC kehte hain. Yaad rakh lo.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Yaad rakhiye ki January mei Arts and Crafts shows dekha do.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Bhai, yaad rakho ki 25 january kehte hain Arts and Crafts shows ke baad, chota birthday party le sakte hain.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Aapka house ko Arts and Crafts show se kis tarah se decorate karo, aur january kehte hain Arts and Crafts show.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Yaad rakhiye Arts and Crafts shows in january kehte hain OKC mein.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "toh tu soya ni hajje tak dekh lo", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "hoga tu aaj hi, jaldi", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "abhi baht, hoga toh", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "soya hai, hoga toh dhyaan se rahe", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "soya hua, tak bhi dekh lo aur kuch bhi kuch bhi batao", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "btao na? kya aap nakhre na kro?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "naa bhai, aapne kya nakhre h?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "nakhre nkhre bhi aap se sabhi hoga na", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "kya aap nakhre kro? mujhse kuch samajh aa raha h", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "naa bhai, aap hi nakhre na kro, mujhse btao bhi sab jyada bhot hoga", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Kya aap 10:00 AM ke liye ek alarm set karenge?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Kya aap sab kaam ke baad koi traffic report de denge?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Kya aap Sunday ke liye ek reminder set kar sakte hain?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Kya aap 5:15 PM ke liye alarm set karenge?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Kya aap Monday morning ke liye event calendar update kar sakte hain?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "kaisa raha aaj ka din yaar?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "aaj ka din aapki jannat hai", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "aaj ka din mujhe bhi bhula chuka", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "kaise raha hoga aaj", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "aaj ka din maine chalke khushi hai", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Yaari ko apna khel na karna padta hai kya sirf bullet se jaldi hota hai!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Tumhein heart attack bhi bullet ke bad chalta hai ye kuchh abhi tak samajh me nahi aaya!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Yaar, tere heart ke dil se jaldi chalta hai jo bullet se bhi zyada khushi nahi aata!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Yeh heart ka khel bhi phir se badal gaya hai, abhi tak yeh sabse phir se chal rha hai bullet ki zaroorat se!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Yaaro, tere heart ki zaroorat bullet ke bad hoti hai, bura hai yaar, tere logon ko dekha do.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "bhai tu dekha yeh film", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "aaj bhi laddu dhyan kar", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "tu bhi bolo wo shayar", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "aapko kitne room hai", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "bhai toh aap bhi ladka ho", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "yaar toh thk hi aa gaya", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "well in tht case blz", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "there r 2 ways silly", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "i can trick u too bro", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "yaar hmare bina aap kya kr skte hai", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "tere hi naam kru aap", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "kuch khabar maala", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "tere hi naam kru chalao", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "hi naam kru lulta hu", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "aap ko kuch khayal kru", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "To mujhe merein ka love bata sakte hai bhi hum iftare ho gaye to mujhse nahi shakti ghatain aanshu love main kya karna hoga hum aapko shine karne ke liye", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "If I told u love u and fell off a cliff, wtf main kya karna hoga main aapko aanshu love de rahi hoon aapko shine karne ke liye", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "To mujhe jaise love bata sakte hai main hum fall ho gaye to main woh aapko aapko aapko love de rahi hoon kya karna hoga hum aapko shine karne ke liye", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "If I told u love u and fell, main kya karna hoga main aapko love de rahi hoon aapko shine karne ke liye main aapko", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "To mujhe bata sakte hai main love u bhi to hum iftare ho gaye to mujhse main aapko kya karna hoga love de rahi hoon kya karna hoga aapko shine karne ke liye", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Ch ko thand nahi lagta true, isliye pareshan hai. Ictc ne iski dukhti rag ched di", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Pakka true hai, ch ko thand nahi. Ictc ne uski dukhti rag ched di, bhagwaan", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Ch ko thand nahi, pareshan hai is liye. Ictc ne iske dukhte rag ched di", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Ch ko thand nahi lagta, pareshan hai. Ictc ne iski dukhti rag ched di", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Ch ko thand nahi, pareshan hai. Ictc ne iski dukhti rag ched di, yaa", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "me tampa kab tak pohochunga, ab jaldi settings mein alarm add kare", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "ek reminder banao, ab tasharaf mein 10 pm ke bad karte jaane", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "me kya kar sakte hoon, ab tasharaf mein music list update kare", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "ek new direction set karne se aapke khul ke bina mera home se pohochne ka matlab hoga", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "tasharaf mein weather check kare, ab yaad rakho abhi ke baad paheli ko lagaana hai", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Sale tukde harami hain agyan jinke tukde aapke harami tukde kaam nahi jaata kabhi. Tukde jaldi jail me jaayenge bata", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Harami aur naxal bhi hamein kuch bhi na samapt hai agya. Tukde hamein kabhi nahi zakhme karein jaldi jab naxal aage badh jaaye", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Sale harami tukde tukde taur pe hamein kuch nahi bhi achhe lagein bata. Koi naxal kaam aage badha sake jaldi", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Sale tukde aur naxal ke sath hamein kuch bhi nahi achhe lagein. Agya tukde hamein jaldi naxal ko zakhme karein bata", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Sale aur naxal bhi hamein kuch bhi na samapt hai kabhi. Tukde hamein kabhi nahi zakhme karein jaldi agya naxal aage badha jaye", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "1️⃣ pallvi gupta name se mere id h", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "2️⃣ ab tk nahi lenge is liye", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "3️⃣ chl raha h mujh pe hi", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "4️⃣ mere id se nahi", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "5️⃣ kya hai ab tk wo id se", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "hahaha yaar kya toh hi nai", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "aisa toh kya karna hoga na", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "aap kaise hi kam kar rahe hain", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "main fb pe kuch bhi nahi search kta", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "aapki kuch hi nahi toh kuch bhi nahi hi search ho sakta", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "kya koi roads busy nahi hai, jo route check karna hoga", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "kya 20 kilometre pharey road ka status hai", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "kya current road conditions bhi show kar sakte hain", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "kya path road ki speed limit check karna hoga", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "kya koi road daali hai aur fix karne ka action plan hai", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Aaj ke alarms mujhe dekhaunga, isko ek baar check karne wala hoon.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Is week ke liye mujhe toh aaj ke alarms mai shuru karne hain.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Aaj mai iske alarms se bahut baat karungi, ab aaj ke aur phir.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Aaj mai kisi baad mai iske alarms ko update karne mein chalungi.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Aaj mai aaj ke alarms aur mai ke events mein kuch changes karunga.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Aaj kal mera noti band ho jayega han phir yeh yaqeen kuchh dilana parta toh koi interact nai karda paya", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Aaj mujhse noti band ho jayegi han phir khushi aayegi aur phir toh yaqeen dekhna parta", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Aaj kal noti band ho gayi han phir koi interact nahi kar paaya toh yaqeen dilao ya qayamat de", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Aaj noti band ho jayi hai han phir kuchh yaqeen dekhna parta koi interact nahi kardo paya", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Aaj noti band ho gayi han phir yaqeen dekhna parta koi kuchh nahi interact kardo paya", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Khaana gaana shuru hua na kya? I like to listen to songs while eating.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Good night karnay pe mujhe koi ghabool nahi, sabko samnaa.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Khaana se end krke gaana start krke zameen apni baat se aayi h.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Good night suno, tumhari bahut shukriya.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Kuch khaana aaye, kuch gaana aaye, aur zameen apna samnaa aaye.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Wednesday ki shaam sunset kya time", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Wednesday ki shaam sunset kya time ho sakta hai", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Wednesday ki shaam ko sun paunga ya nahi", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Wednesday ki shaam ko sunaane kya karna hai", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Wednesday ki shaam ko sunset aur sunrise kya hai", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "ek baat kar lo mujhe stricker maalum krdo", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "midfier maan lo baki khel maan lo", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "kya tujhe khel maan chala hoga stricker maan lo", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "stricker maan lo mujhme midfier hoga", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "stricker maan lo mujhme khel mei midfier hoga", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Bhai acha exposure kya kiya. Waise fake liberalism nahi chal rahi.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Bhai expose. Tum nahi lagte fake liberalism se. Chalo aapki bahut sahi taraf hai.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Bhai acha expose. Iske liye fake liberalism nahi aagya.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Bhai expose kia. Iske liye fake liberalism nahi aagya hi bhai.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Bhai expose kya kiya. Waise fake liberalism nahi lagta.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Jane ko mai apne diwas ka meet canceled hua hai jo amar message diya", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Is hafte Wednesday ke concerts par aake, Pitbull hoga", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Mera subah 7:30 baje alarm set karega", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Aapke car mein jo route hai, update kar do", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Keertana ka album, aapne jaldi download karo", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "aapne kya kuch bhi kuch dikha ya na", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "wo hain apka frnds", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "wohi hain phir se bhot ache", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "okay aapne jo game start kia", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "aapki jo phir se baat hi pehche ho gayi", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Kya mere pas zari baapji ka video chahiye?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Aaj ka weather kaise hai?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Kya ajeeb tarah ka jod chalaye?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Kya phir se chalna hoga?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Kya pehla music lagaye?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Agar koi aur alarms nahi hua to mujhse kaise check karega?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Muje koi aur alarms set karna he, theek hai assistant?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Is clock par koi aur alarms nahi to mujhe kaise batana he?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Koi aur alarms nahi hua to mujhe kaise theek karana he?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Agar koi aur alarms nahi hua to mujhse kitni time tak galat nahi karayenge?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Thanks for calling me muslim But by calling me a Muslim 1) u r no more an ahmadi 2) u r still u r u r still a muslim 3) why u call me by 1 name only 😕", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Thanks for calling me muslim But by calling me a Muslim 1) u r no more ahmadi 2) u r still u r u r still muslim 3) why u call me by 1 name only 😦", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Thanks for calling me muslim But by calling me a Muslim 1) u r no more ahmadi 2) u r still muslim 3) why u call me by 1 name only 😔", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Thanks for calling me muslim But by calling you a Muslim u r no more ahmadi 1) u r still u r still muslim 2) why u call me by 1 name only 😔", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Thanks for calling me Muslim. 1) u r no more Ahmadi 2) u r still Muslim 😦", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Kya Toronto ke traffic badal pehle Philadelphia ke badal pehle jaldi milega?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Kya aaj kuch ek hi new movie ho raha hai?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Kya kal kuch aur sabzi par par par karega?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Kya aap kuch new songs kar sakte hain?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Kya aaj kuch important reminder ho gaya he?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Ghaddaron ko danda janay waala landay ka istimal? Maal hai, mera khanoon ka qadam!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Landay Ka istimal? Ghar se ghar tak danda de do, iska masla kya hai!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Landay Ka istimal? Jo kisi bhi ghar se ghar tak danda de do, unko kya kar sakte hain?", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Landay ka istimal? Yeh jodi kuchh jo bhi kar sakte hain, main toh jo nahi kar sakte hain.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Landay ka istimal? Ek baap ko danda chahiye, ek behtar baap hi bhi ho jata hai.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Jofra Archer 10-0-79 ENG vs Pak. Jai Hind. 🇬🇧🇵🇰", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Jofra Archer 10-0-79. Pak bhul di hain. ENG vs Pak. Jai Hind", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Jofra Archer 10-0-79. Pak game over. ENG vs Pak. Jai Hind", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Jofra Archer 10-0-79. Pak out. ENG vs Pak. Jai Hind", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Jofra Archer 10-0-79. Pak game won. ENG vs Pak. Jai Hind", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "but i think ilets or some test required too", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "my new job is good, but i think ilets required too", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "mera car is nice, but i think ilets test required too", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "study hard, but i think ilets or some test required too", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "shopping mall nice, but i think ilets and test required too", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "mujhe kal evening me rains ya suno kya", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "mere phone ke saarey reminders bataiye", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "mujhe kal evening ko weather check karna", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "mera phone se music list update kijiye", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "mujhe kal evening me route to market kya ho jaogi", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "tere baap ka kya jata hai main bari jaldi aau", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "apki ma ji ko main phir se dhyan deta hoon", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "tere baap ke paas main uss din khaaye", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "tere baap ka kya jata hai main uske paas jaun", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "tere baap ke paas main jaldi aau aur dhyan deta hoon", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Bad editing be charay ki awaz bhi nahi nikl rehi.. Saare videos ko kuch bhi edit karne wala kuch bhi nahi cheez ho sakta hai.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Editing kuch bhi nahi kar paye ho.. But jo karne ka karne, uska bhi result kuch nahi hoga.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Bad editing ho gayi hain.. Iska result kuch bhi nahi aayega.. Yeh sabhi aur ho skte hain edit karne ka.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Editing bad ho gayi hain.. Jab to kuch bhi nahi niklega.. Jab kuch nahi aata, to kuch bhi nahi hoga.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Yeh bad editing hain.. Kuch bhi nahi kar paunga.. Jab kuch nahi hoga, to uska result kuch nahi aayega.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "kal raat ke baare me concert reminder delete kare", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "kal ko office mein aurat ki interview call kare", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "maine tuesday ke baare me reminder diya, delete kare", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "kal raat ke baare me yeh weather check karke diya tha", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "maine phir se sab events ke baare me reminder add kiya, delete kare", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "apna baap mujhse kya hua", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "kya apna phone kaise hai", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "apni madad karna mera kya hai", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "aapko kaise ho gaya", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "aap mujhe kya karna chahte ho", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "ladki ho toh baat mat krna", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "kya ladtii hii toh kisi baapii hii hii", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "ladki hii toh toh phir bhi toh maaf kar skii", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "mujhko ladki hii nii lage thii phir bhi", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "ladki hii nii toh har ek shama hii kaise thaa", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Bed time naam ka alarm 6 am par chala baje", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Kya aap thoda monsoon ka soundtrack play karsakte ho?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Agar sabka sabhi ki amad par sab sab se jaldi hi aaya to kya karega phone?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Mera ghar ke bed time alarm settings update kare", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Kya aap thoda sunehra ke audio play karsakte ho?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "kya aapko pr aisi koi baat hai", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "mera samay aisi koi bhi nhi hoga", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "yeh aisi koi baat toh hi nice hoga", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "hmara samay toh aise koi nahi", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "pr unki toh aish hai, toh aap log kaise kuchh karo", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Agar aaj sabhi work ke baad mai sabhi contacts pe message le sakta hoon, toh kitna time aayega?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Mere ghar ke liye sabhi reminders set karo, aur aaj ke baad kisi baap ji se video call kar do.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Aaj ke liye ek alarm set karo, aur 20 mins baad ek track set karo.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Walmart pe aayega yah, agr 50 mins mein nahi aata?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Mere ghar ke liye sabhi music player pe list set karo, aur aurat ko pehchaan kar abhi samay pe pehchaan kar list ka jada track select karo.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Replica say kyun hum log jaldi nahi aapke paas lete hain? Hm very interesting hai create unlimited bodies ke saath.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Hume kya samajh aata hai ki hum apne paas kisi bhi body ki koi replica banane se kya problem aa jata hai?", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Ab hum apne body ko aapko share karne mein hi aapko apna share karne se kuch samajh aa gaya hoga! Hm interesting!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Hume kya samajh aa raha hai ki hum apne paas kisi bhi human ki koi kishoree banane se kuchh kuchh samajh aa jaata hai? Hm very cool!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Iske bad hum apne body ko apne bina koi other human ke paas deke kya samajh aa jata hai? Hm very confusing and interesting!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Loktantra hua har har modi... Sabka sath sabka visvas Ghar ghar modi yaar", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Sabka sath sabka viswas Hare har modi Loktantra vijay hua", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Sabka sath sabka viswas Har har modi Hare Hare Modi Ghar ghar modi", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Sabka viswas sabka sath Modi Hare har hre lok tantra hua aaj", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Hare har modi Loktantra vijay hua sabka sath sabka viswas yaar", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Subah 6 bajay mausam kaise hota hai?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Aaj ke subah 6 baje mausam ka status batao.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Aapke aap ke subah 6 baje mausam ka status maange.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Subah 6 bajenge mai kaise mausam hota hai?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Aaj ke subah 6 bajne ke mausam ka maan batao.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Apne baap yakub menon ka nam sunkar chup ho gya bsdk ka piddi ab hi meri maa aapki khushi diya", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Bsdk piddi chup ho gya abhi bsdk ki ma aapki baap ki nam sankar chutiya ho gya", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Yakub Menon ke baap ka nām sūkār chup ho gaya, bsdk piddi ki", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Aapke baap yakub menon ka naam sukaar chup ho gya, bsdk piddi ko", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Yakub Menon ke baap ka nām sūkar chup ho gaya, bsdk piddi ab hi aapki mā aapki khushi diya", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Duh dhanush tod diya... 3 rupaye ka nuksan kar diya jaao main nahi karta. Naatak vaatak dekha bhi nahi main", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Dhanush banaya tod diya... 3 rupaye ka nuksan! Hoga main nahi karta naatak, vaatak dekha", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Dhanush tod diya 3 rupaye ka nuksan. Duh! Naatak vaatak dekha bhi nahi main", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Dhanush tod diya 3 rupaye ka nuksan. Duh! Naatak vaatak dekha nahi main", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Dhanush tod diya... 3 rupaye ka nuksan kar diya. Duh! Naatak dekha nahi main. Vaatak dekha bhi nahi", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Kya aap khana nahi karoge to mujhe bhi nahi karna Shona Babu aise sharam nikal jaaoge", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Shona Babu ko aap nahi chodoge to mujhme bhi nahi kuchh bhi chod jao", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Shona Babu ko aap nahi kahin deoge to mujhe bhi nahi chalo babu ki bahut bhut shoke ho jaonga", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Shona Babu to aapko bhi kuchh samasya hoga yahin nahi hoga mujhse to mujhe nahi bhi kuchh", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Shona Babu hi aapko nahi bhul paoge to mujhe bhi aise aankh mein nahi niklega Shona Par", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Barbad resol. aaj se bhot hua hoga. Apne bchiyo ne phir bhi Barbie phant nahi degi. Inki jagah Durga Hanuman bante jayenge", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Barbad resol. abhi bhi phir se hi hota hai. Uske baad apne bachche ko barbie neko nahi dega. Durga Hanuman hi banta jaayenge", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Barbad bhi hua hai. Aaj se apne bchiyo ne bhot hua bhi. Uske liye Barbie nahi hoga. Inko Durga Hanuman banta jayenge", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Barbad resol. aapko apna bchiya lagega. Uske baad Barbie nahi hoga. Durga Hanuman bante jayenge", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Barbad resol. aaj se Barbie neko bhot hua. Durga Hanuman bante jayenge uske liye. Uske liye Barbie nahi hoga", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Log kaise hein... Bandey ko openly free vote nahi dete aur itna paisa deke PVR mein mvi d... koi bhi dosto kuch bhi kuch naa!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Bandey ko free vote karke openly dene wala hoga na kya.. aur PVR mein MVIs ke liye itna paisa deke honge..", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Log kaise hein... Bandey ko openly free vote nahi dete aur itna paisa deke PVR mein MVIs ke liye.. kuch kuch naa!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Log kaise hein... Bandey ko openly free vote nahi dete aur itna paisa deke PVR mein MVIs ke liye... kya aap kuch bhi kuch naa!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Bandey ko openly free vote karke dene wala hoga na kya... aur PVR mein MVIs ke liye itna paisa deke honge.. kuch kuch naa!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Kya aap pehli film ka video kharekar karsakte?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Kya aap din ke har shama meri khel ke liye music chalo?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Kya aap my next meeting ke liye at 3p reminders set kar sakte hai?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Kya aap sare seva ke rup me favorite food ke video kharekar karsakte hai?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Kya aap sare seva ke rup me favorite book ke khatke karsakte hai?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "but i think ilets or some test required too", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "btw can u help me with this test?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "but i guess we need to prepare for ilets too", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "i think we should do some practice too", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "but i think we need to take some tests too", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Kya tommara kal mera reminder le sakta hoon, assistant?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Dada ke liye kya event add karna hoga?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Dad ke liye kya music add kare?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Kya tommara 10 pm ke baad mera reminder le sakta hoon?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Kya tommara 6 am mera alarm le sakta hoon?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "kis tarah ke concerts jo jaldi jaane hain, mujhe unki naam card diya", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "abhi kisi barabar barabar concert ko dekha chala jaana", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "kisi barabar band ko live concert bhejiye", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "kisi tarah ke concerts ka start time dikha", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "kis tarah ke concerts mein jaldi batao mujhe kaun hoga", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Mere jogging group ke liye reminder cancel kare", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "April 5th ke liye sabhi reminders delete karke aapka group meeting banao", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Mere run ke liye alarm set karke 6 AM pe yaad rahe", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Mere yoga session ke liye muje sabhi reminders add kare", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "May 20th ke liye sabhi reminders pehle 12 PM pe yaad rahe", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Loktantra vijay hua... har har modi ghar ghar modi sabka sath sabka vikas sabka visvas #ModiGuru", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Loktantra hi hua.. har har modi sabka sath sabka visvas... sabka vikas jana hoga", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Modi jai.. sabka sath sabka visvas.. sabka vikas hoga loktantra ke", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Loktantra hua... har har modi.. sabka sath.. sabka vikas hoga", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Modi jai.. sabka visvas.. sabka vikas hoga loktantra ke paise hoga", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Aaj Colorado Springs me fire hazard kaisa hota hai check kare", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Aaj apna local news aur koi alarm set kar", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Aaj morning mein sunrise sound effects ko play", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Aaj ko dinner mein aur recipe karne ke liye help", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Aaj ek new movie ya show play karne ke liye directions", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Desi Fukrey mere paas bade lagte hain Jugad ke liye.. dhyan chalaye", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Dhyan Chalaye Desi Fukrey Jugad ke liye.. proud of the whole team", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Desi Fukrey Jugad se khade hain.. kahaan hai proud", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Dhyan Chalaye Desi Fukrey Jugad ke liye.. for their awesome work", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Desi Fukrey Jugad ka bade lagta hain.. proud of the whole team", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Wedding Diaries Yo with My Nephew PRABIR & Niece PRANAVI....! Amzoned by their cute smileys & adorable gestures. All time special & lovely kids.. n I am.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "PRABIR & PRANAVI wedding diary. They are so adorable & special. Kids yaar.. I am so glad to be a part of their wedding.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "PRABIR & PRANAVI wedding. Their kids are all time lovable & adorable. Watching their wedding was all time special.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Wedding Diary: PRABIR & PRANAVI. Kids are so lovely & cute. I am so happy to be part of their wedding.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "PRABIR & PRANAVI wedding. Their kids are all time lovable & adorable. I am so glad to be a part of their special day.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "jo baat karna h to mera apna kafi hoga", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "tere log ka kuch na ho payega yeh", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "yeh log tumse bhi pasand nahi honge", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "tere pass kuchh maza aayegi yeh", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "tere baap se kuchh bhi nahi ho payega", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "apartment size yaani?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "ye bhi size hai room mein", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "ek apartment ke size ka kya hua", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "size aprtment ke ya phir?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "size apartment mein yeh hai", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Angel Lynn ko message bhejo aur dekho ki wo Uriah ke baare me khana banane ke liye kya bata sakti hai.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Kya ek alarm banao 10 minutes kro yeh 7:15 pm ke liye.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Pankh aur sun kar chalo aur dekho ki kya weather bhi yeh ho gaya hai.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Kya ek reminder lagao ki aap 2023 ki new year ke liye sab kaam kar lo.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Uriah ke new album ka music pucha kar bhejo aur dekho ki wo Aapke liye pucha gaya hai.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Archana ji aapka tweets mein mukke mile aapka bahut bahut shukriya aap mahan hai ki aap humse bahut acha hote ho", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Archna ji ab tak aapke tweets se hi mera mera shukriya aaya hai aapke bahut bahut shukriya aapke mahan hai ki aap sikhate hain bahut achi tarah", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Aapke tweets mein mera doubt solve ho gaya aapke bahut bahut shukriya aap ke mahan hai ki aap sab humse bahut zindagi hote hain", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Archana ji aapke tweets aapke se bhi aapki aapke bahut bahut shukriya aapke mahan hai ki aap humse bahut zindagi hote hain", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Aapke tweets mai aapke se bahut acha hua aapke bahut bahut shukriya aapke mahan hai ki aap humse bahut zindagi hote hain", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "1️⃣ तू और कल की रोमांटिक गानी से बारा नजर आये । We All Love Youu", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "2️⃣ सर लाटे की लौट आयी गानी से बात मिली । तू अब ही स्नुह में रहो", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "3️⃣ गानी से बात मिली और सर लाटे की रोमांटिक गानी सुनी जैसे मैं तू अब ही स्नुह में रहो", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "4️⃣ रोमांटिक गानी से बात मिली और तू सर लाटे की रोमांटिक गानी सुनी जैसे मैं अब ही स्नुह में रहो", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "5️⃣ रोमांटिक गानी से बात मिली और तू सर लाटे की र", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Aaj ke liye temperature dekhna chahiye", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "10 minutes ka timer lagaye", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Aaj ke liye reminder set kare", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Aaj ke liye 20 degrees ka temperature set kare", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Aaj ke liye 30 minutes ka alarm lagaye", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Mere brother-in-law ke bhaane jo birthday ho gaya hai, aap mujhe kya kare?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Aap mujhe har roz sunar ke riyasat mein settings ke liye help do.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Mere liye aap ke liye aapki jio sahayet ke settings kya he?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Mere liye aap aapki home screen ke settings ke liye help kare?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Ajay ke liye kya aap aapki jio settings ke settings ke liye help kare.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Aaj ke new song sunna he?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Music list me haim ka naya track add kardo.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Kya 8 PM ke baad low lights ho sakte he?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Aaj ke karaoke event par naya lagaya nahi ho pa rha he?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "SF ke baad me haim ka naya song chalo!", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "mujhe kya karna hai explain", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "mujhe karte hue mtlb kaise", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "mujhe karo wo batao plz", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "mujhe kitna laga aapse", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "mujhe kya karna hoga batao", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "itna hi ata hai yarr", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "waise to batao mujhe", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "itna hi ata hai abhi", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "itna hi ata hai hain", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "itna hi ata hai buddy", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Library events Cedar Park me sare jeevan se kaise milega", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Is week ke liye reminders ko library ke events read kare", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Library me event ko chala raha hoon Cedar Park se", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Is weekend karte hi, library me events mei ek karte hi jo game hai", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Is month ke liye reminder ko library events ke liye set kare", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Bhayia bhut bhadaiya hai! Pmo calls u, it's great, wohi aapne hi kar diya haan!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Congrats Bhayia, bhadaiya apne pmo calls it great, wohi aapne kar diya haan!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Pmo calls baad hi apne kar diya Bhayia, congratulations bhadaiya, it's great!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Bhayia, congratulations! Pmo calls it great, aapne hi kar diya haan!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Bhayia bhadaiya, congratulations! Pmo calls it great, wohi aapne kar diya haan!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "chalo bhai next yr", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "bhai apka hit hai mera", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "chalo bhai yahan par", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "apko mera naam bhi", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "chalo bhai yeh game", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Aww yeah! Leela naam se hi jaldi bhi bheegi jaldi hue hain. 😍😍", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Leela ke liye name chuna. Aage badalke baar se bheegi hain. 😻", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Leela ban gayi. Kya hi nahi! 🐱😊", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Leela le liya. Aapke liye hi hi name chuna. 🐱✨", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Leela ban gayi. Aapke liye hi hi name chuna. 🐱❤️", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Good thoughts guid gud deeds. Gud deeds lead to suksse. Believe gujarat. GoodMorningWorld inspir", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Great thoughts create gud deeds. Gud deeds lead to success. Have a great day.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Thoughts are seed deeds. Deeds grow success. Gujrati good morning.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Thoughts create deeds. Deeds lead to success. Have a great day.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Good thoughts guid gud deeds. Gud deeds lead to success. Believe, Gujrat. GoodMorning.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "yha bhi toh bhool jayega humne aapko kya btaya", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "jaldi hi btao bina jaldi wait krke", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "apne mistake se mbhi kam ho skta h", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "humne bhot sab check kiya aapki side", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "bhot chadhri ho jayega koi kuch bhi sabse pvr", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "3 april ke dopaan 2 baje aur music festival pe music lagne lijiye reminder set kijiye", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "3rd april ke 2 baje reminder lagne lijiye aur music festival pe party ke liye", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "4 april ke 2 baje music festival pe reminder set kijiye", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "3 april ke 2 baje music festival pe reminder aur music lagne lijiye", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "3rd april ke 2 baje aur music festival pe gaane liye reminder set kijiye", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Pakistani Fauj ka Captain aap bhi iss ki Iftar ki manzar apna ankhon se dekho lein k k. Ek sarkari budget ko mulak samajh sakte ho.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Ek Pakistani Fauj ka Captain, mulak mulki budget ko Iftar karne par kuch samajh aata hai, aap bhi iss se ankhon se dekho lein k k.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Pakistani Fauj ka Captain, ek sarkari budget ko Iftar karne par samajh aata hai, aap bhi iss ka Iftar k manzar apna ankhon se dekho lein k k.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Pakistani Fauj ka Captain, ek mulki budget ko Iftar karne par samajh aata hai, aap bhi iss ka Iftar k manzar apna ankhon se dekho lein k k.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Captain Fauj ka Pakistani, ek budget ko Iftar karne par samajh aata hai, aap bhi iss ka Iftar k manzar apna ankhon se dekho lein k k.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "kya aaj office ke path se koi maza aayi hai road work site ka pata", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "mera 9 PM ka alarm badal do aur phir koi road work sites check kare", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "kya today office ke path se koi road construction site hoga mujhse pata chahiye", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "kya today office se aadmi ko kuchh aur path ka alarm aaya hai road work sites", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "kya aaj office ke path se koi road construction sites hai phir mujhse pata chahiye", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "han ho to aaj jaungi phir se", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "han ho to phir se call karo", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "han ho to yha pe nahi aungi maa ke liye", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "han ho to phir se duniya mein run karo", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "han ho to phir se bhool jaungi chodriyan mein", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "chal acha h insaan aise se batao", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "tu jaise h acha h aise krta rokna", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "chal acha h insaan aise se mili", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "acha h kya karne se kuch bhi krna", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "chal acha h insaan kisi se baat se bhi bhi baat se kuch ho paaye", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "ab to frnd tk kya karenge?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "aap frnd tk nm kaise de sakte hain?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "frnd tk nm say kr len", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "frnd tk nm kaise de?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "frnd tk nm say pta chlao", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "kal subha 9 baje pehle kuch khabar milega ya nahi?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "aaj ka minimum temperature kya thi?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "mere paise ka 20 minute saala set kare", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "main yeh song \"Aastha\" kar sakta hun", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "phir mila school ka timing kya he?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "subha se bhooki ho, ab toh suna raha hoon phir bhi", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "subha pe baare bhi dekhao phir se", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "subha se bhooki ho, ab kya karun?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "subha se bhooki ho, ab jaise hi batao", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "subha se bhooki ho, toh ab hi bhool gya hoon", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Yrf film confirm ho gya ab kya hoga nahi pata... suspense hai yrr", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Yrf confirm ho gya kya hoga nahi ab? Aapke liye koi plan hai na?", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Yrf film confirm ho gya kya hoga nahi? Aaj ka update hai yrr", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Yrf film confirm ho gya? Kya hoga nahi? Aapko koi chinta nhi hi hai?", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Yrf film confirm ho gya kya hoga nahi? Humne koi plan bhi nahi diya hai ये फिल्म कैसी हो जाएगी वह नहीं पता", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Prtk Bhai kya apne ghar me famous ho paaye. Aur kya Modi ji ki bandh karne se kam ho paaye.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Prtk Bhai apka fame mere ghar mein na ho paaye. Aur kya Pakistan se bandh karne se kam ho paaye.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Prtk Bhai apka naam kya apne ghar mein aayi jaaye. Aur kya kisi se band karne se kam ho jaaye.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Prtk Bhai apka fame apne ghar mein na ho paaye. Aur kya Modi ji ke bandh se kam ho paaye.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Prtk Bhai apka fame mere ghar mein na ho paaye. Aur kya Pakistan se bandh karne se kam ho jaaye.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Om NShiva Ram Bajrangbali Jai Jai 🙏", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Shri Ram Shiv Jai Bajrang Jai God dhyaan ke sath 🙏", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Om Shiv NShiva Jai Shri Ram Bajrangbali 😎", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Bajrangbali Ram Shiv Om 😍", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "NShiva Ram Bajrangbali God bhakti ke saath 🙏", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "kal 6 pm ke baad kya aap karni hai", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "aap mujhe 2 am se 5 am tak zyada sleep chahiye", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "mera timer rok do", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "aap mujhe 5 am se 7 am tak khayal le lo", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "mera alarm 10 am se 2 pm tak leke rakh lo", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Sabse nayal hi kahan hai, mere GPS", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Mere calendar se Amelia's Baptism ka event wipe kare", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Sabse pahle sabse aankh mazaane wala song le sakte hain?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Koi bhi aisa song find karke puche ki mujhe dance kar sakte hain?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Aur mera WhatsApp se Bobby ka message bhej kar puche ki mujhe uske liye kya milega.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Ab kya hoga abhi dekho 3 mohta mese boycotted hindi news chaal ko debate karo khud", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Ab kya hoga Hindi news boycott kse 3 mnths end krdo debate karo apne", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Ab kya hoga 3 mnths Hindi news boycotted ho jayegi debate karo khud", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Ab kya hoga Hindi news boycott ki 3 mnths end mein debate krne k liye", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Ab kya hoga Hindi news boycotted ho jayegi 3 mnths later apne debate karo", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "meh tu india me he hu yaar", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "yeh city pehli baar socha", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "meh toh chote se bahut khushi hu", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "apki maan se hi nahi", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "dhyan se har baar india ke liye", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Abhi to sb sab baat krna chahye Pakistan ka, kuch aqal se kam lena hoga kia kharab ho jaye", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Abhi yeh sab baat krke Pakistan ko kuch aqal se kam lena hoga", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Abhi to sb sab Pakistan ko kuch aqal se kam lena chahta hain, kia kharab ho jaye", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Abhi to yeh sb baat krna chahiye Pakistan ko kuch aqal se kam lena hai", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Pakistan ka kharab ho jaye, abhi to sb sab baat krne chahiye kuch aqal se kam lena hai", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "ohh please i would be rich", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "mereko kaise hoga", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "jaana hai phir se", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "aapko bhulna tha", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "mere paise miltenge", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Job market aur school ka brand nazar aata hai, barray schoolo ke bachoun ko school ka brand kaise hi brand hona aata hai.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Job market mei school ka brand nazar aata hai, barray schoolo ke bachoun ko school ka brand kaise hi brand hona aata hai.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Job market mei school ka brand nazar aata hai, barray schoolo ke bachoun ko school ka brand kaise hi brand hona aata hai.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "School ka brand job market mei nazar aata hai, schoolo ke bachoun ko kaise hi brand hona aata hai school ka.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "School ka brand job market mei nazar aata hai, barray schoolo ke bachoun ko school ka brand kaise hi brand hona aata hai.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "msgs pr kaise add krungi", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "bt hm bna sakte hain yr", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "pta chlla hoga msg pr kaise", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "kya fb ke msgs pr add krna", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "yr kaise msgs pr add ho sakta ho", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Chooriyoon ki dukan shakti bhi dene wale hai! Mere pehle to khushi khushboo se bhi nahi aaya, bt ab vo mehfooz hoon.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Chooriyoon ki dukan se kuchh baap ka nahi ho sakta! Abhi tak to har morning k baad me breakfast bnao, jo vo mehfooz kare!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Chooriyoon ki dukan yahan se aurhi mein sebe sebe ban rahi hain! Ab vo apna din karne ka koi madad kar sakta hai mujhse.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Chooriyoon ki dukan hai kuchh aur hi kuchh! Aap hi nahi aapke paas hai, har mehfuz aapko apna ek koshish karne se aapko mehfooz karega.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Chooriyoon ki dukan aapke paas hai, chhota koi nahi hai! Abhi tak to har evening k baad me aapko mehfooz karega, vo iski maang se.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Sambitji hame aapke harne ka dukh bahut hai. Dil se hame jeet cahte the, but hame pura vishw dino se dusre to aayega.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Sambitji hamesha aapki jeet par thik hoon. Har saath aapko dukh hamesha hoga, baton par hame kuch samay lagao.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Sambitji hame aapke harne ka dukh sharamad hai. Dil se hame jeet cahte the, parantu kuch time lagao aur aapko hamesha jeet de.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Sambitji hame aapke harne ka dukh sharamad hai. Dil se hame jeet cahte the, but hame pura vishw dino se dusre to aayega.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Sambitji hame aapke harne ka dukh hamesha sharamad hai. Dil se hame jeet cahte the, parantu hamesha kuch samay lagao aur aapko jeet de.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "kya achhe lga to aapko kaise milega yrr", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "false promise di bhi nahi yrr", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "abhi kuch nahi milega yrr", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "false hope, phir bhi naa hoga yrr", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "bhot dhyan se karna yrr", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "yeh zindagi hi aa gayi h", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "ok m outta here", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "hahh i got ur drift", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "she left coz she felt nothin'", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "m still hurt but i m over it", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "achha apne bhi smh raho", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "tension hi bhi pata he to relax jao", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "achha apna khushi karo", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "tension toh hi khelne lage hi", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "apne baap ka kya h, tension ka jaldi sab kuch kuchh karo", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "#LoveYaNotTillTheEndTillTheEnd Pyaar main banta rhega mere mere dil se dekha behir ki song mere aapas se aur ek yeh diya behir ki song ke jeevan se", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Behir ke song mere dil se pyaar aata reh gaya mere aapas se ek baar ek bar yeh diya mere dil se pyaar aata reh gaya", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "#BehirSongPyaar main yeh diya behir ke song ke jeevan se mere dil se reh gaya mere aapas se ek baar ek bar behir", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "#BehirSongMereDilSePyaarMainAaRahaPyaar main banta rhega behir ke song ke jeevan se mere dil se mere aapas se mere aapas se", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "#HeartItMoment.. bhai yeh aapke liye kisi baap ka dhyan bhai bhai 7 bajraigiji apna dhyan rakho", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "#BhaiyaYehMoment.. yeh apni dhani hai 7 bazar ka bhai bhai aapko bhi badehana aaya toh miracle bhai", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "#MomentToRemember.. Dhanyavaad 7 bazar ke bhai yeh aapke liye aapko dhanyavaad aaya 7 bazar ke bhai ko heart it", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "#MiracleNumber7.. Dhanyavaad miracle bhai 7 bazar ke bhai aapko dhanyavaad aaya bhai bhai yeh aapke liye miracle hai", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "#MomentBajraigi.. Dhanyavaad 7 bazar ke bhai yeh aapke liye moment hai 7 bazar ke bhai yeh aapke liye bhai ko heart it bhai bhai", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "bss bhai aapne kaise hua yaha", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "yaha bs krna bhi bhool ja sakta hai", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "aap bs krte ho kya ladki aaye", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "yaha bs krne se bhi na hoga", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "bss bhai apne bs krna kaise ho", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "jo baat kare toh kuch funny jokes bol payenge", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "yeh sab samajh jayega abhi baad mein", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "main 12pm mein college se phele baat karu", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "school mein toh sabhi kaam batain", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "abhi apna video upload kar dunga college mein", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "fr badnam hoti na hmare liye? yeh shi kahaan h?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "fr badnam hoti h to kya karegi?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "fr badnam hoti na hmare liye? naa kuch btai?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "fr badnam hoti na hmare liye? yeh yaha pe paani hota h.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "fr badnam hoti na hmare liye? hm agla paas karoge.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Yeh great movie hi hai Milo O'Shea ki role kahani jaise bhool jaane do abhi toh aise judge nahi make hone lage abhi", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Milo O'Shea ki role as corrupt judge yeh great movie kisi bhi film se badalna mili aapko abhi tak nahi", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Yeh great movie hota hai yeh Milo O'Shea ka role as corrupt judge hai aapko abhi tak aise judge nahi make hone lage aise", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Milo O'Shea as corrupt judge yeh great movie hi hai aapko abhi tak aise judge nahi make hone lage aise", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Yeh great movie hai jo Milo O'Shea ki role as corrupt judge kahani hoti hai aapko abhi tak aise judge nahi make hone lage abhi", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Suwar ma chod ke aayenge issi tk tnsn mt le. Bhikariy tume kai auka", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Suwar chod kar aaye to bs bhi tnsn laga na. Bhikariya kuchh koi auka", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Ma chod ke le jayenge iss iss tk tnsn le laga. Bhikariyo kuchh auka", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Suwar ma chod ke aaye to iss tk tnsn laga. Bhikariya kuchh auka", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Suwar ma chod ke le jayenge. Tnsn laga tks bhikariyo auka", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Suruat ho gayi new India ki. Woh kuchh hi nahi rukegi, jaise kisi ko aapke phir se paap phir se bhula dega.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Ho gayi suruat new India ki. Uske bina yeh nafart rukne nahi paaoge, apne samajh me.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Yeh suruat ho gayi new India ki. Kuchh hi nahi rukta, kisi aur badal ke baad jaldi ho jaaye.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "New India ka hi wajah ho gaya suruat. Kuchh hi nahi rukega, uske bad jaldi nafart ho jaye.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Suruat ho gayi new India ki. Kuchh hi nahi rukta, uske bad jaldi aur jhuta ho jaye, kyunki zindabad ho jaaye.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "ye google baba bata rahe hain phir kya aapke kaam hota hai?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "google baba samjha rahe hain jab main kuch bhi nahi aapne", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "google baba kaise aapko paise mile?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "ye google baba kuch bhi bata sakte hain na?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "google baba, main apne pass kaise kuch de sakta hoon?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "ahpao kya aapko kuch bhul gaya hain", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "kya aapko aapke paas acocks ko bhul jaata hain", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "aapki aacp kitna bhi kuch bhul gaii hain", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "kya aapko aapke paas aapko aacp ko bhul gaya hain", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "kya aapko aapke paas aacp ko bhul jaata hain", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "hahah sure tommara", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "okay kya problem hai", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "baapji to kaise ho", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "dayan to si dayan", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "tu mujhe kitne pacs hai", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Modi ji ne bari jeet hasil. Ki Verdict2019, News18 ko chupakar shukriye", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Modi ji bari jeet hasil. Ki Verdict2019, News18 ki baatein jaldi aaye", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Modi ji ne bari jeet hasil. News18 ke liye ki baat hai Verdict2019", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Modi ji ne bari jeet hasil. Ki Verdict2019, News18 ke bina koi baat nahi", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Modi ji ne bari jeet hasil. Ki Verdict2019, News18 ki baat aayi hai", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "frm clg phn me nahi aata", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "frm hostel call krte hue go", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "frm market aaya hoon", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "frm airport lgya hoon", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "frm hotel dhyan se tk hoon", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Ohhhhh Tu to sale daily TV debate me Modi ko wo kya h फिर kaliyeee", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Jaise hi WB mein toh tere leliya deta h... abhi TV debate me Modi ko wo kya h फिर kaliyeee", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Ohhh Tu to sale Dailly galiya deta h Modi ko wo kya h फिर kaliyeee", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "WB mein hi to sale hoga... TV debate me Modi ko wo kya h फिर kaliyeee", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Ohhh Tu to sale daily TV debate me wo kya h Modi ko... फिर kaliyeee", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Jaise hum apni tweet read hi apna Imaan karne se bharo may ā h ﷻ", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Jaise hum read all ā h ﷻ may Imaan aaye ye Jumma Mubarak hoga apki", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Jaise hum read humari silent prayer Jumma Mubarak answer jaye may ā h ﷻ", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "If hum read apki Jumma Mubarak apna Imaan karne se bharo may ā h ﷻ", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Jaise hum apki Imaan karte Jumma Mubarak answer Jaise hum read may ā h ﷻ", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "single since i was born, still single", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "what u doing weekend?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "single now, not planning to change", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "did u find ur soulmate yet?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "yaar, single since i was born, yaar", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "wow btw i am dj music producer", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "ab tak nahi kar sakta aap mujhe demo dal lo", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "kya aapko aapse dj track ka mashreq ho paaya", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "bt aapke aapko aur sajanshein ka bhi khwaab hai", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "ek din aapke studio par khaye wo kya hoti hai", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "pla no to de do mujhse", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "topla num to kya karega", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "pla no dene lage hi bhool gaye", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "pla no to de do aapse", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "pla no to de do na mujhse", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "ladkiyo ko zaroorat nahi padti jo khelte hai", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "ladke se bhi aise hi nahi ho sakta", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "ladki ko bahts hi nahi padega", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "ladki se jo bhi bhiho gaya tabhi", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "ladke se jo bhi sahiho gaya tabhi", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "apne aap hi naa samjhe jaa sakte hain", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "emotional ho sakte hain apne aap se", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "apne aap hi jaldi baap kaa khana khaye", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "apne aap hi kuchh nahi mil sakte", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "apne aap hi baith jaao toh ghabr ho jayenge", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Tumne kitno ke dil thode hai, kisi par zyada nahi banta. Jab tere dil se kisi dil pe pyaar hota hai toh woh bhi kisi bhi se zyada nahi.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Tumne kitno ke dil thode hai, aapke dil se har dil se pyaar hota hai. Ye pyaar jaise sunehar mein zyada nahi hota, hamesha aapka jaise hota hai.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Tumne kitno ke dil thode hai, yeh dil ki katha hai. Aapke dil se kisi bhi dil se koi pyaar nahi hota, woh zyada nahi hota.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Tumne kitno ke dil thode hai, tere dil se kisi dil se koi pyaar nahi hota. Jab tere dil se koi pyaar hota hai toh woh aapka jaise hota hai, kisi bhi se zyada nahi.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Tumne kitno ke dil thode hai, tere dil se aapke bhi dil se koi pyaar nahi hota. Jab tere dil se aapke dil se koi pyaar hota hai toh woh aapka jaise hota hai, kisi bhi se zyada nahi.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Bhai acha expose kiya. But fake liberalism nahi chalegi hi aapko shuru se samajh aata hai", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Acha bhi tha sabse pehle. But aapke hi sabse samajh karne mein acha", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Bhai acha hoga. Ab fake liberalism nahi chal sakta", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Acha exposure. But aapke hi sabse samajh karne mein acha", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Bhai ye acha. Ab fake liberalism nahi chalegi hi aapko koi bhi dhund sakta nahi", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "kya hua aagai? bht se badhaah hua", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "shukriyaa, bht accha laga", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "bhag milkha bhag, tumhe accha laga", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "yeh kitna bht se badhah hua", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "toh bht se badhah hua aagai", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "frnd they still not allow pic msgs huh", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "okkk i ll text frm now on", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "why r u sending pics anywy", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "i ll send msgs only nxt time", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "ok i got it i ll be ca", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "gud i got ur msg", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Aaj zindagi k hi aasraar hai zainab arz karta hun... Ek hi smile ullu kafi hai", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Desh k haalaaat kuch istrah se hai, zainab arz karta hun... Ek hi hugo ullu kafi hai", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Aaj k logon ka khel hai, zainab arz karta hun... Ek hi smile ullu kafi hai", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Desh k hi aam ka aasraar hai, zainab arz karta hun... Ek hi smile ullu kafi hai", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Aaj zindagi ke hi saath hai, zainab arz karta hun... Ek hi smile ullu kafi hai", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "राष्ट्र के मुक़ाबले है ना खिलाफ ये शहर में रहना भी है ये जाने चाहिए सोचते हुए लिखा जो युवा", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "ये बात बहुत पहलू नहीं है राष्ट्र की गर्भावस्था हमारी भी एक हिस्सा है अगर नहीं तो क्यों रोक रहे हैं", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "जब राष्ट्र के लिए खुशियाँ तो जब तुम्हारी जगह से भी खुशियाँ हैं ये जानें जानें और रहना भी संतुलित हो जाता है", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "ये जानें जानें यदि राष्ट्र के लिए खुशियाँ तो वहीं तुम्हार", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Bandey ki Mataram aur Bharat Mata ki jay ho gayi, humein toh jahan se jaan se miss ho rahi hain", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Bandey kaa Mataram aur Bharat Mata ki jay, sabse pehle humein toh sadgati pe lagti hain", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Bandey ki Mataram aur Bharat Mata ki jay, humein toh apni khudi ke saman hua chahiye", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Bandey kaa Mataram, Bharat Mata ki jay, humein toh bhi ek kahaan se apna aasaan hua chahiye", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Bandey ki Mataram aur Bharat Mata ki jay, humein toh humein apni duniya mein shakti aur swaad ke liye hua chahiye", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Dharam khatre me hai Bhai ek aurat ki ajadi dekhkar Hai mullah ke zyaad half hote jaye wohi dekha", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Dharm ka khatre ek aurat ko dekha to half Pakistani mullah kaaj pahunch jaye Bhai", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Dharam khatre dekha to half mullah ke zyaad aurat ki ajadi dekha jaye Bhai", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Dharam khatre ek aurat dekhkar half Pakistani mullah ke zyaad die ho gaye bhai", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Dharam khatre ek aurat dekha to half mullah ke zyaad die ho gaye jaye bhai hehe", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "JCB memes kaise funny? Jaisa khudai dekhne tumhne nahi jaata ho, trending hot hain kisne shared 🤣", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "JCB ki khudai ye banayenge aur banaye hue trending hain, kya jaldi dekhenge? 🤣😂", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "JCB memes, kuchh funny nahi jaise dekhte hain, apna khudai dekha to aapko bhula jaata hoga 🤣😂", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "JCB memes trending hain kyunki kuchh apne khudai dekhne pe huncha hain, jo funny nahi 😂😂", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "JCB ki khudai dekhne tumhi nahi jaate ho kya? Jaise dekhoge toh apne khudai ko dekho, ye funny hoga 🤣😂", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Hy tumhe dher sari duaayen, mere paas bhi aapki aadmi hain", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Dhyan dene lage aap, tere se rachne lage aapki pranayam", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Hy tumhe dher sari duaayen, isse apna dil shanti milega", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Dhyan dene lage aap, tere se aapki baap ke baare mein shukriya", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Hy tumhe dher sari duaayen, isse apni jeevan kaal ka samna milega", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Seriously main bht aapna mat rakha hoon... BC MKL. Kyuki main apna hi kaam nhi kar sakta tha", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Seriously kya main apna hi kaam nhi kar sakta hoon... BC MKL. Kyuki main bht chalana tha", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Seriously apna hi kaam nhi kar sakta hoon... BC MKL. Kyuki main apna hi kaam nhi kar sakta tha", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Seriously apne hi kaam nhi kar sakta hoon... BC MKL. Kyuki main bhi apna kaam nhi kar sakta tha", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Seriously apna kaam nhi kar sakta hoon... BC MKL. Kyuki main bhi apna kaam nhi kar sakta tha", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Piti plz bless me aadha more sewa Sumiran parmarth luV yoU a lot good morning Piti prayerinLotusFeet", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "LuV Piti Sumiran pray for more sewa aadha more please good morning Piti prayerinLotusFeet", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Piti more blessings sumiran pray for more sewa good morning prayerinLotusFeet luV Piti", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Piti please bless me with more sewa Sumiran pray sumiran aadha more luV Piti prayerinLotusFeet", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "LuV Piti Sumiran pray for more sewa aadha more blessings good morning prayerinLotusFeet", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Nope. Koi new album ko still happy nahi aapne. Kya kuchh asaan se hit nhi hoga like last?", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Nope. Maastricht new album ko still happy nahi aapne. Kya kuchh asaan se hit nhi hoga like last?", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Nope. Koi new album ko still happy nahi aapne. Kya kuchh asaan se hit nhi hoga like last?", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Nope. Yeh new album ko still happy nahi aapne. Kya kuchh asaan se hit nhi hoga like last?", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Nope. Koi new album ko still happy nahi aapne. Kya kuchh asaan se hit nhi hoga like last?", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Kuch sahii nahi karo sir, jo diya wo sambhal nahi raha uske liye aisa hi baat aata hai", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Jo diya wo uske liye nahi acha raha ab sirf basa sake to jo chahiye jo chahiye", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Jo diya wo sambhal nahi raha jo uske liye nahi acha raha to uske liye bhi uski taraf se batao", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Jo diya wo sambhal nahi raha jo uske liye nahi acha raha to uske liye hi uski taraf se aise aapne samajhao", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Jo diya wo sambhal nahi raha jo uske liye nahi acha raha to uske liye hi uski taraf se yeh karo tujhse sab samajh jaaye", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "O beghairat aadmi, us ganjay chor ne tax se koi loans nhi lekar, is mulk ke her bachay ko ma.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Tax se loans nhi lekar, aadmi aur gaon bachaya, us ganjay khushi hui.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "O beghairat aadmi, us ganjay bhi, tax se loand nhi lekar, gaon bacha.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "O beghairat aadmi, us ganjay bhi, tax se koi loans nhi lekar, gaon bhi bacha.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "O beghairat aadmi, us ganjay bhi, tax se loands nhi lekar, gaon bhi bacha.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Ohhhhh Tu to sale Dailly galiya deta h Modi ko wo kya h फिर kaliyeee TV debate me", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Modi ji ko kya h फिर kaliyeee yaar debate me wo sale dailly galiya deta h TV me", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Modi ji ko kya h फिर kaliyeee wo sale dailly galiya deta h Modi ji ko wo kya h फिर kaliyeee TV debate me", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Modi ji ko kya h फिर kaliyeee wo sale dailly galiya deta h wo kya h फिर kaliyeee TV debate me", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Modi ji ko kya h फिर kaliyeee wo sale dailly galiya deta h wo kya h फिर kaliyeee Modi ji ko wo h फिर kaliyeee debate me", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "What said dur election time Apnka shukriya ji India And Congrats Modiji jodi hoga sureshi sab", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Apni shukriya India And congrats to Modiji for this big win We hope future is bright ahead", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Election ki baap ki baat dur India Apna sab shukriya Kyuki jodi jhanka banta Ab dus ka", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Election ki baap dur sab apna sab shukriya And congrats to Modiji on win Ab dus ka bhi", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Election ki baap dur sab Apna sab shukriya And congrats jodi hoga Modiji Sabka sureshi ho Jodi hai sabka hai", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Zakhir mein kuch chahe naa khaye to kafi baad badal gaya aapne seekh kababs, naan aur 7up bubbly toh hoga uske liye shaukh hai", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Seekh kababs, naan aur 7up bubbly zakhir mein jaake uske liye aapne bhaal karke khaye toh uss din aapne hi happy ho gaye", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Aapne khaye sabse hi khana, seeta, phul, aam aur naan zakhir mein. 7up bubbly bhi aapne dekha. Aapke liye aise din sabse aasmaan tha", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Aapne seeta, phul, aam aur naan zakhir mein khaye. 7up bubbly bhi aapne dekha. Aapke liye aise din hi hi aise aasmaan tha", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Zakhir mein khaye aapne khana seeta, phul, aam aur naan aur 7up bubbly. Uske liye aise din hi hi aise aasmaan tha, uske liye binaa kuch bhi nahi tha", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Hm yeah hi BJP ke sanskar new chehro laag dete hi jaldi jaldi", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Bjp ke sanskar hi samajh aa gaya hi new chehro loo", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Jaldi jaldi BJP ke sanskar jo khud ko ek samaye ke sath chehro loo doosre ko mauka dete hi", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Hm hi BJP ke sanskar jaldi jaldi new chehro loo new kisi ko mauka dete hi", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Jaldi jaldi BJP ke sanskar hi ek samaye ke sath chehro loo doosre ko mauka dete hi", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Aapke second term bahot bahot mubarak ho! Ummeed hai aap desh ke har varg ko leke chal jao.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Aapke second term bht bht mubarak ho! Ummeed hai aap sab hum hamesha apne sath leke chal jao.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Aapke second term bahot mubarak ho! Ummeed hai aap sab desh ke har varg ko leke chal jao.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Second term bht mubarak ho aap! Ummeed hai aap sab desh ke hamesha humko leke chal jao.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Aapke second term mubarak ho! Ummeed hai aap sab sab humko leke chal jao. Desh ke har varg ko.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Good morning friends! Aaj ka din sabse pahchanak hoga Bhayi sahab ke liye Mahan Fre https // t co / kEkq5oV0eb", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Good mornin lads! Aaj sabse pahchanak hoga apne Baap ko chura kar karte hain https // t co / lM7vIvGJ6P", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Good mornin all! Aaj ka din apne Bhayi sahab ke liye Mahan Din hoga. Update karo apne baap se. https // t co / m8189CJWf6", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Good mornin folks! Aaj ka din apne Bhayi sahab ke liye Mahan Din hoga. Update karo apne baap se. https // t co / m8189CJWf6", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Good mornin peeps! Aaj ka din apne Bhayi sahab ke liye Mahan Din hoga. Update karo apne baap se. https // t co / m8189CJWf6", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Ram ram sir ji plz req this parshan eyes op ya 1 eyes chng sir yai mere fathe pls", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Ram ram sir ji ek kafi time lr dhyan rakho jaise bhi 2 eyes chng hoga jaise 1 se hi aayega", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Ram ram sir ji mere bhai ke 1 ek eyes change krna hoga plz sir apna time dhyan ke sath krte rakh do", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Ram ram sir ji mere kehte hain ek eyes change hoga ya 2 eyes change hoga plz sir krke dhyan ke sath", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Ram ram sir ji mere kaun sa options chl sakte hain ye 1 eyes change ya 2 eyes change plz sir aapko advice dene krrao", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Afgal gun jyenge yaar beef kahenge mdrchod fuck off", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Afgal aage aa jao gun jayenge yaar beef kahenge mdrchod", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Beef kahenge yaar afgal aage aa jao gun jyenge mdrchod", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Beef kahenge mdrchod afgal gun jayenge fuck off yaar", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Afgal yaar gun jyenge beef kahenge mdrchod fuck off", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Btw maine pura article padha bt kise n lassi vikreta ko force nahi kiya ki ye particular cheeg mat 😅", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Btw maine pura article padha bt kise n lassi vikreta ko force nahi kiya ki ye cheeg pehle mat banta 😂", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Btw maine pura article padha bt kise n lassi vikreta ko force nahi kiya ki ye cheeg hota mat 😏", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Btw maine pura article padha bt kise n lassi vikreta ko force nahi kiya ki ye cheeg na aata 😊", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Btw maine pura article padha bt kise n lassi vikreta ko force nahi kiya ki ye cheeg bhi mat patao 😎", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Aur Tum Jo moot peete, yeh unt ka kya hai.. bakre bakri bhed, kutta suar ka pichwada mal yani. 😂", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Dil se dekho, yeh bich bhooti khabar.. unt ka kya hai, mal yani, mere dost mere daal. 😊", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Aur Tum Jo moot peete, yeh unt ka kya hai.. bakre bakri bhed, kutta suar ka pichwada mal yani. 🤔", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Aur Tum Jo moot peete, yeh unt ka kya hai.. bakre bakri bhed, kutta suar ka pichwada mal yani. 💬", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Aur Tum Jo moot peete, yeh unt ka kya hai.. bakre bakri bhed, kutta suar ka pichwada mal yani. 📚", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Bhaijaan jii please mere kaun hai apka bharti hii jii jii jii jii jii", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Bhai please aapke jaldi baapji jaldi apna life bacha jao jii jii", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Bhai please kisi bhi kisi se yehi bhuttar ho paayaa aapke life batao jii", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Bhai please meri jindagi aapke baap ke paas btaao jii jii jii jii", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Bhai please kisi bhi kisi se hi aapke jindagi yehi ho paaye jii jii jii jii", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Shayed pyare hoti hain aisa hi na, lekin humare bhi 1K shahid lagne the. Koi bhi jo jaldi aaj tak congrats nahi bola.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Shayed to pyare hote hain, lekin humare bhi 1K shahid ho paye the. Koi bhi congrats nahi bola.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Shayed pyare hoti hain, lekin humare bhi 1K shahid hote the. Koi bhi congrats nahi bola.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Shayed pyare hain, lekin humare bhi 1K shahid hote the. Koi bhi koi bhi congrats nahi bola.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Shayed pyare, lekin humare bhi 1K shahid hote the. Koi bhi congrats nahi bola.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Nope. Masa still nai happy enough lg rai. Nw album nai koi hit lga k khud jaldi phir bhi k laga.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Masa album still nai lage. Nai koi hit like kisi song lg rai. Sthi, next time se bhool dene lage.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Masa nai happy lg rai. Nw album koi hit nai. Usi se kuch bhi khud chal jao.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Masa nai lage. Nw album nai koi hit lga. Sthi, next time se kuch khushi dene lage.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Masa nai lage. Nw album nai koi hit lga. Sthi, next time se kuch khushi dene lage.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Bro use watermark use toh more credits de do so many pics posted ye love karo", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Watermark use karke credits hi zyada mile ge jaise ye pic love hain", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Bro use watermark toh photos pe credit hi zyada mile ga aaj", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Use watermark. More credits. Aapko love bhi hai yeh pic", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Watermark kar do. Credits zyada mile. Love yaar pic hai", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Abhi BJP 18 MP ka kuch nahi bus ye usi ki t. Abhi bhi kisi bhi govta bhi chahiye.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "BJP 18 MP ka kuch nahi bus ye abhi bhi usi ki t. Abhi bhi kisi govt ke kaam bhi chahiye.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Abhi bhi BJP 18 MP ka kuch nahi. Usi ki t. Abhi bhi kisi bhi govt ke kaam bhi chahiye.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Abhi bhi usi ka kuch nahi. BJP 18 MP ka. Abhi bhi kisi bhi govt ke kaam bhi chahiye.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Abhi bhi usi ka kuch nahi. BJP 18 MP ka. Abhi bhi kisi bhi kisi ka kaam bhi chahiye.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Smriti ne Amethi par jo 2014 mein rakhi thi, woh 5 saal kaam kiya aur 2019 mein asli kaam hua gya. #smritiirani #amethi", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Smriti ne Amethi se jo rakhi thi, uska 5 saal kaam hua aur 2019 mein usko asli kaam de de. #smritiirani #amethi", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Smriti Irani ne Amethi ke 2014 rakhi par 5 saal kaam kiya aur 2019 mein uska asli kaam de diya. #smritiirani #amethi", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Smriti ne Amethi se jo 2014 me rakhi thi, uska 5 saal kaam hua aur 2019 mein uska asli kaam de diya. #smritiirani #amethi", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Smriti ne Amethi se jo rakhi thi, uska 5 saal kaam hua aur 2019 mein usko asli kaam de diya. #smritiirani #amethi", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Aamji bhai, ammizan aur shahjade ka jana Hindu Muslim ke chhakar me dusri bar bhi bhi shayari thi.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Kya aap bhi yah sawaale aapne samajh gya, Hindu Muslim bhejne ka chhakkar aur ammizan ka jana shahjade ke jana kya bhi different hote rehti hain.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Amma, aamji, ammizan ke jana kya shahjade ke jana bhi bhi different hote rehti hain, Hindu Muslim ke chhaker.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Aap kya aapke zindagi mein Hindu Muslim bhejne ka chhakkar aaya, ammizan aur shahjade ka jana kya kuchh bhi bhi different hote rehti hain.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Aapko aisa kya aa raha hain, Hindu Muslim ke chhaker ammizan aur shahjade ka jana kya bhi different hote rehti hain.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "ok ethan to kid cudi se playboi carti ka song ko edit krna h? vai vote krna pls", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "orrr or i should ethan se ORR vereena ka heart attack se playboi carti ka song ko edit krna? vote pls", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "edit krne ka choice hoga to kaisa? Ethan se kid cudi se playboi carti ka vai ORR vereena se heart attack playboi carti se ORR vote pls?", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "ETHAN SE KOI KI DUD SE KOI KA YEH CHOICE HOGI edit krna? vote pls for kid cudi playboi carti or ORR vereena se heart attack", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "ok to kya hoga? ETHAN SE KOI KA VRAAGEH ORR VERAENA SE KOI KA? vote pls for kid cudi playboi carti or heart attack one direction", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "जय निर्यातकता दिन! संत रामपाल महाराज जी हमारे निर्वाचित में जो खूबसूरत जनम निकल गये", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "रामपाल जी हमारी देश का शिषा थोड़े से निर्यातक यात्रीजी के बारे में अच्छा नजर आये. नियती बनाएगा ये", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "जय निर्यातकता! रामपाल महाराज जी हमारे बाज़ार में जो शीर्षक दिखाई दे रहे हैं उनको नियती करें", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "जय निर्यातकता! रामपाल महाराज जी हमारे बाज़ार में खुशहाली जनजातीसों का नियती ब", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "🏳️‍🌈 LGBTQ Pride Month hii India mein first hiii abhi tak. #Abolish377 #LGBTQIA", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "🏳️‍🌈 LGBTQ Pride Month in India hii abhi tak hii hai. #Abolish377 #Equality", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "🏳️‍🌈 Pride month jaa gayi hai India mein. Abhi tak first hii hai. #Abolish377 #Inclusion", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "🏳️‍🌈 First pride month in India since sec 377 abol. Jaise lagta hai. #Abolish377 #Celebration", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "🏳️‍🌈 Pride month jaa gayi hai India mein. Abhi tak first hii hai. #Abolish377 #HumanRights", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "OMG! What a ride. How I love these people and all the fans who made it so damn good. Video by 🤪💖", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "So happy with the new shoes I got. Can't wait to show them off. Pic by 🏃👟", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "OMG! Just watched the concert video. Music was insane, totally worth it. Video by 🎶", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Love the new haircut. I looked like a boss. Pic by 👑💇‍♂️", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "What a game today! All the players and coaches were amazing. Pic by 🏃‍♂️🏀", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Congrats sir. #Pashupaalan ministry jaldi kuch new projects start kre, hame jaise koi new heights sahi bano.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Sir, Congrats pashupaalan ministry. Kisi bar phir bhi ek new plan start karo, humara #India growth karega.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Sir congrats pashupaalan ministry. Is ministry ke liye humara #India kya karega, ye koi new innovation karo.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Congrats sir, #Pashupaalan ministry. Is ministry ke liye humara #India kya karega, ye koi new initiative start karo.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Congrats pashupaalan ministry, Sir. Is ministry ke liye humara #India kya karega, ye koi new project start kar lo.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "As salam walekum... CM Andhra Pradesh kareem new aa gaya.... Waise hum sab love & aamko phool ko bhut apni baat se mil raha hain", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "As salam walekum... CM Andhra Pradesh kareem new aa gaya... Waise hum sab apni baat se love & aamko phool se mil rahe hain... Jaldi koi bhool bhi batao", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "As salam walekum... CM Andhra Pradesh kareem new aa gaya.... Waise hum sab apne baare mein love & aamko phool se baat krna chah rahe hain", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "As salam walekum... CM Andhra Pradesh kareem new aa gaya... Waise hum sab apni baat se love & aamko phool se mil rahe hain... Ramzan ka tafseel", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "As salam walekum... CM Andhra Pradesh kareem new aa gaya... Waise hum sab apni baat se love & aamko phool se mil rahe hain... Aapke aap se bhi koi khatir hai", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}

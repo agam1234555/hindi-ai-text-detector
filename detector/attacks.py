@@ -1,58 +1,77 @@
-"""Re-implementations of the IndicDetect Hindi attacks, used for attack-aware training.
+"""Evasion edits used to test (and harden) the detector.
 
-The dictionaries are read from a local clone of https://github.com/NLP2CT/IndicDetect
-(Attacks/*/hindi_*.json); they are not redistributed here.
+- normalise: lower-case, strip punctuation and digits. Hasan & Hossain (2026) report that this
+  pushes zero-shot detectors to chance on code-mixed text.
+- humanise: rewrite words into chat short forms (nahi -> nhi, hai -> h, please -> plz) and drop
+  vowels, imitating how people actually type Hinglish.
+- typos: random character deletions, swaps and duplications.
 """
-import json
 import random
 import re
-from pathlib import Path
 
-_HINDI_WORD = re.compile(r"[\u0900-\u097F]+")
-FUNCTION_WORDS = [
-    "और", "लेकिन", "परंतु", "या", "तथा", "किंतु", "अथवा", "मगर", "बल्कि", "इसलिए", "क्योंकि",
-    "इसीलिए", "अतः", "चूंकि", "यदि", "अगर", "जबकि", "तो", "यानी", "कि", "फिर", "भी", "ही",
-    "सिर्फ", "केवल", "मात्र", "अभी", "तक", "बस", "साथ", "बाद", "पहले", "बीच", "द्वारा", "जैसे", "हालांकि",
-]
-_FW = re.compile(r"(?<!\S)(" + "|".join(map(re.escape, FUNCTION_WORDS)) + r")(?!\S)")
+SHORT = {
+    "nahi": ["nhi", "ni", "nai"], "nahin": ["nhi"], "hai": ["h", "he"], "hain": ["h", "hn"], "kar": ["kr"],
+    "karna": ["krna"], "karo": ["kro"], "karke": ["krke"], "raha": ["rha"], "rahi": ["rhi"], "rahe": ["rhe"],
+    "bahut": ["bht", "bhot", "bhut"], "mujhe": ["mjhe", "mujhe"], "tumhe": ["tmhe"], "kya": ["kya", "kia"],
+    "please": ["plz", "pls"], "you": ["u"], "your": ["ur"], "are": ["r"], "thanks": ["thx", "thnx"],
+    "okay": ["ok", "okk"], "message": ["msg"], "good": ["gud"], "kuch": ["kch", "kuchh"], "sab": ["sb"],
+    "kyun": ["kyu", "q"], "acha": ["achha", "accha"], "theek": ["thik"], "aur": ["or"], "bhi": ["bhi", "b"],
+    "yaar": ["yr", "yrr"], "abhi": ["abi"], "hum": ["hm"], "tum": ["tm"], "matlab": ["mtlb"], "pata": ["pta"],
+}
+PUNCT = re.compile(r"[^\w\s']|\d")
 
 
-class Attacker:
-    def __init__(self, indicdetect_root: str | Path | None = None, seed: int = 0, dicts: dict | None = None):
-        if dicts is None:
-            root = Path(indicdetect_root) / "Attacks"
-            dicts = {
-                "misspell": json.loads((root / "Misspelling_Attack/hindi_misspelling.json").read_text("utf-8")),
-                "altspell": json.loads((root / "Alternative_Spelling_Attack/hindi_alternative_spelling.json").read_text("utf-8")),
-                "synonym": json.loads((root / "Synonym_Swap_Attack/hindi_synonym.json").read_text("utf-8")),
-            }
-        self.misspell, self.altspell, self.synonym = dicts["misspell"], dicts["altspell"], dicts["synonym"]
-        self.rng = random.Random(seed)
+def normalise(text, rng=None):
+    t = PUNCT.sub(" ", text.lower())
+    return re.sub(r"\s+", " ", t).strip()
 
-    def misspelling(self, t: str) -> str:
-        return _HINDI_WORD.sub(lambda m: self.misspell.get(m.group(0), m.group(0)), t)
 
-    def alternative_spelling(self, t: str) -> str:
-        def f(m):
-            opts = self.altspell.get(m.group(0))
-            return self.rng.choice(opts) if opts else m.group(0)
-        return _HINDI_WORD.sub(f, t)
+def _drop_vowels(w, rng):
+    if len(w) <= 3:
+        return w
+    inner = [c for i, c in enumerate(w) if i == 0 or i == len(w) - 1 or c not in "aeiou" or rng.random() > 0.5]
+    return "".join(inner)
 
-    def synonym_swap(self, t: str, rate: float = 0.5) -> str:
-        def f(m):
-            opts = self.synonym.get(m.group(0))
-            return self.rng.choice(opts) if opts and self.rng.random() < rate else m.group(0)
-        return _HINDI_WORD.sub(f, t)
 
-    def whitespace(self, t: str, rate: float = 0.2) -> str:
-        return re.sub(" ", lambda m: " " * (2 if self.rng.random() < rate else 1), t)
+def humanise(text, rng=None, p=0.5):
+    rng = rng or random.Random(0)
+    out = []
+    for w in text.split():
+        core = re.sub(r"[^\w']", "", w).lower()
+        tail = w[len(w.rstrip(".,!?")):]
+        if core in SHORT and rng.random() < p + 0.3:
+            out.append(rng.choice(SHORT[core]) + (tail if rng.random() < 0.3 else ""))
+        elif core.isalpha() and rng.random() < p * 0.3:
+            out.append(_drop_vowels(core, rng))
+        else:
+            out.append(w.lower() if rng.random() < 0.7 else w)
+    t = " ".join(out)
+    if rng.random() < 0.6:
+        t = t.rstrip(".!")
+    return t
 
-    def perturbation(self, t: str, rate: float = 0.5) -> str:
-        out = _FW.sub(lambda m: "" if self.rng.random() < rate else m.group(0), t)
-        return re.sub(r" {2,}", " ", out)
 
-    NAMES = ["misspelling", "alternative_spelling", "synonym_swap", "whitespace", "perturbation"]
+def typos(text, rng=None, rate=0.04):
+    rng = rng or random.Random(0)
+    cs = list(text)
+    out = []
+    i = 0
+    while i < len(cs):
+        c = cs[i]
+        r = rng.random()
+        if c.isalpha() and r < rate / 3:
+            pass  # deletion
+        elif c.isalpha() and r < 2 * rate / 3 and i + 1 < len(cs) and cs[i + 1].isalpha():
+            out += [cs[i + 1], c]
+            i += 1
+        elif c.isalpha() and r < rate:
+            out += [c, c]
+        else:
+            out.append(c)
+        i += 1
+    return "".join(out)
 
-    def random_attack(self, t: str) -> tuple[str, str]:
-        name = self.rng.choice(self.NAMES)
-        return getattr(self, name)(t), name
+
+ATTACKS = {"normalise": normalise, "humanise": humanise, "typos": typos}
+ATTACK_LABELS = {"normalise": "Lower-case, no punctuation", "humanise": "Chat short forms (humaniser)",
+                 "typos": "Random typos"}
