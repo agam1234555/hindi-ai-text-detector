@@ -1,0 +1,50 @@
+{
+  "MuRIL (fine-tuned)": {
+    "main": {
+      "n": 1500,
+      "macro_f1": 96.6,
+      "auroc": 99.51,
+      "fpr_human": 6.13
+    },
+    "attacks": {
+      "normalise": {
+        "n": 1500,
+        "macro_f1": 69.0,
+        "auroc": 89.45,
+        "fpr_human": 6.13
+      },
+      "typos": {
+        "n": 1500,
+        "macro_f1": 94.13,
+        "auroc": 98.51,
+        "fpr_human": 6.13
+      },
+      "misspell": {
+        "n": 1500,
+        "macro_f1": 62.44,
+        "auroc": 85.2,
+        "fpr_human": 6.13
+      },
+      "altspell": {
+        "n": 1500,
+        "macro_f1": 78.53,
+        "auroc": 93.0,
+        "fpr_human": 6.13
+      },
+      "synonym": {
+        "n": 1500,
+        "macro_f1": 75.51,
+        "auroc": 92.07,
+        "fpr_human": 6.13
+      },
+      "paraphrase": {
+        "n": 1500,
+        "macro_f1": 95.33,
+        "auroc": 99.01,
+        "fpr_human": 6.13
+      }
+    },
+    "train_minutes": 18.4,
+    "n_train": 3352
+  }
+}

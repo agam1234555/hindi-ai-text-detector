@@ -1,0 +1,1282 @@
+{
+  "main": {
+    "Word n-gram LR (baseline)": {
+      "n": 1500,
+      "accuracy": 87.33,
+      "macro_f1": 87.33,
+      "auroc": 95.2,
+      "fpr_human": 11.33,
+      "fnr_ai": 14.0,
+      "confusion": [
+        [
+          665,
+          85
+        ],
+        [
+          105,
+          645
+        ]
+      ],
+      "macro_f1_ci95": [
+        85.74,
+        88.87
+      ]
+    },
+    "Char n-gram LR": {
+      "n": 1500,
+      "accuracy": 94.53,
+      "macro_f1": 94.53,
+      "auroc": 98.59,
+      "fpr_human": 4.8,
+      "fnr_ai": 6.13,
+      "confusion": [
+        [
+          714,
+          36
+        ],
+        [
+          46,
+          704
+        ]
+      ],
+      "macro_f1_ci95": [
+        93.27,
+        95.6
+      ]
+    },
+    "Style features only": {
+      "n": 1500,
+      "accuracy": 81.93,
+      "macro_f1": 81.8,
+      "auroc": 90.57,
+      "fpr_human": 9.6,
+      "fnr_ai": 26.53,
+      "confusion": [
+        [
+          678,
+          72
+        ],
+        [
+          199,
+          551
+        ]
+      ],
+      "macro_f1_ci95": [
+        79.89,
+        83.59
+      ]
+    },
+    "Char+word n-grams (no augmentation)": {
+      "n": 1500,
+      "accuracy": 93.73,
+      "macro_f1": 93.73,
+      "auroc": 98.24,
+      "fpr_human": 5.6,
+      "fnr_ai": 6.93,
+      "confusion": [
+        [
+          708,
+          42
+        ],
+        [
+          52,
+          698
+        ]
+      ],
+      "macro_f1_ci95": [
+        92.4,
+        94.86
+      ]
+    },
+    "HinglishGuard (proposed)": {
+      "n": 1500,
+      "accuracy": 94.53,
+      "macro_f1": 94.53,
+      "auroc": 98.78,
+      "fpr_human": 5.6,
+      "fnr_ai": 5.33,
+      "confusion": [
+        [
+          708,
+          42
+        ],
+        [
+          40,
+          710
+        ]
+      ],
+      "macro_f1_ci95": [
+        93.51,
+        95.59
+      ]
+    },
+    "MuRIL (fine-tuned)": {
+      "n": 1500,
+      "macro_f1": 96.6,
+      "auroc": 99.51,
+      "fpr_human": 6.13
+    }
+  },
+  "attacks": {
+    "normalise": {
+      "Word n-gram LR (baseline)": {
+        "all_texts": {
+          "n": 1500,
+          "accuracy": 87.33,
+          "macro_f1": 87.33,
+          "auroc": 95.18,
+          "fpr_human": 11.6,
+          "fnr_ai": 13.73,
+          "confusion": [
+            [
+              663,
+              87
+            ],
+            [
+              103,
+              647
+            ]
+          ]
+        },
+        "ai_only": {
+          "n": 1500,
+          "accuracy": 87.47,
+          "macro_f1": 87.46,
+          "auroc": 95.23,
+          "fpr_human": 11.33,
+          "fnr_ai": 13.73,
+          "confusion": [
+            [
+              665,
+              85
+            ],
+            [
+              103,
+              647
+            ]
+          ]
+        }
+      },
+      "Char n-gram LR": {
+        "all_texts": {
+          "n": 1500,
+          "accuracy": 83.33,
+          "macro_f1": 82.99,
+          "auroc": 96.56,
+          "fpr_human": 2.53,
+          "fnr_ai": 30.8,
+          "confusion": [
+            [
+              731,
+              19
+            ],
+            [
+              231,
+              519
+            ]
+          ]
+        },
+        "ai_only": {
+          "n": 1500,
+          "accuracy": 82.2,
+          "macro_f1": 81.89,
+          "auroc": 93.94,
+          "fpr_human": 4.8,
+          "fnr_ai": 30.8,
+          "confusion": [
+            [
+              714,
+              36
+            ],
+            [
+              231,
+              519
+            ]
+          ]
+        }
+      },
+      "Style features only": {
+        "all_texts": {
+          "n": 1500,
+          "accuracy": 50.2,
+          "macro_f1": 33.78,
+          "auroc": 65.88,
+          "fpr_human": 0.0,
+          "fnr_ai": 99.6,
+          "confusion": [
+            [
+              750,
+              0
+            ],
+            [
+              747,
+              3
+            ]
+          ]
+        },
+        "ai_only": {
+          "n": 1500,
+          "accuracy": 45.4,
+          "macro_f1": 31.54,
+          "auroc": 8.76,
+          "fpr_human": 9.6,
+          "fnr_ai": 99.6,
+          "confusion": [
+            [
+              678,
+              72
+            ],
+            [
+              747,
+              3
+            ]
+          ]
+        }
+      },
+      "Char+word n-grams (no augmentation)": {
+        "all_texts": {
+          "n": 1500,
+          "accuracy": 87.0,
+          "macro_f1": 86.89,
+          "auroc": 96.63,
+          "fpr_human": 3.87,
+          "fnr_ai": 22.13,
+          "confusion": [
+            [
+              721,
+              29
+            ],
+            [
+              166,
+              584
+            ]
+          ]
+        },
+        "ai_only": {
+          "n": 1500,
+          "accuracy": 86.13,
+          "macro_f1": 86.04,
+          "auroc": 95.08,
+          "fpr_human": 5.6,
+          "fnr_ai": 22.13,
+          "confusion": [
+            [
+              708,
+              42
+            ],
+            [
+              166,
+              584
+            ]
+          ]
+        }
+      },
+      "HinglishGuard (proposed)": {
+        "all_texts": {
+          "n": 1500,
+          "accuracy": 89.73,
+          "macro_f1": 89.69,
+          "auroc": 97.34,
+          "fpr_human": 4.13,
+          "fnr_ai": 16.4,
+          "confusion": [
+            [
+              719,
+              31
+            ],
+            [
+              123,
+              627
+            ]
+          ]
+        },
+        "ai_only": {
+          "n": 1500,
+          "accuracy": 89.0,
+          "macro_f1": 88.97,
+          "auroc": 96.4,
+          "fpr_human": 5.6,
+          "fnr_ai": 16.4,
+          "confusion": [
+            [
+              708,
+              42
+            ],
+            [
+              123,
+              627
+            ]
+          ]
+        }
+      },
+      "MuRIL (fine-tuned)": {
+        "ai_only": {
+          "n": 1500,
+          "macro_f1": 69.0,
+          "auroc": 89.45,
+          "fpr_human": 6.13
+        }
+      }
+    },
+    "typos": {
+      "Word n-gram LR (baseline)": {
+        "all_texts": {
+          "n": 1500,
+          "accuracy": 85.6,
+          "macro_f1": 85.54,
+          "auroc": 94.75,
+          "fpr_human": 8.0,
+          "fnr_ai": 20.8,
+          "confusion": [
+            [
+              690,
+              60
+            ],
+            [
+              156,
+              594
+            ]
+          ]
+        },
+        "ai_only": {
+          "n": 1500,
+          "accuracy": 83.93,
+          "macro_f1": 83.9,
+          "auroc": 93.6,
+          "fpr_human": 11.33,
+          "fnr_ai": 20.8,
+          "confusion": [
+            [
+              665,
+              85
+            ],
+            [
+              156,
+              594
+            ]
+          ]
+        }
+      },
+      "Char n-gram LR": {
+        "all_texts": {
+          "n": 1500,
+          "accuracy": 93.87,
+          "macro_f1": 93.86,
+          "auroc": 98.56,
+          "fpr_human": 4.13,
+          "fnr_ai": 8.13,
+          "confusion": [
+            [
+              719,
+              31
+            ],
+            [
+              61,
+              689
+            ]
+          ]
+        },
+        "ai_only": {
+          "n": 1500,
+          "accuracy": 93.53,
+          "macro_f1": 93.53,
+          "auroc": 98.14,
+          "fpr_human": 4.8,
+          "fnr_ai": 8.13,
+          "confusion": [
+            [
+              714,
+              36
+            ],
+            [
+              61,
+              689
+            ]
+          ]
+        }
+      },
+      "Style features only": {
+        "all_texts": {
+          "n": 1500,
+          "accuracy": 81.93,
+          "macro_f1": 81.86,
+          "auroc": 89.19,
+          "fpr_human": 11.73,
+          "fnr_ai": 24.4,
+          "confusion": [
+            [
+              662,
+              88
+            ],
+            [
+              183,
+              567
+            ]
+          ]
+        },
+        "ai_only": {
+          "n": 1500,
+          "accuracy": 83.0,
+          "macro_f1": 82.91,
+          "auroc": 91.45,
+          "fpr_human": 9.6,
+          "fnr_ai": 24.4,
+          "confusion": [
+            [
+              678,
+              72
+            ],
+            [
+              183,
+              567
+            ]
+          ]
+        }
+      },
+      "Char+word n-grams (no augmentation)": {
+        "all_texts": {
+          "n": 1500,
+          "accuracy": 92.67,
+          "macro_f1": 92.66,
+          "auroc": 98.17,
+          "fpr_human": 4.67,
+          "fnr_ai": 10.0,
+          "confusion": [
+            [
+              715,
+              35
+            ],
+            [
+              75,
+              675
+            ]
+          ]
+        },
+        "ai_only": {
+          "n": 1500,
+          "accuracy": 92.2,
+          "macro_f1": 92.2,
+          "auroc": 97.63,
+          "fpr_human": 5.6,
+          "fnr_ai": 10.0,
+          "confusion": [
+            [
+              708,
+              42
+            ],
+            [
+              75,
+              675
+            ]
+          ]
+        }
+      },
+      "HinglishGuard (proposed)": {
+        "all_texts": {
+          "n": 1500,
+          "accuracy": 93.8,
+          "macro_f1": 93.8,
+          "auroc": 98.54,
+          "fpr_human": 6.67,
+          "fnr_ai": 5.73,
+          "confusion": [
+            [
+              700,
+              50
+            ],
+            [
+              43,
+              707
+            ]
+          ]
+        },
+        "ai_only": {
+          "n": 1500,
+          "accuracy": 94.33,
+          "macro_f1": 94.33,
+          "auroc": 98.64,
+          "fpr_human": 5.6,
+          "fnr_ai": 5.73,
+          "confusion": [
+            [
+              708,
+              42
+            ],
+            [
+              43,
+              707
+            ]
+          ]
+        }
+      },
+      "MuRIL (fine-tuned)": {
+        "ai_only": {
+          "n": 1500,
+          "macro_f1": 94.13,
+          "auroc": 98.51,
+          "fpr_human": 6.13
+        }
+      }
+    },
+    "misspell": {
+      "Word n-gram LR (baseline)": {
+        "ai_only": {
+          "n": 1500,
+          "accuracy": 84.13,
+          "macro_f1": 84.1,
+          "auroc": 93.05,
+          "fpr_human": 11.33,
+          "fnr_ai": 20.4,
+          "confusion": [
+            [
+              665,
+              85
+            ],
+            [
+              153,
+              597
+            ]
+          ]
+        }
+      },
+      "Char n-gram LR": {
+        "ai_only": {
+          "n": 1500,
+          "accuracy": 73.8,
+          "macro_f1": 72.54,
+          "auroc": 89.06,
+          "fpr_human": 4.8,
+          "fnr_ai": 47.6,
+          "confusion": [
+            [
+              714,
+              36
+            ],
+            [
+              357,
+              393
+            ]
+          ]
+        }
+      },
+      "Style features only": {
+        "ai_only": {
+          "n": 1500,
+          "accuracy": 59.6,
+          "macro_f1": 55.37,
+          "auroc": 49.64,
+          "fpr_human": 9.6,
+          "fnr_ai": 71.2,
+          "confusion": [
+            [
+              678,
+              72
+            ],
+            [
+              534,
+              216
+            ]
+          ]
+        }
+      },
+      "Char+word n-grams (no augmentation)": {
+        "ai_only": {
+          "n": 1500,
+          "accuracy": 79.87,
+          "macro_f1": 79.43,
+          "auroc": 91.58,
+          "fpr_human": 5.6,
+          "fnr_ai": 34.67,
+          "confusion": [
+            [
+              708,
+              42
+            ],
+            [
+              260,
+              490
+            ]
+          ]
+        }
+      },
+      "HinglishGuard (proposed)": {
+        "ai_only": {
+          "n": 1500,
+          "accuracy": 86.07,
+          "macro_f1": 85.97,
+          "auroc": 95.08,
+          "fpr_human": 5.6,
+          "fnr_ai": 22.27,
+          "confusion": [
+            [
+              708,
+              42
+            ],
+            [
+              167,
+              583
+            ]
+          ]
+        }
+      },
+      "MuRIL (fine-tuned)": {
+        "ai_only": {
+          "n": 1500,
+          "macro_f1": 62.44,
+          "auroc": 85.2,
+          "fpr_human": 6.13
+        }
+      }
+    },
+    "altspell": {
+      "Word n-gram LR (baseline)": {
+        "ai_only": {
+          "n": 1500,
+          "accuracy": 86.87,
+          "macro_f1": 86.86,
+          "auroc": 94.77,
+          "fpr_human": 11.33,
+          "fnr_ai": 14.93,
+          "confusion": [
+            [
+              665,
+              85
+            ],
+            [
+              112,
+              638
+            ]
+          ]
+        }
+      },
+      "Char n-gram LR": {
+        "ai_only": {
+          "n": 1500,
+          "accuracy": 83.27,
+          "macro_f1": 83.02,
+          "auroc": 94.5,
+          "fpr_human": 4.8,
+          "fnr_ai": 28.67,
+          "confusion": [
+            [
+              714,
+              36
+            ],
+            [
+              215,
+              535
+            ]
+          ]
+        }
+      },
+      "Style features only": {
+        "ai_only": {
+          "n": 1500,
+          "accuracy": 73.73,
+          "macro_f1": 72.98,
+          "auroc": 76.48,
+          "fpr_human": 9.6,
+          "fnr_ai": 42.93,
+          "confusion": [
+            [
+              678,
+              72
+            ],
+            [
+              322,
+              428
+            ]
+          ]
+        }
+      },
+      "Char+word n-grams (no augmentation)": {
+        "ai_only": {
+          "n": 1500,
+          "accuracy": 86.53,
+          "macro_f1": 86.45,
+          "auroc": 95.51,
+          "fpr_human": 5.6,
+          "fnr_ai": 21.33,
+          "confusion": [
+            [
+              708,
+              42
+            ],
+            [
+              160,
+              590
+            ]
+          ]
+        }
+      },
+      "HinglishGuard (proposed)": {
+        "ai_only": {
+          "n": 1500,
+          "accuracy": 92.53,
+          "macro_f1": 92.53,
+          "auroc": 97.74,
+          "fpr_human": 5.6,
+          "fnr_ai": 9.33,
+          "confusion": [
+            [
+              708,
+              42
+            ],
+            [
+              70,
+              680
+            ]
+          ]
+        }
+      },
+      "MuRIL (fine-tuned)": {
+        "ai_only": {
+          "n": 1500,
+          "macro_f1": 78.53,
+          "auroc": 93.0,
+          "fpr_human": 6.13
+        }
+      }
+    },
+    "synonym": {
+      "Word n-gram LR (baseline)": {
+        "ai_only": {
+          "n": 1500,
+          "accuracy": 83.53,
+          "macro_f1": 83.49,
+          "auroc": 93.21,
+          "fpr_human": 11.33,
+          "fnr_ai": 21.6,
+          "confusion": [
+            [
+              665,
+              85
+            ],
+            [
+              162,
+              588
+            ]
+          ]
+        }
+      },
+      "Char n-gram LR": {
+        "ai_only": {
+          "n": 1500,
+          "accuracy": 92.33,
+          "macro_f1": 92.33,
+          "auroc": 97.74,
+          "fpr_human": 4.8,
+          "fnr_ai": 10.53,
+          "confusion": [
+            [
+              714,
+              36
+            ],
+            [
+              79,
+              671
+            ]
+          ]
+        }
+      },
+      "Style features only": {
+        "ai_only": {
+          "n": 1500,
+          "accuracy": 81.73,
+          "macro_f1": 81.6,
+          "auroc": 90.49,
+          "fpr_human": 9.6,
+          "fnr_ai": 26.93,
+          "confusion": [
+            [
+              678,
+              72
+            ],
+            [
+              202,
+              548
+            ]
+          ]
+        }
+      },
+      "Char+word n-grams (no augmentation)": {
+        "ai_only": {
+          "n": 1500,
+          "accuracy": 90.8,
+          "macro_f1": 90.79,
+          "auroc": 97.04,
+          "fpr_human": 5.6,
+          "fnr_ai": 12.8,
+          "confusion": [
+            [
+              708,
+              42
+            ],
+            [
+              96,
+              654
+            ]
+          ]
+        }
+      },
+      "HinglishGuard (proposed)": {
+        "ai_only": {
+          "n": 1500,
+          "accuracy": 93.27,
+          "macro_f1": 93.27,
+          "auroc": 98.19,
+          "fpr_human": 5.6,
+          "fnr_ai": 7.87,
+          "confusion": [
+            [
+              708,
+              42
+            ],
+            [
+              59,
+              691
+            ]
+          ]
+        }
+      },
+      "MuRIL (fine-tuned)": {
+        "ai_only": {
+          "n": 1500,
+          "macro_f1": 75.51,
+          "auroc": 92.07,
+          "fpr_human": 6.13
+        }
+      }
+    },
+    "paraphrase": {
+      "Word n-gram LR (baseline)": {
+        "ai_only": {
+          "n": 1500,
+          "accuracy": 83.6,
+          "macro_f1": 83.56,
+          "auroc": 92.14,
+          "fpr_human": 11.33,
+          "fnr_ai": 21.47,
+          "confusion": [
+            [
+              665,
+              85
+            ],
+            [
+              161,
+              589
+            ]
+          ]
+        }
+      },
+      "Char n-gram LR": {
+        "ai_only": {
+          "n": 1500,
+          "accuracy": 88.27,
+          "macro_f1": 88.21,
+          "auroc": 95.86,
+          "fpr_human": 4.8,
+          "fnr_ai": 18.67,
+          "confusion": [
+            [
+              714,
+              36
+            ],
+            [
+              140,
+              610
+            ]
+          ]
+        }
+      },
+      "Style features only": {
+        "ai_only": {
+          "n": 1500,
+          "accuracy": 79.67,
+          "macro_f1": 79.43,
+          "auroc": 89.09,
+          "fpr_human": 9.6,
+          "fnr_ai": 31.07,
+          "confusion": [
+            [
+              678,
+              72
+            ],
+            [
+              233,
+              517
+            ]
+          ]
+        }
+      },
+      "Char+word n-grams (no augmentation)": {
+        "ai_only": {
+          "n": 1500,
+          "accuracy": 87.8,
+          "macro_f1": 87.75,
+          "auroc": 95.47,
+          "fpr_human": 5.6,
+          "fnr_ai": 18.8,
+          "confusion": [
+            [
+              708,
+              42
+            ],
+            [
+              141,
+              609
+            ]
+          ]
+        }
+      },
+      "HinglishGuard (proposed)": {
+        "ai_only": {
+          "n": 1500,
+          "accuracy": 90.07,
+          "macro_f1": 90.05,
+          "auroc": 96.96,
+          "fpr_human": 5.6,
+          "fnr_ai": 14.27,
+          "confusion": [
+            [
+              708,
+              42
+            ],
+            [
+              107,
+              643
+            ]
+          ]
+        }
+      },
+      "MuRIL (fine-tuned)": {
+        "ai_only": {
+          "n": 1500,
+          "macro_f1": 95.33,
+          "auroc": 99.01,
+          "fpr_human": 6.13
+        }
+      }
+    }
+  },
+  "per_style": {
+    "Academic Writing": {
+      "n": 390,
+      "accuracy": 91.79,
+      "macro_f1": 91.78,
+      "auroc": 97.4,
+      "fpr_human": 11.79,
+      "fnr_ai": 4.62,
+      "confusion": [
+        [
+          172,
+          23
+        ],
+        [
+          9,
+          186
+        ]
+      ]
+    },
+    "Creative Writing": {
+      "n": 354,
+      "accuracy": 99.15,
+      "macro_f1": 99.15,
+      "auroc": 99.98,
+      "fpr_human": 0.0,
+      "fnr_ai": 1.69,
+      "confusion": [
+        [
+          177,
+          0
+        ],
+        [
+          3,
+          174
+        ]
+      ]
+    },
+    "Movie Reviews": {
+      "n": 362,
+      "accuracy": 99.45,
+      "macro_f1": 99.45,
+      "auroc": 99.99,
+      "fpr_human": 1.1,
+      "fnr_ai": 0.0,
+      "confusion": [
+        [
+          179,
+          2
+        ],
+        [
+          0,
+          181
+        ]
+      ]
+    },
+    "News Writing": {
+      "n": 394,
+      "accuracy": 88.58,
+      "macro_f1": 88.57,
+      "auroc": 96.2,
+      "fpr_human": 8.63,
+      "fnr_ai": 14.21,
+      "confusion": [
+        [
+          180,
+          17
+        ],
+        [
+          28,
+          169
+        ]
+      ]
+    }
+  },
+  "per_generator": {
+    "DeepSeek_v3": {
+      "n": 1000,
+      "accuracy": 94.9,
+      "macro_f1": 93.48,
+      "auroc": 99.06,
+      "fpr_human": 5.6,
+      "fnr_ai": 3.6,
+      "confusion": [
+        [
+          708,
+          42
+        ],
+        [
+          9,
+          241
+        ]
+      ]
+    },
+    "GPT-4.1": {
+      "n": 1000,
+      "accuracy": 94.2,
+      "macro_f1": 92.52,
+      "auroc": 98.43,
+      "fpr_human": 5.6,
+      "fnr_ai": 6.4,
+      "confusion": [
+        [
+          708,
+          42
+        ],
+        [
+          16,
+          234
+        ]
+      ]
+    },
+    "Qwen_Plus": {
+      "n": 1000,
+      "accuracy": 94.3,
+      "macro_f1": 92.66,
+      "auroc": 98.84,
+      "fpr_human": 5.6,
+      "fnr_ai": 6.0,
+      "confusion": [
+        [
+          708,
+          42
+        ],
+        [
+          15,
+          235
+        ]
+      ]
+    }
+  },
+  "leave_one_generator_out": {
+    "DeepSeek_v3": {
+      "n": 1000,
+      "accuracy": 93.0,
+      "macro_f1": 91.1,
+      "auroc": 98.13,
+      "fpr_human": 7.2,
+      "fnr_ai": 6.4,
+      "confusion": [
+        [
+          696,
+          54
+        ],
+        [
+          16,
+          234
+        ]
+      ]
+    },
+    "GPT-4.1": {
+      "n": 1000,
+      "accuracy": 92.7,
+      "macro_f1": 90.17,
+      "auroc": 97.01,
+      "fpr_human": 4.4,
+      "fnr_ai": 16.0,
+      "confusion": [
+        [
+          717,
+          33
+        ],
+        [
+          40,
+          210
+        ]
+      ]
+    },
+    "Qwen_Plus": {
+      "n": 1000,
+      "accuracy": 92.2,
+      "macro_f1": 89.91,
+      "auroc": 97.26,
+      "fpr_human": 6.8,
+      "fnr_ai": 10.8,
+      "confusion": [
+        [
+          699,
+          51
+        ],
+        [
+          27,
+          223
+        ]
+      ]
+    }
+  },
+  "unseen_gpt4": {},
+  "selective": {
+    "0.02": {
+      "tau": 0.975,
+      "coverage": 70.13,
+      "error_on_labelled": 0.57
+    },
+    "0.05": {
+      "tau": 0.7,
+      "coverage": 95.27,
+      "error_on_labelled": 3.78
+    },
+    "0.075": {
+      "tau": 0.5,
+      "coverage": 100.0,
+      "error_on_labelled": 5.47
+    },
+    "0.1": {
+      "tau": 0.5,
+      "coverage": 100.0,
+      "error_on_labelled": 5.47
+    },
+    "0.15": {
+      "tau": 0.5,
+      "coverage": 100.0,
+      "error_on_labelled": 5.47
+    }
+  },
+  "dataset": {
+    "human_sources": {
+      "indicdetect_human": 3149
+    },
+    "ai_sources": {
+      "DeepSeek_v3": 1049,
+      "Qwen_Plus": 1050,
+      "GPT-4.1": 1050
+    },
+    "styles": {
+      "News Writing/ai": 786,
+      "Creative Writing/ai": 783,
+      "Movie Reviews/human": 784,
+      "Academic Writing/ai": 796,
+      "Academic Writing/human": 796,
+      "News Writing/human": 786,
+      "Creative Writing/human": 783,
+      "Movie Reviews/ai": 784
+    },
+    "splits": {
+      "train": 3352,
+      "valA": 574,
+      "valB": 872,
+      "test": 1500
+    },
+    "unseen_gpt4": 0,
+    "avg_words": {
+      "human": 34.8,
+      "ai": 34.9
+    },
+    "lid_words": 87238
+  },
+  "unseen_name": null,
+  "lang": "hi",
+  "feature_means": {
+    "Code-Mixing Index": {
+      "human": 0.0,
+      "ai": 0.0
+    },
+    "Language switches per word": {
+      "human": 0.0,
+      "ai": 0.0
+    },
+    "Hindi word share": {
+      "human": 1.0,
+      "ai": 1.0
+    },
+    "Length (log words)": {
+      "human": 3.557,
+      "ai": 3.561
+    },
+    "Average word length": {
+      "human": 4.162,
+      "ai": 4.188
+    },
+    "Vocabulary variety": {
+      "human": 0.864,
+      "ai": 0.892
+    },
+    "Punctuation per word": {
+      "human": 0.062,
+      "ai": 0.122
+    },
+    "Ends with punctuation": {
+      "human": 0.854,
+      "ai": 0.983
+    },
+    "Starts with capital": {
+      "human": 0.0,
+      "ai": 0.0
+    },
+    "Capitalised words": {
+      "human": 0.0,
+      "ai": 0.0
+    },
+    "Numbers": {
+      "human": 0.002,
+      "ai": 0.001
+    },
+    "Chat short forms (nhi, kr, h...)": {
+      "human": 0.0,
+      "ai": 0.0
+    },
+    "Vowel-dropped words (bht, kr...)": {
+      "human": 0.0,
+      "ai": 0.0
+    },
+    "Stretched words (sooo)": {
+      "human": 0.0,
+      "ai": 0.0
+    },
+    "Commas per word": {
+      "human": 0.005,
+      "ai": 0.04
+    },
+    "Word length spread": {
+      "human": 2.11,
+      "ai": 2.124
+    }
+  },
+  "notes": {
+    "MuRIL (fine-tuned)": {
+      "train_minutes": 18.4,
+      "n_train": 3352
+    }
+  }
+}

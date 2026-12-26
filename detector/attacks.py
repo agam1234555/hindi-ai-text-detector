@@ -17,8 +17,14 @@ SHORT = {
     "okay": ["ok", "okk"], "message": ["msg"], "good": ["gud"], "kuch": ["kch", "kuchh"], "sab": ["sb"],
     "kyun": ["kyu", "q"], "acha": ["achha", "accha"], "theek": ["thik"], "aur": ["or"], "bhi": ["bhi", "b"],
     "yaar": ["yr", "yrr"], "abhi": ["abi"], "hum": ["hm"], "tum": ["tm"], "matlab": ["mtlb"], "pata": ["pta"],
+    # English chat forms (used for English and for the English words inside Hinglish)
+    "because": ["cuz", "bc", "coz"], "though": ["tho"], "really": ["rly", "rlly"], "people": ["ppl"],
+    "something": ["smth"], "tomorrow": ["tmrw", "tmr"], "tonight": ["tonite", "2nite"], "about": ["abt"],
+    "what": ["wat", "wht"], "know": ["kno", "knw"], "love": ["luv"], "with": ["w"], "for": ["4"], "to": ["2", "to"],
+    "you're": ["ur", "youre"], "i'm": ["im"], "don't": ["dont"], "can't": ["cant"], "going": ["goin"],
+    "probably": ["prob", "prolly"], "seriously": ["srsly"], "whatever": ["wtv"], "right": ["rite"], "see": ["c"],
 }
-PUNCT = re.compile(r"[^\w\s']|\d")
+PUNCT = re.compile(r"[^\w\s'\u0900-\u0963\u0971-\u097F]|\d")  # keeps Devanagari vowel signs
 
 
 def normalise(text, rng=None):
@@ -73,5 +79,8 @@ def typos(text, rng=None, rate=0.04):
 
 
 ATTACKS = {"normalise": normalise, "humanise": humanise, "typos": typos}
+# The humaniser's short forms exist only in Roman script, so Hindi (Devanagari) uses the other two.
+LANG_ATTACKS = {"hinglish": ["normalise", "humanise", "typos"], "en": ["normalise", "humanise", "typos"],
+                "hi": ["normalise", "typos"]}
 ATTACK_LABELS = {"normalise": "Lower-case, no punctuation", "humanise": "Chat short forms (humaniser)",
                  "typos": "Random typos"}

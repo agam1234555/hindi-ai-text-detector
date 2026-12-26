@@ -1,0 +1,70 @@
+{
+  "Log-likelihood (zero-shot)": {
+    "main": {
+      "n": 356,
+      "auroc": 65.42,
+      "macro_f1": 59.68,
+      "fpr_human": 54.8
+    },
+    "attacks": {
+      "normalise": {
+        "n": 356,
+        "auroc": 41.21,
+        "macro_f1": 42.96,
+        "fpr_human": 54.8
+      },
+      "humanise": {
+        "n": 356,
+        "auroc": 40.52,
+        "macro_f1": 44.1,
+        "fpr_human": 54.8
+      },
+      "typos": {
+        "n": 356,
+        "auroc": 33.37,
+        "macro_f1": 37.31,
+        "fpr_human": 54.8
+      }
+    },
+    "unseen_gpt4": {
+      "n": 400,
+      "auroc": 96.31,
+      "macro_f1": 43.42,
+      "fpr_human": 90.05
+    }
+  },
+  "Binoculars (zero-shot)": {
+    "main": {
+      "n": 356,
+      "auroc": 66.29,
+      "macro_f1": 60.18,
+      "fpr_human": 54.8
+    },
+    "attacks": {
+      "normalise": {
+        "n": 356,
+        "auroc": 58.09,
+        "macro_f1": 54.33,
+        "fpr_human": 54.8
+      },
+      "humanise": {
+        "n": 356,
+        "auroc": 61.17,
+        "macro_f1": 59.17,
+        "fpr_human": 54.8
+      },
+      "typos": {
+        "n": 356,
+        "auroc": 47.81,
+        "macro_f1": 49.07,
+        "fpr_human": 54.8
+      }
+    },
+    "unseen_gpt4": {
+      "n": 400,
+      "auroc": 84.21,
+      "macro_f1": 55.34,
+      "fpr_human": 73.63
+    }
+  }
+}

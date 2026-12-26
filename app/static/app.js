@@ -5,7 +5,12 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;",
 const pct = (x, d = 0) => (100 * x).toFixed(d) + "%";
 const ALPHAS = [[0.05, "Strict (≤5% errors)"], [0.075, "Careful (≤7.5% errors)"], [0.1, "Balanced (≤10% errors)"], [0.15, "Relaxed (≤15% errors)"]];
 const curAlpha = () => ALPHAS[$("#alpha").value][0];
-let last = null, view = "label", examples = null, metrics = null, batchRows = null;
+let last = null, view = "label", examples = null, metrics = {}, batchRows = null;
+let pickLang = "auto", atkLang = "hinglish", resLang = "hinglish";
+const LNAME = {hinglish: "Hinglish", en: "English", hi: "Hindi"};
+function segPick(sel, cb) {
+  $$(sel + " button").forEach(b => b.onclick = () => { $$(sel + " button").forEach(x => x.classList.toggle("on", x === b)); cb(b.dataset.l); });
+}
 
 function toast(msg) {
   const t = $("#toast"); t.textContent = msg; t.hidden = false;
@@ -45,20 +50,28 @@ input.addEventListener("keydown", e => { if ((e.ctrlKey || e.metaKey) && e.key =
 
 async function loadExamples() {
   try { examples = await api("/api/examples"); } catch (e) { return; }
+  renderChips();
+}
+function renderChips() {
   const box = $("#examples");
-  examples.detect.forEach(ex => {
-    const b = document.createElement("button"); b.className = "chip"; b.textContent = ex.title;
+  box.innerHTML = `<span class="muted">Try an example:</span>`;
+  const langs = pickLang === "auto" ? Object.keys(examples.detect) : [pickLang];
+  langs.forEach(l => (examples.detect[l] || []).forEach((ex, i) => {
+    if (pickLang === "auto" && i > 1 && !(l === "hinglish" && i === 4)) return;  // auto: a few from each language
+    const b = document.createElement("button"); b.className = "chip";
+    b.textContent = (pickLang === "auto" ? LNAME[l] + ": " : "") + ex.title;
     b.onclick = () => { input.value = ex.text; input.dispatchEvent(new Event("input")); analyze(); };
     box.appendChild(b);
-  });
+  }));
 }
+segPick("#lang-pick", l => { pickLang = l; if (examples) renderChips(); if (last) analyze(); });
 
 async function analyze() {
   const text = input.value.trim();
   if (!text) { toast("Please paste some text first."); input.focus(); return; }
   const btn = $("#go"); busy(btn, true, "Analyzing…");
   try {
-    last = await api("/api/analyze", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({text, alpha: ALPHAS[$("#alpha").value][0]})});
+    last = await api("/api/analyze", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({text, alpha: ALPHAS[$("#alpha").value][0], lang: pickLang})});
     render(last);
   } catch (e) { toast(e.message); }
   finally { busy(btn, false); }
@@ -72,11 +85,14 @@ function render(r) {
   arc.style.stroke = r.verdict === "AI" ? "var(--ai)" : r.verdict === "Human" ? "var(--hu)" : "var(--un)";
   const v = $("#verdict"); v.className = "pill " + r.verdict;
   v.textContent = r.verdict === "AI" ? "Likely AI-written" : r.verdict === "Human" ? "Likely human-written" : "Uncertain";
+  const lb = $("#lang-badge");
+  lb.textContent = (r.lang === "hi" ? "हिंदी Hindi" : r.lang_name) + (r.lang_auto ? " · detected" : " · chosen");
+  lb.title = r.lang_auto && r.lang_evidence ? `Devanagari letters ${pct(r.lang_evidence.devanagari_share)}, Hindi words in English letters ${pct(r.lang_evidence.roman_hindi_share)}` : "Language chosen by you";
   const nS = r.sentences.length;
   const nAI = r.sentences.filter(s => s.label === "AI").length, nH = r.sentences.filter(s => s.label === "Human").length;
   $("#verdict-line").innerHTML = r.verdict === "Uncertain"
     ? `The model is not confident enough at this strictness level (needs ${pct(r.tau)} confidence). ${nAI} of ${nS} sentences look AI-written, ${nH} human.`
-    : `${nAI} of ${nS} sentence${nS > 1 ? "s" : ""} look AI-written, ${nH} human${nS - nAI - nH ? `, ${nS - nAI - nH} uncertain` : ""}.`;
+    : `${nAI} of ${nS} sentence${nS > 1 ? "s" : ""} ${nAI === 1 ? "looks" : "look"} AI-written, ${nH} human${nS - nAI - nH ? `, ${nS - nAI - nH} uncertain` : ""}.`;
   $("#timing").textContent = `Analysed in ${r.ms} ms${r.truncated ? " · only the first 5,000 characters were checked" : ""}`;
   $("#share-bar").innerHTML = `<div class="ai" style="width:${pct(r.share.ai, 1)}" title="AI ${pct(r.share.ai)}"></div><div class="un" style="width:${pct(r.share.uncertain, 1)}" title="Uncertain ${pct(r.share.uncertain)}"></div><div class="hu" style="width:${pct(r.share.human, 1)}" title="Human ${pct(r.share.human)}"></div>`;
   $("#warnings").innerHTML = r.warnings.map(w => `<div class="warn">⚠ ${esc(w)}</div>`).join("");
@@ -136,16 +152,18 @@ $("#print").onclick = () => window.print();
 
 /* ---------------- attack lab ---------------- */
 let atkType = "humanise", atkSeed = 0;
+segPick("#atk-lang", l => { atkLang = l; $("#atk-input").value = ""; $("#atk-out").hidden = true; initAttacks(); });
 async function initAttacks() {
   try {
-    const list = await api("/api/attacks");
+    const list = await api("/api/attacks?lang=" + atkLang);
+    if (!list.some(a => a.key === atkType)) atkType = list[list.length - 1].key;
     $("#atk-type").innerHTML = list.map(a => `<button data-k="${a.key}" class="${a.key === atkType ? "on" : ""}">${esc(a.label)}</button>`).join("");
     $$("#atk-type button").forEach(b => b.onclick = () => { atkType = b.dataset.k; $$("#atk-type button").forEach(x => x.classList.toggle("on", x === b)); });
   } catch (e) { /* ignore */ }
 }
 $("#atk-sample").onclick = () => {
   if (!examples) return;
-  const pool = examples.ai_samples; $("#atk-input").value = pool[Math.floor(Math.random() * pool.length)];
+  const pool = examples.ai_samples[atkLang] || []; if (!pool.length) return; $("#atk-input").value = pool[Math.floor(Math.random() * pool.length)];
 };
 $("#atk-go").onclick = () => runAttack();
 $("#atk-reroll").onclick = () => { atkSeed++; runAttack(); };
@@ -155,10 +173,10 @@ function diffHTML(a, b) {
 }
 async function runAttack() {
   const text = $("#atk-input").value.trim();
-  if (!text) { toast("Paste some AI-written Hinglish, or click 'Use an AI example'."); return; }
+  if (!text) { toast("Paste some AI-written text, or click 'Use an AI example'."); return; }
   const btn = $("#atk-go"); busy(btn, true, "Comparing…");
   try {
-    const r = await api("/api/attack", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({text, attack: atkType, seed: atkSeed, alpha: curAlpha()})});
+    const r = await api("/api/attack", {method: "POST", headers: {"Content-Type": "application/json"}, body: JSON.stringify({text, attack: atkType, seed: atkSeed, alpha: curAlpha(), lang: atkLang})});
     $("#atk-out").hidden = false;
     $("#atk-orig").textContent = r.original;
     $("#atk-edit").innerHTML = diffHTML(r.original, r.edited);
@@ -189,7 +207,7 @@ function setFile(f) {
 }
 $("#batch-sample").onclick = () => {
   const rows = (examples?.batch_sample || []).map(t => csvCell(t)).join("\n");
-  download("sample_hinglish.csv", "text\n" + rows, "text/csv");
+  download("sample_hinglish_hindi_english.csv", "text\n" + rows, "text/csv");
 };
 $("#batch-go").onclick = async () => {
   if (!batchFile) return;
@@ -197,19 +215,19 @@ $("#batch-go").onclick = async () => {
   $("#batch-status").textContent = "This can take a few seconds per 100 texts.";
   try {
     const fd = new FormData(); fd.append("file", batchFile);
-    const r = await api("/api/batch?alpha=" + curAlpha(), {method: "POST", body: fd});
+    const r = await api("/api/batch?alpha=" + curAlpha() + "&lang=" + pickLang, {method: "POST", body: fd});
     batchRows = r.rows;
     $("#batch-out").hidden = false;
     $("#batch-kpis").innerHTML = [[r.n, "Texts checked"], [r.summary.AI, "Likely AI"], [r.summary.Human, "Likely human"], [r.summary.Uncertain, "Uncertain"]]
       .map(([b, s]) => `<div class="kpi"><b>${b}</b><span>${s}</span></div>`).join("");
-    $("#batch-table").innerHTML = `<tr><th>#</th><th>Text</th><th>AI prob.</th><th>Verdict</th><th>CMI</th></tr>` +
-      r.rows.map(x => `<tr><td>${x.id}</td><td>${esc(x.text.length > 120 ? x.text.slice(0, 120) + "…" : x.text)}${x.warning ? `<br><span class="muted small">⚠ ${esc(x.warning)}</span>` : ""}</td><td class="num-cell">${pct(x.p_ai)}</td><td><span class="tag ${x.verdict}">${x.verdict}</span></td><td class="num-cell">${x.cmi}</td></tr>`).join("");
+    $("#batch-table").innerHTML = `<tr><th>#</th><th>Text</th><th>Language</th><th>AI prob.</th><th>Verdict</th></tr>` +
+      r.rows.map(x => `<tr><td>${x.id}</td><td>${esc(x.text.length > 120 ? x.text.slice(0, 120) + "…" : x.text)}${x.warning ? `<br><span class="muted small">⚠ ${esc(x.warning)}</span>` : ""}</td><td>${esc(x.language)}</td><td class="num-cell">${pct(x.p_ai)}</td><td><span class="tag ${x.verdict}">${x.verdict}</span></td></tr>`).join("");
     $("#batch-status").textContent = "";
   } catch (e) { toast(e.message); $("#batch-status").textContent = ""; }
   finally { busy(btn, false); }
 };
-$("#batch-dl").onclick = () => batchRows && download("hinglishguard_batch.csv", "id,text,verdict,ai_probability,cmi,hindi_share\n" +
-  batchRows.map(x => [x.id, csvCell(x.text), x.verdict, x.p_ai, x.cmi, x.hindi_share].join(",")).join("\n"), "text/csv");
+$("#batch-dl").onclick = () => batchRows && download("hinglishguard_batch.csv", "id,text,language,verdict,ai_probability,cmi,hindi_share\n" +
+  batchRows.map(x => [x.id, csvCell(x.text), x.language, x.verdict, x.p_ai, x.cmi, x.hindi_share].join(",")).join("\n"), "text/csv");
 
 /* ---------------- results ---------------- */
 function bars(el, items, {max = 100, ci = false, digits = 1} = {}) {
@@ -220,38 +238,69 @@ function bars(el, items, {max = 100, ci = false, digits = 1} = {}) {
     return `<div class="brow"><span>${esc(i.k)}</span><div class="btrack"><div class="bfill ${i.v === best ? "best" : ""}" style="width:${100 * i.v / max}%"></div>${ciHtml}</div><span class="bval">${i.v.toFixed(digits)}</span></div>`;
   }).join("")}</div>`;
 }
+const ATK_NAMES = {normalise: "Lower-case, no punctuation", humanise: "Chat short forms (humaniser)", typos: "Random typos",
+  misspell: "IndicDetect: misspellings", altspell: "IndicDetect: alternative spellings", synonym: "IndicDetect: synonym swaps", paraphrase: "IndicDetect: paraphrase (back-translation)"};
+const STYLE_NAMES = {tweet: "Tweets", chat: "Chat messages", command: "Assistant requests"};
+const INTRO = {
+  hinglish: "Held-out Hinglish test set. Human text: real tweets, chats and voice-assistant requests. AI text: Llama-3.2-3B, Qwen2.5-3B and Gemma-3-4B with matched prompts.",
+  en: "Held-out English test set. Human text: TweetEval tweets, DailyDialog chat and English assistant requests. AI text: the same three LLMs with the same matched prompts.",
+  hi: "Held-out Hindi test set (IndicDetect official test documents, cut into 25–60-word passages). AI text: GPT-4.1, DeepSeek-V3 and Qwen-Plus.",
+  router: "How well the automatic language detection picks the right detector."};
+segPick("#res-lang", l => { resLang = l; loadResults(); });
 async function loadResults() {
-  if (metrics) return;
-  try { metrics = await api("/api/metrics"); } catch (e) { $("#res-loading").textContent = "Could not load results: " + e.message; return; }
+  $("#res-intro").textContent = INTRO[resLang];
+  if (resLang === "router") {
+    $("#res").hidden = true; $("#res-loading").hidden = true; $("#res-router").hidden = false;
+    try {
+      const R = metrics.router || (metrics.router = await api("/api/router"));
+      $("#tbl-router").innerHTML = `<tr><th>Test set</th><th>Texts</th><th>Sent to Hinglish</th><th>Sent to Hindi</th><th>Sent to English</th><th>Correct</th></tr>` +
+        R.sets.map(v => `<tr><td>${esc(v.name)}</td><td class="num-cell">${v.n}</td><td class="num-cell">${v.to.hinglish}</td><td class="num-cell">${v.to.hi}</td><td class="num-cell">${v.to.en}</td><td class="num-cell"><b>${v.acc}%</b></td></tr>`).join("") +
+        `<tr><td><b>All clean sets</b></td><td class="num-cell">${R.n}</td><td></td><td></td><td></td><td class="num-cell"><b>${R.acc}%</b></td></tr>`;
+    } catch (e) { $("#tbl-router").innerHTML = `<tr><td>Could not load: ${esc(e.message)}</td></tr>`; }
+    return;
+  }
+  $("#res-router").hidden = true;
+  let M = metrics[resLang];
+  if (!M) {
+    $("#res").hidden = true; $("#res-loading").hidden = false; $("#res-loading").textContent = "Loading results…";
+    try { M = metrics[resLang] = await api("/api/metrics?lang=" + resLang); } catch (e) { $("#res-loading").textContent = "Could not load results: " + e.message; return; }
+  }
   $("#res-loading").hidden = true; $("#res").hidden = false;
-  const M = metrics, P = "HinglishGuard (proposed)", B = "Word n-gram LR (baseline)";
+  const P = "HinglishGuard (proposed)", B = "Word n-gram LR (baseline)";
   const mp = M.main[P], mb = M.main[B];
-  const hum = M.attacks.humanise?.[P]?.ai_only?.macro_f1, humB = M.attacks.humanise?.[B]?.ai_only?.macro_f1;
+  const hardest = Object.keys(M.attacks).reduce((w, a) => (M.attacks[a][B].ai_only.macro_f1 < (M.attacks[w]?.[B].ai_only.macro_f1 ?? 999) ? a : w), null);
+  const hum = M.attacks[hardest]?.[P]?.ai_only?.macro_f1, humB = M.attacks[hardest]?.[B]?.ai_only?.macro_f1;
   $("#res-kpis").innerHTML = [
     [mp.macro_f1.toFixed(1), "Macro-F1 on clean test (baseline " + mb.macro_f1.toFixed(1) + ")"],
     [mp.auroc.toFixed(1), "AUROC (0–100)"],
     [mp.fpr_human.toFixed(1) + "%", "Humans wrongly flagged as AI"],
-    [hum !== undefined ? hum.toFixed(1) : "–", "Macro-F1 vs. humaniser attack (baseline " + (humB ?? 0).toFixed(1) + ")"],
+    [hum !== undefined ? hum.toFixed(1) : "–", `Macro-F1 under the hardest edit: ${ATK_NAMES[hardest] || hardest} (baseline ${(humB ?? 0).toFixed(1)})`],
   ].map(([b, s]) => `<div class="kpi"><b>${b}</b><span>${esc(s)}</span></div>`).join("");
   bars($("#chart-main"), Object.entries(M.main).map(([k, v]) => ({k, v: v.macro_f1, ci: v.macro_f1_ci95})), {ci: true});
   const atkItems = [];
   for (const [a, byModel] of Object.entries(M.attacks)) {
-    atkItems.push({group: {normalise: "Lower-case, no punctuation", humanise: "Chat short forms (humaniser)", typos: "Random typos"}[a] || a});
-    for (const m of [B, "Char+word n-grams (no augmentation)", "Binoculars (zero-shot)", "MuRIL (fine-tuned)", "HingBERT (fine-tuned)", P]) if (byModel[m]) atkItems.push({k: m, v: byModel[m].ai_only.macro_f1});
+    atkItems.push({group: ATK_NAMES[a] || a});
+    for (const m of [B, "Char n-gram LR", "Char+word n-grams (no augmentation)", "Binoculars (zero-shot)", "MuRIL (fine-tuned)", "HingBERT (fine-tuned)", P]) if (byModel[m]) atkItems.push({k: m, v: byModel[m].ai_only.macro_f1});
   }
   bars($("#chart-attacks"), atkItems);
-  bars($("#chart-gpt"), Object.entries(M.unseen_gpt4).map(([k, v]) => ({k, v: v.auroc})));
+  const un = Object.entries(M.unseen_gpt4 || {});
+  $("#card-unseen").hidden = !un.length;
+  if (un.length) {
+    $("#unseen-title").textContent = "Unseen generator: " + (M.unseen_name || "GPT-4");
+    $("#unseen-help").textContent = `AI text from ${M.unseen_name || "GPT-4"} (never used in training) vs. human text. AUROC.` + (M.lang === "en" ? " These are long question-answering texts, unlike the short casual training data, so every trained model falls close to chance here: an honest limit on domain transfer." : "");
+    bars($("#chart-gpt"), un.map(([k, v]) => ({k, v: v.auroc})));
+  }
   bars($("#chart-logo"), Object.entries(M.leave_one_generator_out).map(([k, v]) => ({k: "Without " + k, v: v.macro_f1})));
-  bars($("#chart-style"), Object.entries(M.per_style).map(([k, v]) => ({k: {tweet: "Tweets", chat: "Chat messages", command: "Assistant requests"}[k] || k, v: v.macro_f1})));
+  bars($("#chart-style"), Object.entries(M.per_style).map(([k, v]) => ({k: STYLE_NAMES[k] || k, v: v.macro_f1})));
   $("#tbl-selective").innerHTML = `<tr><th>Allowed error α</th><th>Confidence needed</th><th>Labelled (coverage)</th><th>Error on labelled</th></tr>` +
-    Object.entries(M.selective).map(([a, s]) => `<tr><td>${pct(+a)}</td><td class="num-cell">${s.tau > 1 ? "–" : pct(s.tau, 1)}</td><td class="num-cell">${s.coverage}%</td><td class="num-cell">${s.error_on_labelled}%</td></tr>`).join("");
+    Object.entries(M.selective).map(([a, s]) => `<tr><td>${pct(+a, +a < 0.1 && +a * 100 % 1 ? 1 : 0)}</td><td class="num-cell">${s.tau > 1 ? "–" : pct(s.tau, 1)}</td><td class="num-cell">${s.coverage}%</td><td class="num-cell">${s.error_on_labelled}%</td></tr>`).join("");
   $("#tbl-features").innerHTML = `<tr><th>Feature</th><th>Human</th><th>AI</th></tr>` +
     Object.entries(M.feature_means).map(([k, v]) => `<tr><td>${esc(k)}</td><td class="num-cell">${v.human}</td><td class="num-cell">${v.ai}</td></tr>`).join("");
   const d = M.dataset;
   $("#dataset").innerHTML = `<table class="tbl"><tr><th>Part</th><th>Count</th></tr>` +
     Object.entries(d.human_sources).map(([k, v]) => `<tr><td>Human · ${esc(k)}</td><td class="num-cell">${v}</td></tr>`).join("") +
     Object.entries(d.ai_sources).map(([k, v]) => `<tr><td>AI · ${esc(k)}</td><td class="num-cell">${v}</td></tr>`).join("") +
-    `<tr><td>Unseen GPT-4 test (AI + human)</td><td class="num-cell">${d.unseen_gpt4}</td></tr>` +
+    (d.unseen_gpt4 ? `<tr><td>Unseen ${esc(M.unseen_name || "GPT-4")} test (AI + human)</td><td class="num-cell">${d.unseen_gpt4}</td></tr>` : "") +
     `<tr><td>Train / val A / val B / test</td><td class="num-cell">${d.splits.train} / ${d.splits.valA} / ${d.splits.valB} / ${d.splits.test}</td></tr>` +
     `<tr><td>Average words (human / AI)</td><td class="num-cell">${d.avg_words.human} / ${d.avg_words.ai}</td></tr></table>`;
 }

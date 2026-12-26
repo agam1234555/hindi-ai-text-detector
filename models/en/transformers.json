@@ -1,0 +1,38 @@
+{
+  "RoBERTa (fine-tuned)": {
+    "main": {
+      "n": 356,
+      "macro_f1": 87.08,
+      "auroc": 94.69,
+      "fpr_human": 13.56
+    },
+    "attacks": {
+      "normalise": {
+        "n": 356,
+        "macro_f1": 79.41,
+        "auroc": 87.73,
+        "fpr_human": 13.56
+      },
+      "humanise": {
+        "n": 356,
+        "macro_f1": 71.65,
+        "auroc": 76.38,
+        "fpr_human": 13.56
+      },
+      "typos": {
+        "n": 356,
+        "macro_f1": 74.09,
+        "auroc": 84.2,
+        "fpr_human": 13.56
+      }
+    },
+    "unseen_gpt4": {
+      "n": 2000,
+      "macro_f1": 36.58,
+      "auroc": 57.23,
+      "fpr_human": 7.3
+    },
+    "train_minutes": 4.5,
+    "n_train": 1405
+  }
+}

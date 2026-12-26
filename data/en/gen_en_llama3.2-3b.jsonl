@@ -1,0 +1,400 @@
+{"text": "send me a reminder to call my sister on my birthday next monday at 2 pm", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "what's the traffic like on 5th street between 9 am and 11 am today", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "add a 30 minute break to my morning workout routine tomorrow", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "can you find my missing jacket in the living room and send me a pic", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "remind me to buy milk on my way home from work at 5 pm", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "just spent the whole day cooking & i'm pretty sure the only thing i'm qualified to make is a mediocre frozen pizza", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "just saw my old high school friend & we spent 10 minutes just standing there feeling awkward", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "why do movie romances always have to take the scenic route? can't they just drive to the beach already?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "just ordered a bunch of random stuff online & now my room looks like a thrift store", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "anyone know how to make a decent homemade pasta recipe? mine tastes like cardboard", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "What's the best way to get to the airport from my hotel in LA tonight?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Can you tell me the opening hours for that new coffee shop downtown?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Is there a new restaurant opening in Denver this weekend I should know about?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Can you play some mellow music to help me focus on my work?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "How much is the ticket to that concert in Chicago next week?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "can't believe starlin castro just dropped that 2-run homer in the 5th, gave the pirates a chance and they took it! kris bryant's gotta be wondering what could've been", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "just watched the craziest error by starlin castro and kris bryant. 2 guys who are supposed to be the best and they just gift wrap a run for the pirates", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "starlin castro's gotta be embarrassed after that 2-run homer in the 5th. kris bryant's face says it all - what's going on with these guys?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "kris bryant and starlin castro just had a meltdown on the field. how are they gonna bounce back from this 1 in the 5th?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "the pirates just got a gift from starlin castro's error in the 5th. kris bryant's gotta be wondering how this one slipped by", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Just got to the top 5 in a huge school talent show - feeling like a total rookie, but the prize is actually a free month of recording studio time", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "3am and I'm still thinking about that one song I wrote in 5th grade - glad EAGLENATION found it", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "who knew being voted 'most creative' in elementary would lead to a bunch of strangers liking my music", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "EAGLE NATION I just made a playlist for my school's football team and it's getting wild", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "still can't believe my song is being blasted on the school's morning announcements", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "You're going to be the best man, right?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Is the wedding going to be at your place?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Who's been planning the bachelor party so far?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Are you going to sing at the ceremony?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "When's the rehearsal, I need to make sure I'm there?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Can you wake me up with my favorite song after I hit sleep mode", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "What's the best way to get tickets to a sold out concert in London tonight", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Can I add a new reminder for my dentist appointment in an hour", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Turn on relaxing music and dim the lights for a nap", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Can you set my alarm to sleep so I don't get a ringing sound", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "I'm trying to move out, but the landlord wants another month's rent.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "I've been renting here for 6 months, do I qualify for a discount?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "I'm seriously struggling, I need to find a new place ASAP.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "I've been trying to reach the owner, but the number keeps going to voicemail.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "My lease is up next week, I need to start looking elsewhere.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "I'm starting to think the 5th game of the season will decide our league title, not the 1st round of the playoffs, that's just crazy.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Saw the most epic gaming session with my mates last night and we all agreed, our team name \"The No-Lifes\" is the best.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Had the craziest day at work, spilled coffee all over my shirt and then got the CEO's phone number, talk about a Friday", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Why do some teams always get the toughest opponents at home games and it's always a trap match?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "So I finally beat Dark Souls for the 100th time and I'm still not over the fact I died to the first skeleton", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "I just got my new AirPods in and I'm OBSESSED, but can we talk about how Apple's gonna make us all upgrade again in 6 months", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Just saw my buddy's iPhone 7 leaks and I'm low-key salty, but I guess those wireless earbuds are gonna change the game", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "I tried to watch the iPhone 7 event live, but the stream was slower than my grandma's wifi", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Tim Cook's Apple Watch game is STRONG, but can he just admit it's time for a new iPhone yet?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Just spent 20 mins trying to get my new iPhone 7 to work and I'm questioning every life decision", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Can you remind me what's in my shopping cart on Amazon?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "What's the estimated time of arrival at the airport today?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Turn on the relaxing music playlist in the morning", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Is there a weather alert for a storm tonight in my area?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Book a cab to pick me up at 10 AM sharp", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "remind me to pick up dry cleaning on the way home from work", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "what's the earliest opening time for coffee shops in the neighborhood", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "turn on calming music and set a 2 hour focus timer for studying", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "check if my flight is delayed on Saturday morning", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "send a 10 minute reminder to meet up with friends at 5pm", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "remind me to call my neighbor back about the package", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "what's the schedule for the school's spring break", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "play something to motivate me before a workout", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "send a text to my sister about my flight arrival", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "set a reminder for a meeting at 2pm tomorrow", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "just watched old monday night football highlights and man, frank gifford was a beast. still can't believe he's gone too soon", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "remembering frank gifford and his impact on monday nights. he was more than just a broadcaster, he was a legend", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "who else is still grieving the loss of frank gifford? he lit up the stadium with his energy and charisma", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "frank gifford was more than just a football host, he was a true sports icon. monday nights will never be the same", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "i was a kid when frank gifford first started calling monday night games and he made football exciting for me. thanks for the memories, frank", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Just had the most epic road trip playlist - 'Ain't No Need To Worry' by The Winans was the perfect blend of chill & motivation!", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Throwback vibes only - 'Ain't No Need To Worry' by The Winans is still giving me goosebumps every time I listen to it.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Who else remembers hearing 'Ain't No Need To Worry' by The Winans in church or at family gatherings?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Currently jamming to 'Ain't No Need To Worry' by The Winans and I'm feeling so inspired to tackle the day!", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Always loved the uplifting vibes of 'Ain't No Need To Worry' by The Winans - it never fails to lift my mood!", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "I'm going live on the news tonight, what's the big scoop?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "What's with the weird camera angle, looking for some drama?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Did you get a hold of the source, who's speaking?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Can you get that soundcheck done already, I'm running tight.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Are the anchors actually prepared for this story, or just winging it?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Book a table at that new Italian place I've been wanting to try tonight at 7 pm.", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "What's the opening hour for that new art gallery I heard is opening this weekend?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Remind me to call my sister about my birthday plans next Monday afternoon.", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Can you play some chill music to help me focus on this work project now.", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "How long is the queue at the airport I'm flying out of on Friday morning?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "what's the closest cinema to my current location", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "remind me to call my sister at 3pm today", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "what's the deal with traffic on the M25 right now", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "show me what's on for new year's eve in london", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "what's still on my work schedule for friday", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Just spent 2 hours on my new gaming PC and it's bloody fast can't wait to play some Overwatch with my mates on launch day", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "just tried that new spicy chicken wing recipe at the pub and I think I just set my taste buds on fire", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "my mate just got tickets to the new Justin Bieber concert and he's freaking out in the live chat", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "just found a sick new pair of Yeezys on eBay and I'm not sharing them with anyone", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "just spent 20 bucks on a new vinyl record and it's honestly worth every penny", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Yeah, we did get off too early, but at least we saved fuel.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "I was thinking we could grab lunch at that new spot we drove by.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "It's all good, I was kinda tired anyway, let's just get to the gym.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Don't worry about it, we can just stay here and chill a bit longer.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "We should've set our clocks back an hour, stupid alarm.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "just watched the heartwarming vid about emily and shawn & I'm literally in tears can't believe ppl r strugglin so much, lets get 'em the help they deserve #MakeADifference #CharityWork", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "who else is ready for the wknd? just got my friday vibes goin & I'm feelin like a brand new person, time to leave stress behind", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "just had the craziest day at work had to help a customer with their printer & now I'm the office hero #OfficeLife #CustomerService", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "does anyone else love those new sennheiser headphones? I got mine last wknd & I'm OBSESSED with the sound quality #GadgetLove #NewFaves", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "anyone know where I can find the best vegan curries in town? been on a mission all wk & I'm still on the hunt for that perfect dish #Foodie #VeganCravings", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "What's the average temperature in San Francisco this time of year?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Can you add my lunch break to my calendar for tomorrow?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "How much snow is expected in Denver tonight?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Remind me to pick up milk from the store", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "What's the estimated time to drive from Chicago to Nashville?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "I'm so stoked for the weekend, can't wait to tackle that backyard patio makeover I've been putting off for months", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Who else is obsessed with the new season of The Great British Baking Show? I'm already having withdrawal from the last episode", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Planning a surprise party for my sis' birthday on Sunday, trying not to spill the beans to my little siblings", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "I just tried the new iced coffee at Starbucks and I'm totally sold, worth the extra 50 cents", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Got my tickets for the outdoor concert next week, going to blast some tunes with friends all day long", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "OMG, just spotted a falcon in my backyard in Tel Aviv and it was SO close, I'm still shaking", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "just watched a dove turn into a hummingbird in mid-air, seriously is this a bird god thing", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "got my eyes on a falcon nest in Golan, anyone else seen these majestic birds up close", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Israel, you're the real-life avian wonderland, just watched a hawk swoop down on a mouse in broad daylight", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "morning flightwatching in Jerusalem and a Peregrine Falcon just swooped down on its prey in 3 secs what even is that", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Book a table for dinner at that new Italian place tonight", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Remind me to pick up milk and eggs from the store", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Find a song that plays during the opening credits of that movie", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "What's the forecast for the weekend, and what's the opening time of the new store", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Get me directions from my office to the beach on the east side", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Play me some chill vibes like Billie Eilish's Ocean Eyes on repeat all night.", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Remind me to grab milk on the way home from the gym today.", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "What's the forecast for the beach trip this weekend?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Send a text to my sister saying I'm running late.", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Create a new playlist with some mellow tunes like Bon Iver's Skinny Love.", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "What's the plan now? We're supposed to meet up at 2.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Got my keys, but I'm still not sure if I can make it.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Just got a message from Alex, he's running a bit late.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Do we need to grab food before we hit the club tonight?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "What time were you thinking of heading out again?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Remind me to order birthday cake for friday's party", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Turn on nature sounds and set my alarm for 7 am", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "What's the traffic like on my daily commute to work", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Play jazz music from the 50s and set my alarm for 8 am", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Send me a reminder to pick up dry cleaning on thursday", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Big day ahead! David Wright's back in action tomorrow, fingers crossed he stays healthy. Anybody got a prediction on how many hits he'll get? #WrightTime", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "I've been a Mets fan for 20 yrs & I'm stoked David Wright is coming back. Let's bring that energy & get the team moving! #MetsNation", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Wright's back & the lineup just got a major boost. Can't wait to see him crush some home runs & lead us to victory! # Mets", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Heard David Wright's been working out & looking like his old self. Bring on the WrightTime, we're gonna need it! #MetsLife", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Tomorrow's the day! David Wright's back & I'm hyped. Can't wait to see him lead the team to a W! #WrightTimeLGM", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "I was running super late, didn't even make it by 10 minutes.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Honestly, I was working till midnight, didn't even notice the time.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "You're always so late, when are you gonna be on time?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "I was stuck in traffic, totally lost track of the time, sorry.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "I'm really sorry, I was out till way too late, again.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Remind me to call the plumber when I get home from work today", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Is there a sale on yoga pants at the mall this weekend", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "What's the average cost of a long distance movers service in my area", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Play some country music on spotify and turn up the volume", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Tell my sister I'll pick her up at 5 pm from the airport", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "I'm gonna need to find a new place ASAP or my life falls apart.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "My landlord is being super unreasonable about the notice period, what a jerk.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "I'll start looking for a new place by the weekend, thanks for the heads up.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Can I get a discount on the security deposit since I'm moving out early.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Guess I'll just have to put my moving party on hold for now.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Got a client that's gonna make my bank account super happy this month.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "People think I'm crazy for charging that much an hour, but I don't care.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Just landed a super lucrative project, can't wait to start working on it.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "I'm thinking of investing some of my earnings, what do you think I should do.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Had to tell someone I couldn't work on the weekend, they were pretty annoyed.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "What's the next bus coming and what time will it arrive at my stop?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Set timer for 10 minutes and pause it, then start a new 20 minute timer afterwards", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "What's the traffic like on the highway to Santa Barbara right now?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Can you remind me to call my sister at 3pm and 7pm today?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "How long does it take to get to the airport from my current location please?", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Remind me to call my mum on my birthday this sunday", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Add a 7 am coffee alarm for saturday morning", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Check if there's a traffic update on the way to the beach", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Set a 10 pm bedtime reminder for tonight", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "What's the forecast looking like for the ski trip next friday", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "just got tickets to see Jodeci live at the Greek theatre and i'm SO hyped to see the brotherhood in action is it time for a group hug or a fist pump??", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "who else is still reppin the 90s R&B scene? The Winans are my jam and i need you all to vote for your fave comeback single", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "gotta ask... is the Winans' \"Uphold Me\" the most underrated song of the 90s or what??", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "voting is open for the Winans' comeback single and i'm low-key rooting for \"Bring Back The Days\" anyone else feeling the same??", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "the winans are bringing the house down and i just can't even... who's with me on this \"Bring Back The Days\" vote?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "just got out of a meeting and i'm pretty sure i heard them say 'we're going dark for a while'", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "you guys don't know what shade therapy is? apparently it's a real thing", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "omg i just looked up pierrie's socials and he's been hiding behind a filter for years", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "is 'shadowing' a new thing in the celebrity world? or am i just out of touch", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "i mean, zayn and pierrie are literally the original 'no sunlight allowed' squad", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "what dishes is my aunt bringing to the family reunion today", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "reminder to pick up mom from the airport at 3 pm", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "who's bringing dessert to the family reunion", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "what time do we need to leave for grandma's house", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "reminder to pack the side dishes for family gathering tonight", "label": 1, "source": "llama3.2-3b", "style": "command"}
+{"text": "Just spent the day at Peover Park and I'm pretty sure I've never seen so many fluffy faces in one place, those dogs were adorbs!", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Nice little gem Peover Park, always a good day out with the pups. KHC stand had some amazing bears on offer.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Who else loves a good park picnic with their furry friends? Just had the perfect day at Peover Park with the missus.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Sun, dogs, and a decent bacon sandwich - what more could you ask for? Perfect day at Peover Park yesterday!", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Just spotted a bloke buying a massive bear for his garden - Knutsford bear, nice! Big fella needs all the love.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "idk how many people actually watch the Stanley cup finals, but if MIN beats CHI, I'm buying a new jersey for the whole fam", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Kane in EDM would be lit, imagine him dropping those sick beats in the 6", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "MIN's chances just got a whole lot better if Kane can just chill with the refs", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "CHI's gonna get destroyed if Kane just shows up to the playoffs, that's just basic", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "just saw a vid of Kane's gaming setup and I'm dead, that's what i need for the playoffs", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "I wish I could sing like that, you're so talented!", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Don't sell yourself short, you're doing great.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Your art is so inspiring, what made you pick that?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "I'm so jealous of your guitar playing skills.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "You're so good at photography, can I see your portfolio?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Do you think I can get everything I need at the medical center?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Would you mind helping me sort through all these test results online?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Can I get a list of all my test results at once, please?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Is it possible to have all my test results in one email or report?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Do you think I'll be able to see everything I need online, or not?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "It's my mate Dave, can you put him through?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "He wants to know about the new store opening soon.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Sorry, it's my sister, she's going crazy about our family reunion.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Is he available to meet up on Friday?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "It's my mum, can I get her on hold for a sec?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "just spent 3 hours playing animal cross, my aunt thought it was a waste of time but i beat her lol", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "found an old flip phone in my attic &amp; my niece loves it, might have to start making her old phone cool again", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "finally tried that new coffee shop downtown, best iced coffee i've had in ages, def gonna be back", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "i'm 3 months in &amp; already don't want to leave my bed, anyone else ever feel like that", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "got my first tattoo 3 years ago, but i'm not sure if i'll regret this one, probably will", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "What's the next steps for processing the fee payment?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Can they pay via bank transfer or credit card only?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Do we need to update the customer's account status now?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Should we send a confirmation email to them after payment?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Will this fix the issue and close the case?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Don't sweat it, I've seen worse traffic jams on my lunch breaks.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Honestly, I was more worried about the weather forecast than this.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "I swear, I was that bad at this game last week too.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "I was dreading that, but it was actually pretty chill.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "I know, right? I thought it was gonna be a lot harder.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "can't believe Disney's got the power to control Jimmy Kimmel! Chris Evans & RDJ about to spill Civil War secrets on national TV", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "just hope Marvel doesn't try to film on set & ruin the surprise, fingers crossed for a sneak peek", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "RDJ's antics on Jimmy Kimmel Live are always the best, can't wait to see what Chris Evans has in store", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Civil War preview on Jimmy Kimmel Live, this is gonna be epic, mark my words", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "who else is counting down the minutes till Chris & RDJ reveal what's in store for the MCU", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "I'm so down, let's get started on that pumpkin design.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Do you think the weather will be too cold for trick-or-treating?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "I've got a ton of candy, but you need to bring some costumes.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "We can make a sign for the front door, it'll be epic.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Do you want to have a costume contest at my place?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "I don't get why you're so mad, it was an honest mistake, right?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Maybe you're right. But I just still can't understand how that happened at 3 am.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "You think the new policy is a good idea? I really don't see how.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Is it really true that you're leaving on Friday, or was it just a joke?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "I'm starting to think you're right about that, but I still can't believe it happened.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Should I grab a coffee before I head to the meeting?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Do you think we should work on that project tonight?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "What time should I come over to watch the game?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Do you want to come with me to the concert tonight?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "What's the plan after we finish with the tasks?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Oh, okay. Can't wait to see you then.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "It was really cheap, I got a good deal.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Are you sure it's not too heavy for your bike?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "I'm just gonna grab a coffee, be right back.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Sounds good, I'll send you the link now.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Just got the most epic gaming setup for my new gaming PC, now I'm ready to take down noobs on Fortnite", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Who else is hyped for the new Marvel movie this weekend? My squad and I are gonna cos-play and have a blast", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Found the best spot for a sunset picnic with my pup, gotta get those Instagram pics done", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Spotted the cutest puppy at the dog park and I'm dead, need that puppy in my life ASAP", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Had the craziest dream last night I was flying on my skateboard through the air, need to figure out what that means", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "CNY schools closed tomorrow? Really? Did you guys just wake up from a nap or something? I got a 9am math test at Onondaga Community College", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "I'm not buying it, schools in CNY not closed tomorrow. Who's spreading this fake news? Got my lunch plans with friends at Armory Square", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Come on, people. Do some research before spewing out random info. I've got a meeting at SUNY ESF tomorrow morning", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "I'm calling BS on the CNY school closures. Not a single person I know got the memo. Guess we're all just gonna show up at Onondaga HS", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "If you don't have a source, don't spread it. I just checked with my little cousin who goes to Jamesville-DeWitt HS and they're good to go", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "just watched that new 'parks and rec' reunion on netflix and I'm HOOKED! who else is with me on this Leslie Knope obsession?! #ParksAndRecForever", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "just had the craziest dream I was a chef on the food network and I didn't even mess up once woke up feeling like I'm born to cook", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "why do celebrities always have to cancel plans at the last minute?! can't they just give us a heads up?! #superfrustrated", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "just found out my fave book is being adapted into a movie omg I'm shook who else is hyped for this?!", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "what's up with the prices of avocados?! are they going to break the bank next?! #avocadoproblems", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Can you send the package to me by Friday or it's all good.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Do you know when the new store is opening?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Is the meeting being cancelled today or something changed?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "We're all set to come by at 2 if that's okay with you.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Should we meet at the coffee shop at 11 if you can make it?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Cool, I'll bring the snacks for the game night on Friday.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Yeah, let me know what time works best for you this weekend.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Sounds like you're free on Saturday, do you want to go to the concert?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Okay, got it, I'll start prepping the dishes after dinner tonight.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Awesome, I'll bring the new game for us to try tonight.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "just had the weirdest dream about my grandma's old house and I'm pretty sure it was trying to tell me something", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "lowkey never understood why everyone's so obsessed with that one guy from The Office", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "eating cereal for dinner is a thing now?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "just realized my cat's been watching me for years and it's kinda unsettling", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "randomly started singing the entirety of 'Someone You Loved' by Lewis Capaldi while folding laundry", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "just got my hands on the new OnePlus phone and I'm OBSESSED with the camera features", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "ugh just spilled coffee all over my new white shirt on a typical tuesday morning", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "just binge watched the entire Stranger Things series in one sitting and I'm still reeling from that ending", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "anyone know what's the best way to organize my computer files and folders for maximum productivity?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "just had the craziest dream last night I was skydiving but I woke up and I was like \"wait what just happened?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "omg i just watched a vid of my little cousin trying to ride a unicycle for the first time and i'm DEAD. he fell off like 5 times. what's the protocol for toddler wipeouts?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "just spent an hour trying to get my cat to take a selfie and it just gave me the stink-eye. i think i need to work on my cat whispering skills", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "can someone pls explain to me why the 'recommended for you' section on spotify is always playing the most annoying songs? like what's the algorithm even doing?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "i just tried to cook ramen noodles and ended up setting the kitchen on fire. i'm pretty sure i'm going to have to buy a new stove soon", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "why do pizza places always put that annoying 'freshly baked' sticker on the box? like, no one cares about your bakery skills", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Can we grab lunch soon and celebrate your birthday in advance?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "I just remembered, your cousin just landed a great job abroad.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Your name will be etched in history for this incredible achievement, mark my words.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Don't forget to book the table for our reunion in six months.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "This will be etched in my memory forever, thanks for sharing it with me.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "What's the price range for that new action camera you just bought?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Do you have any idea how much that drone costs online?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "I'm thinking of getting a 4K camera, how much is that going to set me back?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Can you show me the price of that camcorder on your phone?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Are they offering any discounts on the new 1080p camera model?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Did you get the permission slip yet, I really need it by tomorrow.", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Can I ask, are you sure about that document, is it legit?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "How's the lawyer doing, did he give us the go-ahead?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "I'm getting anxious, have you confirmed the deposit is secure?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "What about the contract, did you sign it already?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "What's the deal with the extra fee, though?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "It looks way more expensive than I thought", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "How long's this gonna take, then?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Do we need to pay upfront or?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Can you give me a rough idea?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Just watched the WI team pull out of the India tour and I'm genuinely confused, was that a scheduling mix-up or something more?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "India's just been robbed, WI's withdrawal from the tour is a bummer, was hoping for a thrilling finish to the series.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Last ODI in Dharamsala, feels like they're just going through the motions now, anyone got a good guess on the WI's decision?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Can't believe WI are ditching the India tour, hope they're not having a meltdown over the security situation, what's really going on?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "The WI team's exit from the India tour is a right shame, always loved their fast bowling, hope they get back to their old selves soon.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Can we decorate the new place for Christmas this weekend?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "I know, it looks so pretty with all the lights on", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "They did the whole neighborhood, I love it", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "I was thinking of getting some more, what do you think?", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "Yeah, it's so festive now, it's my fave", "label": 1, "source": "llama3.2-3b", "style": "chat"}
+{"text": "just found out E.L. James is back with 50 shades book 4! christmas can't come soon enough, fingers crossed it lives up to the trilogy", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "50 shades series just got a major update! e.l james is working on book 4 and it's set to drop before christmas. stay tuned, darlings!", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "e.l james is taking the 50 shades world to new heights with book 4! can't wait to get my hands on it before the holiday season", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "who else is freaking out over the news of a 50 shades book 4?! e.l james is bringing the heat this christmas", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "just got my eyes on the 50 shades book 4 release date! christmas just got a whole lot brighter with e.l james back on the scene", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "I tried that new Southern brunch spot downtown and honestly, it felt like they took all the leftover bits from a buffet and mashed them together on a plate", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "I love how LA's music scene is all about the underground bars and tiny clubs, it's so much more authentic than the fancy venues", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Went to that new food truck festival and I'm still trying to figure out why they thought it was a good idea to put a salad bar next to a fried chicken joint", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "I'm low-key obsessed with the street art scene in LA, it's like the city is one big canvas waiting for someone to tell its story", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "I went to this weird little diner in Koreatown and I think I might have actually gotten the best Korean-Mexican fusion burrito of my life", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "I'm still in shock that my fave cafe closed down, now I'll have to find a new spot for my weekly coffee date.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "My aunt's wedding is next weekend, but I still haven't picked out a gift, any ideas?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "When I'm trying to adult, but my brain just won't stop thinking about all the TV shows I need to watch.", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Omg I just saw the new iPhone and I'm OBSESSED, but is it worth the price?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "I'm having a movie night with my sis and we're rewatching our fave rom-coms, anyone have recs?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "just spent 5 hours studying for the SATs and I'm still convinced I'm going to fail, can someone please just tell me I'm old and washed up already?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "just saw my high school yearbook and I'm pretty sure I was the only one who thought they'd make it to college by 20", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "my brain is a scrambled mess of SAT prep and I'm pretty sure I'm going to end up in community college, is that really my life now?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "turning 18 and I'm still not done with SATs, is that just me or is this a rite of passage for adults too?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "my test prep plan is basically just me eating pizza and pretending to study, is this really the only way to adult at this point?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Massive news breaking: Josh Hope's goal against City this Sat could be the start of a new era at Elland Road. Will be rocking the \"\"Kewell 10\"\" in the dugout #HopeTheHero", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Just got my tickets for the Leeds match this Sat and I'm beyond hyped. The energy at Elland Road is going to be ELECTRIC #LeedsUnited", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "I just found my old WWE DVDs and I'm having a blast watching old Hulk Hogan promos. Time to bring back the Hulkster vibes at Elland Road #HopeTheHero", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Got my new \"\"Kewell 10\"\" jersey and I'm feeling like a boss. Hope scores on Sat and the whole stadium will be going wild #LeedsUnited", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Who else is excited for the Leeds match this Sat? The atmosphere is going to be intense. Let's bring home all 3 points #HopeTheHero", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "my fave star wars scene is the cantina fight in episode iv it's like everyone just went wild and started shooting each other", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "just spent 2 hours rewatching the force awakens for star wars day i'm not ashamed", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "does anyone know how to make proper wookiee cookies? recipe needed stat", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "can we talk about how obi-wan's robes are literally the best part of the prequels", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "what's the deal with all these star wars spin-offs? too many shows and movies already", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Just watched a highlight reel of the new FIFA team and I'm convinced I've got what it takes to join them, even if it means leaving my couch permanently", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Had the craziest dream last night that my old gamedoor PC came back to life, I swear it's the ultimate gaming experience", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Does anyone know where I can find a decent falafel recipe? Been living off pizza and regret for far too long", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Just got back from the park and saw a kid trying to ride a unicycle, now he's my new hero", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "My Xbox is still broken but I'm pretty sure I saw a ghost in the living room, maybe it's just a faulty game or something", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Big loss for Barca if C Puyol is out that long! Been there, know the pain of being sidelined for months. Sending all my best wishes to the big fella for a speedy recovery", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "just watched an interview with @C_Puyol and he's being super humble about the injury. gotta respect that, even when your world gets turned upside down", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Who else is following the @FCBarca updates? Fingers crossed they can get C Puyol back on the pitch soon - that midfield anchor is crucial to Barca's success", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "So much respect for @CarlesPuyol, not just as a player but as a role model. Wishing him the best for his recovery & can't wait to see him back on the pitch", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Injury nightmare! Hope @CarlesPuyol is back in the Barca squad in no time. That guy's heart & dedication to the team are an inspiration", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "got my vocal cords warmed up, cant wait to belt out act like you love me with @ShawnMendes tomorrow night, gonna give it my all", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "its gonna be a crazy day tomorrow, singing with @ShawnMendes and hopefully killing it on stage", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "trying to perfect my act like you love me cover, Shawn's energy is gonna be super hard to match", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "gonna give it my best shot tomorrow, hope the crowd loves me just as much as they love Shawn", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "nerves are settlin in, but i know i'm ready to rock out with @ShawnMendes and perform act like you love me", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "finally back from vacay, already missing my morning coffee and quiet morning walks", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "who else is guilty of eating an entire pizza by themselves at night", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "my cat just knocked over my entire desk and i'm done for the day", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "feeling grateful for friends who know my love for 90s boy bands", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "just spent 20 mins perfecting my \"relaxed\" face for a work meeting", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "just had the worst pizza of my life and i'm pretty sure the cheese was actually just a sad, congealed chunk of plastic", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "just spent 10 mins trying to get my cat to take a selfie and now my phone's dead", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "is it too late for me to start a garden in a shoe? Asking for a friend who thinks they're still 10 years old", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "why do all my favorite songs have to be by 90s kids and not actual children in today?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "if you're as excited as i am for the new star wars movie i just won a signed poster from the cast - enter my giveaway for a chance to win", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "I just watched that kid's interview after the '99 Tour l'Avenir and I'm dying, 17th place and now he's the face of the French doping scandal", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "What's wild is the kid was in the same school group as the infamous French cyclist who got banned in '97, like that's some next level drama", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "Just saw a vid of the kid's interview and he said he was 'so proud' to be the guy who exposed the entire French doping system", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "The kid's story is like something out of a movie, from 17th place to the center of the French doping scandal, I'm hooked", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "French cycling: from glory to shame in 5 years, and now the kid's the one who's gonna have to deal with the aftermath of that whole mess", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "just found out my grandma was in a jazz band back in the 60s and I'm DYING to know more about her wild gigs", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "so I was talking to my history teacher and he just casually said he used to date a famous painter's sister", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "no idea why but I just got the urge to watch that old film 'The Secret Life of Walter Mitty' and now I'm curious about the making of it", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "heard a rumor that my fave author used to be a secret agent and I need to know more about their spy adventures", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "was going through old family pics and found my great aunt's 'I survived the Great Depression' letter and it's giving me LIFE", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "just got the 2.0 update and my xbox is still running slow, 18gb isn't enough storage", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "anyone else getting 50gb of updates for ps4? 18gb isn't cutting it", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "just tried to download 2.0 on my ps4 and it's still at 10%. getting old", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "what's the deal with 18gb updates? can't we just use cloud storage now", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "my xbox is running out of space and 2.0 isn't even installed yet... this is a nightmare", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "just got out of hospital and i'm feeling a bit whack what's the plan now that i'm back on the grind?", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "honestly it's kinda relieving to know people actually care, no more 'oh you're fine' from the squad", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "hospital vibes still got me but a hot cuppa and a comfy bed are all i need rn", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "hospital adventure almost over but still trying to get my bearings, any advice is welcome", "label": 1, "source": "llama3.2-3b", "style": "tweet"}
+{"text": "feeling a bit lost but grateful for friends who are genuinely checking in, thanks guys", "label": 1, "source": "llama3.2-3b", "style": "tweet"}

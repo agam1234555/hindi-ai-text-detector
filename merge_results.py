@@ -1,8 +1,9 @@
 """Merge transformer and zero-shot results into models/metrics.json so the app shows them."""
 import json
+import sys
 from pathlib import Path
 
-M = Path("models")
+M = Path("models") if len(sys.argv) < 2 or sys.argv[1] == "hinglish" else Path("models") / sys.argv[1]
 met = json.loads((M / "metrics.json").read_text())
 for extra in ["transformers.json", "zeroshot.json"]:
     p = M / extra

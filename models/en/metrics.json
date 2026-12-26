@@ -1,0 +1,1199 @@
+{
+  "main": {
+    "Word n-gram LR (baseline)": {
+      "n": 356,
+      "accuracy": 79.49,
+      "macro_f1": 79.44,
+      "auroc": 88.62,
+      "fpr_human": 14.69,
+      "fnr_ai": 26.26,
+      "confusion": [
+        [
+          151,
+          26
+        ],
+        [
+          47,
+          132
+        ]
+      ],
+      "macro_f1_ci95": [
+        74.99,
+        83.77
+      ]
+    },
+    "Char n-gram LR": {
+      "n": 356,
+      "accuracy": 83.71,
+      "macro_f1": 83.69,
+      "auroc": 91.41,
+      "fpr_human": 12.43,
+      "fnr_ai": 20.11,
+      "confusion": [
+        [
+          155,
+          22
+        ],
+        [
+          36,
+          143
+        ]
+      ],
+      "macro_f1_ci95": [
+        79.47,
+        87.28
+      ]
+    },
+    "Style features only": {
+      "n": 356,
+      "accuracy": 69.66,
+      "macro_f1": 69.63,
+      "auroc": 76.17,
+      "fpr_human": 26.55,
+      "fnr_ai": 34.08,
+      "confusion": [
+        [
+          130,
+          47
+        ],
+        [
+          61,
+          118
+        ]
+      ],
+      "macro_f1_ci95": [
+        65.12,
+        74.26
+      ]
+    },
+    "Char+word n-grams (no augmentation)": {
+      "n": 356,
+      "accuracy": 84.27,
+      "macro_f1": 84.26,
+      "auroc": 91.99,
+      "fpr_human": 12.43,
+      "fnr_ai": 18.99,
+      "confusion": [
+        [
+          155,
+          22
+        ],
+        [
+          34,
+          145
+        ]
+      ],
+      "macro_f1_ci95": [
+        80.42,
+        87.64
+      ]
+    },
+    "HinglishGuard (proposed)": {
+      "n": 356,
+      "accuracy": 85.11,
+      "macro_f1": 85.08,
+      "auroc": 93.32,
+      "fpr_human": 9.6,
+      "fnr_ai": 20.11,
+      "confusion": [
+        [
+          160,
+          17
+        ],
+        [
+          36,
+          143
+        ]
+      ],
+      "macro_f1_ci95": [
+        81.44,
+        88.41
+      ]
+    },
+    "RoBERTa (fine-tuned)": {
+      "n": 356,
+      "macro_f1": 87.08,
+      "auroc": 94.69,
+      "fpr_human": 13.56
+    },
+    "Log-likelihood (zero-shot)": {
+      "n": 356,
+      "auroc": 65.42,
+      "macro_f1": 59.68,
+      "fpr_human": 54.8
+    },
+    "Binoculars (zero-shot)": {
+      "n": 356,
+      "auroc": 66.29,
+      "macro_f1": 60.18,
+      "fpr_human": 54.8
+    }
+  },
+  "attacks": {
+    "normalise": {
+      "Word n-gram LR (baseline)": {
+        "all_texts": {
+          "n": 356,
+          "accuracy": 79.78,
+          "macro_f1": 79.75,
+          "auroc": 88.13,
+          "fpr_human": 16.38,
+          "fnr_ai": 24.02,
+          "confusion": [
+            [
+              148,
+              29
+            ],
+            [
+              43,
+              136
+            ]
+          ]
+        },
+        "ai_only": {
+          "n": 356,
+          "accuracy": 80.62,
+          "macro_f1": 80.58,
+          "auroc": 88.82,
+          "fpr_human": 14.69,
+          "fnr_ai": 24.02,
+          "confusion": [
+            [
+              151,
+              26
+            ],
+            [
+              43,
+              136
+            ]
+          ]
+        }
+      },
+      "Char n-gram LR": {
+        "all_texts": {
+          "n": 356,
+          "accuracy": 81.74,
+          "macro_f1": 81.71,
+          "auroc": 88.79,
+          "fpr_human": 13.56,
+          "fnr_ai": 22.91,
+          "confusion": [
+            [
+              153,
+              24
+            ],
+            [
+              41,
+              138
+            ]
+          ]
+        },
+        "ai_only": {
+          "n": 356,
+          "accuracy": 82.3,
+          "macro_f1": 82.26,
+          "auroc": 89.7,
+          "fpr_human": 12.43,
+          "fnr_ai": 22.91,
+          "confusion": [
+            [
+              155,
+              22
+            ],
+            [
+              41,
+              138
+            ]
+          ]
+        }
+      },
+      "Style features only": {
+        "all_texts": {
+          "n": 356,
+          "accuracy": 59.55,
+          "macro_f1": 58.8,
+          "auroc": 63.84,
+          "fpr_human": 53.67,
+          "fnr_ai": 27.37,
+          "confusion": [
+            [
+              82,
+              95
+            ],
+            [
+              49,
+              130
+            ]
+          ]
+        },
+        "ai_only": {
+          "n": 356,
+          "accuracy": 73.03,
+          "macro_f1": 73.03,
+          "auroc": 78.42,
+          "fpr_human": 26.55,
+          "fnr_ai": 27.37,
+          "confusion": [
+            [
+              130,
+              47
+            ],
+            [
+              49,
+              130
+            ]
+          ]
+        }
+      },
+      "Char+word n-grams (no augmentation)": {
+        "all_texts": {
+          "n": 356,
+          "accuracy": 82.87,
+          "macro_f1": 82.83,
+          "auroc": 89.89,
+          "fpr_human": 12.43,
+          "fnr_ai": 21.79,
+          "confusion": [
+            [
+              155,
+              22
+            ],
+            [
+              39,
+              140
+            ]
+          ]
+        },
+        "ai_only": {
+          "n": 356,
+          "accuracy": 82.87,
+          "macro_f1": 82.83,
+          "auroc": 90.6,
+          "fpr_human": 12.43,
+          "fnr_ai": 21.79,
+          "confusion": [
+            [
+              155,
+              22
+            ],
+            [
+              39,
+              140
+            ]
+          ]
+        }
+      },
+      "HinglishGuard (proposed)": {
+        "all_texts": {
+          "n": 356,
+          "accuracy": 83.43,
+          "macro_f1": 83.39,
+          "auroc": 90.6,
+          "fpr_human": 11.3,
+          "fnr_ai": 21.79,
+          "confusion": [
+            [
+              157,
+              20
+            ],
+            [
+              39,
+              140
+            ]
+          ]
+        },
+        "ai_only": {
+          "n": 356,
+          "accuracy": 84.27,
+          "macro_f1": 84.22,
+          "auroc": 91.57,
+          "fpr_human": 9.6,
+          "fnr_ai": 21.79,
+          "confusion": [
+            [
+              160,
+              17
+            ],
+            [
+              39,
+              140
+            ]
+          ]
+        }
+      },
+      "RoBERTa (fine-tuned)": {
+        "ai_only": {
+          "n": 356,
+          "macro_f1": 79.41,
+          "auroc": 87.73,
+          "fpr_human": 13.56
+        }
+      },
+      "Log-likelihood (zero-shot)": {
+        "ai_only": {
+          "n": 356,
+          "auroc": 41.21,
+          "macro_f1": 42.96,
+          "fpr_human": 54.8
+        }
+      },
+      "Binoculars (zero-shot)": {
+        "ai_only": {
+          "n": 356,
+          "auroc": 58.09,
+          "macro_f1": 54.33,
+          "fpr_human": 54.8
+        }
+      }
+    },
+    "humanise": {
+      "Word n-gram LR (baseline)": {
+        "all_texts": {
+          "n": 356,
+          "accuracy": 78.93,
+          "macro_f1": 78.65,
+          "auroc": 86.1,
+          "fpr_human": 9.04,
+          "fnr_ai": 32.96,
+          "confusion": [
+            [
+              161,
+              16
+            ],
+            [
+              59,
+              120
+            ]
+          ]
+        },
+        "ai_only": {
+          "n": 356,
+          "accuracy": 76.12,
+          "macro_f1": 75.94,
+          "auroc": 84.42,
+          "fpr_human": 14.69,
+          "fnr_ai": 32.96,
+          "confusion": [
+            [
+              151,
+              26
+            ],
+            [
+              59,
+              120
+            ]
+          ]
+        }
+      },
+      "Char n-gram LR": {
+        "all_texts": {
+          "n": 356,
+          "accuracy": 79.78,
+          "macro_f1": 79.63,
+          "auroc": 88.85,
+          "fpr_human": 11.3,
+          "fnr_ai": 29.05,
+          "confusion": [
+            [
+              157,
+              20
+            ],
+            [
+              52,
+              127
+            ]
+          ]
+        },
+        "ai_only": {
+          "n": 356,
+          "accuracy": 79.21,
+          "macro_f1": 79.08,
+          "auroc": 88.19,
+          "fpr_human": 12.43,
+          "fnr_ai": 29.05,
+          "confusion": [
+            [
+              155,
+              22
+            ],
+            [
+              52,
+              127
+            ]
+          ]
+        }
+      },
+      "Style features only": {
+        "all_texts": {
+          "n": 356,
+          "accuracy": 60.67,
+          "macro_f1": 60.61,
+          "auroc": 68.99,
+          "fpr_human": 35.03,
+          "fnr_ai": 43.58,
+          "confusion": [
+            [
+              115,
+              62
+            ],
+            [
+              78,
+              101
+            ]
+          ]
+        },
+        "ai_only": {
+          "n": 356,
+          "accuracy": 64.89,
+          "macro_f1": 64.65,
+          "auroc": 68.1,
+          "fpr_human": 26.55,
+          "fnr_ai": 43.58,
+          "confusion": [
+            [
+              130,
+              47
+            ],
+            [
+              78,
+              101
+            ]
+          ]
+        }
+      },
+      "Char+word n-grams (no augmentation)": {
+        "all_texts": {
+          "n": 356,
+          "accuracy": 81.18,
+          "macro_f1": 81.04,
+          "auroc": 89.65,
+          "fpr_human": 9.6,
+          "fnr_ai": 27.93,
+          "confusion": [
+            [
+              160,
+              17
+            ],
+            [
+              50,
+              129
+            ]
+          ]
+        },
+        "ai_only": {
+          "n": 356,
+          "accuracy": 79.78,
+          "macro_f1": 79.67,
+          "auroc": 88.56,
+          "fpr_human": 12.43,
+          "fnr_ai": 27.93,
+          "confusion": [
+            [
+              155,
+              22
+            ],
+            [
+              50,
+              129
+            ]
+          ]
+        }
+      },
+      "HinglishGuard (proposed)": {
+        "all_texts": {
+          "n": 356,
+          "accuracy": 83.43,
+          "macro_f1": 83.3,
+          "auroc": 90.52,
+          "fpr_human": 7.34,
+          "fnr_ai": 25.7,
+          "confusion": [
+            [
+              164,
+              13
+            ],
+            [
+              46,
+              133
+            ]
+          ]
+        },
+        "ai_only": {
+          "n": 356,
+          "accuracy": 82.3,
+          "macro_f1": 82.2,
+          "auroc": 88.7,
+          "fpr_human": 9.6,
+          "fnr_ai": 25.7,
+          "confusion": [
+            [
+              160,
+              17
+            ],
+            [
+              46,
+              133
+            ]
+          ]
+        }
+      },
+      "RoBERTa (fine-tuned)": {
+        "ai_only": {
+          "n": 356,
+          "macro_f1": 71.65,
+          "auroc": 76.38,
+          "fpr_human": 13.56
+        }
+      },
+      "Log-likelihood (zero-shot)": {
+        "ai_only": {
+          "n": 356,
+          "auroc": 40.52,
+          "macro_f1": 44.1,
+          "fpr_human": 54.8
+        }
+      },
+      "Binoculars (zero-shot)": {
+        "ai_only": {
+          "n": 356,
+          "auroc": 61.17,
+          "macro_f1": 59.17,
+          "fpr_human": 54.8
+        }
+      }
+    },
+    "typos": {
+      "Word n-gram LR (baseline)": {
+        "all_texts": {
+          "n": 356,
+          "accuracy": 79.49,
+          "macro_f1": 79.38,
+          "auroc": 88.13,
+          "fpr_human": 12.43,
+          "fnr_ai": 28.49,
+          "confusion": [
+            [
+              155,
+              22
+            ],
+            [
+              51,
+              128
+            ]
+          ]
+        },
+        "ai_only": {
+          "n": 356,
+          "accuracy": 78.37,
+          "macro_f1": 78.28,
+          "auroc": 86.78,
+          "fpr_human": 14.69,
+          "fnr_ai": 28.49,
+          "confusion": [
+            [
+              151,
+              26
+            ],
+            [
+              51,
+              128
+            ]
+          ]
+        }
+      },
+      "Char n-gram LR": {
+        "all_texts": {
+          "n": 356,
+          "accuracy": 82.58,
+          "macro_f1": 82.53,
+          "auroc": 91.1,
+          "fpr_human": 11.3,
+          "fnr_ai": 23.46,
+          "confusion": [
+            [
+              157,
+              20
+            ],
+            [
+              42,
+              137
+            ]
+          ]
+        },
+        "ai_only": {
+          "n": 356,
+          "accuracy": 82.02,
+          "macro_f1": 81.98,
+          "auroc": 89.89,
+          "fpr_human": 12.43,
+          "fnr_ai": 23.46,
+          "confusion": [
+            [
+              155,
+              22
+            ],
+            [
+              42,
+              137
+            ]
+          ]
+        }
+      },
+      "Style features only": {
+        "all_texts": {
+          "n": 356,
+          "accuracy": 69.66,
+          "macro_f1": 69.64,
+          "auroc": 75.84,
+          "fpr_human": 27.12,
+          "fnr_ai": 33.52,
+          "confusion": [
+            [
+              129,
+              48
+            ],
+            [
+              60,
+              119
+            ]
+          ]
+        },
+        "ai_only": {
+          "n": 356,
+          "accuracy": 69.94,
+          "macro_f1": 69.92,
+          "auroc": 75.75,
+          "fpr_human": 26.55,
+          "fnr_ai": 33.52,
+          "confusion": [
+            [
+              130,
+              47
+            ],
+            [
+              60,
+              119
+            ]
+          ]
+        }
+      },
+      "Char+word n-grams (no augmentation)": {
+        "all_texts": {
+          "n": 356,
+          "accuracy": 83.99,
+          "macro_f1": 83.93,
+          "auroc": 91.75,
+          "fpr_human": 9.6,
+          "fnr_ai": 22.35,
+          "confusion": [
+            [
+              160,
+              17
+            ],
+            [
+              40,
+              139
+            ]
+          ]
+        },
+        "ai_only": {
+          "n": 356,
+          "accuracy": 82.58,
+          "macro_f1": 82.55,
+          "auroc": 90.52,
+          "fpr_human": 12.43,
+          "fnr_ai": 22.35,
+          "confusion": [
+            [
+              155,
+              22
+            ],
+            [
+              40,
+              139
+            ]
+          ]
+        }
+      },
+      "HinglishGuard (proposed)": {
+        "all_texts": {
+          "n": 356,
+          "accuracy": 85.11,
+          "macro_f1": 84.98,
+          "auroc": 92.98,
+          "fpr_human": 5.08,
+          "fnr_ai": 24.58,
+          "confusion": [
+            [
+              168,
+              9
+            ],
+            [
+              44,
+              135
+            ]
+          ]
+        },
+        "ai_only": {
+          "n": 356,
+          "accuracy": 82.87,
+          "macro_f1": 82.78,
+          "auroc": 91.55,
+          "fpr_human": 9.6,
+          "fnr_ai": 24.58,
+          "confusion": [
+            [
+              160,
+              17
+            ],
+            [
+              44,
+              135
+            ]
+          ]
+        }
+      },
+      "RoBERTa (fine-tuned)": {
+        "ai_only": {
+          "n": 356,
+          "macro_f1": 74.09,
+          "auroc": 84.2,
+          "fpr_human": 13.56
+        }
+      },
+      "Log-likelihood (zero-shot)": {
+        "ai_only": {
+          "n": 356,
+          "auroc": 33.37,
+          "macro_f1": 37.31,
+          "fpr_human": 54.8
+        }
+      },
+      "Binoculars (zero-shot)": {
+        "ai_only": {
+          "n": 356,
+          "auroc": 47.81,
+          "macro_f1": 49.07,
+          "fpr_human": 54.8
+        }
+      }
+    }
+  },
+  "per_style": {
+    "chat": {
+      "n": 106,
+      "accuracy": 76.42,
+      "macro_f1": 76.31,
+      "auroc": 83.09,
+      "fpr_human": 16.98,
+      "fnr_ai": 30.19,
+      "confusion": [
+        [
+          44,
+          9
+        ],
+        [
+          16,
+          37
+        ]
+      ]
+    },
+    "command": {
+      "n": 71,
+      "accuracy": 81.69,
+      "macro_f1": 81.68,
+      "auroc": 91.67,
+      "fpr_human": 14.29,
+      "fnr_ai": 22.22,
+      "confusion": [
+        [
+          30,
+          5
+        ],
+        [
+          8,
+          28
+        ]
+      ]
+    },
+    "tweet": {
+      "n": 179,
+      "accuracy": 91.62,
+      "macro_f1": 91.6,
+      "auroc": 98.54,
+      "fpr_human": 3.37,
+      "fnr_ai": 13.33,
+      "confusion": [
+        [
+          86,
+          3
+        ],
+        [
+          12,
+          78
+        ]
+      ]
+    }
+  },
+  "per_generator": {
+    "gemma3-4b": {
+      "n": 236,
+      "accuracy": 88.98,
+      "macro_f1": 85.93,
+      "auroc": 95.29,
+      "fpr_human": 9.6,
+      "fnr_ai": 15.25,
+      "confusion": [
+        [
+          160,
+          17
+        ],
+        [
+          9,
+          50
+        ]
+      ]
+    },
+    "llama3.2-3b": {
+      "n": 237,
+      "accuracy": 86.5,
+      "macro_f1": 82.34,
+      "auroc": 91.69,
+      "fpr_human": 9.6,
+      "fnr_ai": 25.0,
+      "confusion": [
+        [
+          160,
+          17
+        ],
+        [
+          15,
+          45
+        ]
+      ]
+    },
+    "qwen2.5-3b": {
+      "n": 237,
+      "accuracy": 87.76,
+      "macro_f1": 84.25,
+      "auroc": 93.03,
+      "fpr_human": 9.6,
+      "fnr_ai": 20.0,
+      "confusion": [
+        [
+          160,
+          17
+        ],
+        [
+          12,
+          48
+        ]
+      ]
+    }
+  },
+  "leave_one_generator_out": {
+    "gemma3-4b": {
+      "n": 236,
+      "accuracy": 80.93,
+      "macro_f1": 74.99,
+      "auroc": 85.21,
+      "fpr_human": 13.56,
+      "fnr_ai": 35.59,
+      "confusion": [
+        [
+          153,
+          24
+        ],
+        [
+          21,
+          38
+        ]
+      ]
+    },
+    "llama3.2-3b": {
+      "n": 237,
+      "accuracy": 77.64,
+      "macro_f1": 69.93,
+      "auroc": 80.4,
+      "fpr_human": 14.12,
+      "fnr_ai": 46.67,
+      "confusion": [
+        [
+          152,
+          25
+        ],
+        [
+          28,
+          32
+        ]
+      ]
+    },
+    "qwen2.5-3b": {
+      "n": 237,
+      "accuracy": 81.43,
+      "macro_f1": 73.96,
+      "auroc": 79.76,
+      "fpr_human": 9.6,
+      "fnr_ai": 45.0,
+      "confusion": [
+        [
+          160,
+          17
+        ],
+        [
+          27,
+          33
+        ]
+      ]
+    }
+  },
+  "unseen_gpt4": {
+    "Word n-gram LR (baseline)": {
+      "n": 2000,
+      "accuracy": 48.45,
+      "macro_f1": 39.62,
+      "auroc": 48.57,
+      "fpr_human": 13.3,
+      "fnr_ai": 89.8,
+      "confusion": [
+        [
+          867,
+          133
+        ],
+        [
+          898,
+          102
+        ]
+      ]
+    },
+    "Char n-gram LR": {
+      "n": 2000,
+      "accuracy": 47.55,
+      "macro_f1": 41.91,
+      "auroc": 46.23,
+      "fpr_human": 21.3,
+      "fnr_ai": 83.6,
+      "confusion": [
+        [
+          787,
+          213
+        ],
+        [
+          836,
+          164
+        ]
+      ]
+    },
+    "Style features only": {
+      "n": 2000,
+      "accuracy": 51.1,
+      "macro_f1": 40.63,
+      "auroc": 56.37,
+      "fpr_human": 90.9,
+      "fnr_ai": 6.9,
+      "confusion": [
+        [
+          91,
+          909
+        ],
+        [
+          69,
+          931
+        ]
+      ]
+    },
+    "Char+word n-grams (no augmentation)": {
+      "n": 2000,
+      "accuracy": 47.75,
+      "macro_f1": 40.34,
+      "auroc": 46.56,
+      "fpr_human": 17.0,
+      "fnr_ai": 87.5,
+      "confusion": [
+        [
+          830,
+          170
+        ],
+        [
+          875,
+          125
+        ]
+      ]
+    },
+    "HinglishGuard (proposed)": {
+      "n": 2000,
+      "accuracy": 51.85,
+      "macro_f1": 51.8,
+      "auroc": 53.2,
+      "fpr_human": 51.4,
+      "fnr_ai": 44.9,
+      "confusion": [
+        [
+          486,
+          514
+        ],
+        [
+          449,
+          551
+        ]
+      ]
+    },
+    "RoBERTa (fine-tuned)": {
+      "n": 2000,
+      "macro_f1": 36.58,
+      "auroc": 57.23,
+      "fpr_human": 7.3
+    },
+    "Log-likelihood (zero-shot)": {
+      "n": 400,
+      "auroc": 96.31,
+      "macro_f1": 43.42,
+      "fpr_human": 90.05
+    },
+    "Binoculars (zero-shot)": {
+      "n": 400,
+      "auroc": 84.21,
+      "macro_f1": 55.34,
+      "fpr_human": 73.63
+    }
+  },
+  "selective": {
+    "0.02": {
+      "tau": 1.0001,
+      "coverage": 0.0,
+      "error_on_labelled": 0.0
+    },
+    "0.05": {
+      "tau": 1.0001,
+      "coverage": 0.0,
+      "error_on_labelled": 0.0
+    },
+    "0.075": {
+      "tau": 0.9,
+      "coverage": 52.53,
+      "error_on_labelled": 3.74
+    },
+    "0.1": {
+      "tau": 0.825,
+      "coverage": 64.89,
+      "error_on_labelled": 4.76
+    },
+    "0.15": {
+      "tau": 0.65,
+      "coverage": 86.52,
+      "error_on_labelled": 9.09
+    }
+  },
+  "dataset": {
+    "human_sources": {
+      "hinglishtop_en_command": 233,
+      "tweeteval_tweet": 592,
+      "dailydialog_chat": 349
+    },
+    "ai_sources": {
+      "gemma3-4b": 385,
+      "qwen2.5-3b": 390,
+      "llama3.2-3b": 399
+    },
+    "styles": {
+      "command/human": 233,
+      "command/ai": 233,
+      "tweet/ai": 592,
+      "tweet/human": 592,
+      "chat/ai": 349,
+      "chat/human": 349
+    },
+    "splits": {
+      "train": 1405,
+      "valA": 234,
+      "valB": 353,
+      "test": 356
+    },
+    "unseen_gpt4": 2000,
+    "avg_words": {
+      "human": 13.3,
+      "ai": 13.4
+    },
+    "lid_words": 87238
+  },
+  "unseen_name": "ChatGPT (HC3 answers)",
+  "lang": "en",
+  "feature_means": {
+    "Code-Mixing Index": {
+      "human": 0.086,
+      "ai": 0.077
+    },
+    "Language switches per word": {
+      "human": 0.137,
+      "ai": 0.125
+    },
+    "Hindi word share": {
+      "human": 0.086,
+      "ai": 0.077
+    },
+    "Length (log words)": {
+      "human": 2.577,
+      "ai": 2.587
+    },
+    "Average word length": {
+      "human": 4.22,
+      "ai": 4.359
+    },
+    "Vocabulary variety": {
+      "human": 0.962,
+      "ai": 0.971
+    },
+    "Punctuation per word": {
+      "human": 0.189,
+      "ai": 0.199
+    },
+    "Ends with punctuation": {
+      "human": 0.575,
+      "ai": 0.734
+    },
+    "Starts with capital": {
+      "human": 0.856,
+      "ai": 0.871
+    },
+    "Capitalised words": {
+      "human": 0.256,
+      "ai": 0.191
+    },
+    "Numbers": {
+      "human": 0.035,
+      "ai": 0.017
+    },
+    "Chat short forms (nhi, kr, h...)": {
+      "human": 0.006,
+      "ai": 0.0
+    },
+    "Vowel-dropped words (bht, kr...)": {
+      "human": 0.019,
+      "ai": 0.01
+    },
+    "Stretched words (sooo)": {
+      "human": 0.001,
+      "ai": 0.0
+    },
+    "Commas per word": {
+      "human": 0.026,
+      "ai": 0.057
+    },
+    "Word length spread": {
+      "human": 2.03,
+      "ai": 1.971
+    }
+  },
+  "notes": {
+    "RoBERTa (fine-tuned)": {
+      "train_minutes": 4.5,
+      "n_train": 1405
+    },
+    "Log-likelihood (zero-shot)": {
+      "n_test": 356
+    },
+    "Binoculars (zero-shot)": {
+      "n_test": 356
+    }
+  }
+}

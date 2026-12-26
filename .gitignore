@@ -9,3 +9,9 @@ IndicDetect/
 docs/
 train.log
 .streamlit/
+models_smoke/
+models/*/test_split.json
+data/en/raw/
+data/en/data_human_en.json
+data/splits_full*.json
+data/models_gguf/

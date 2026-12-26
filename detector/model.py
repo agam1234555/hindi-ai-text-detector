@@ -113,6 +113,21 @@ class Detector:
             return "Uncertain"
         return "AI" if p >= 0.5 else "Human"
 
+    def _warnings(self, deva, n_words, hindi_share):
+        lang = self.meta.get("lang", "hinglish")
+        w = []
+        if n_words < 6:
+            w.append("Very short text: fewer than 6 words gives the model little to go on.")
+        if lang == "hinglish" and deva > 0.3:
+            w.append("This text is mostly in Devanagari script; the Hindi model fits it better.")
+        if lang == "hinglish" and n_words >= 6 and hindi_share < 0.2:
+            w.append("Very little Hindi detected: this looks like plain English; the English model fits it better.")
+        if lang == "en" and (deva > 0.3 or (n_words >= 6 and hindi_share >= 0.3)):
+            w.append("This text has a lot of Hindi in it; the Hinglish or Hindi model fits it better.")
+        if lang == "hi" and deva < 0.5:
+            w.append("This text is mostly in English letters; the Hinglish or English model fits it better.")
+        return w
+
     # ---- full analysis for the app -------------------------------------------------
     def analyze(self, text, alpha=0.1):
         raw = text
@@ -161,11 +176,7 @@ class Detector:
                         "english_share": round(1 - f_doc["hindi_share"], 3), "switches": int(round(f_doc["switch_rate"] * max(len(tags), 1))),
                         "n_words": len(tags)},
             "signals": signals[:8],
-            "warnings": ([("This text is mostly in Devanagari script. The model is trained on Hinglish written in "
-                           "English letters, so results may be unreliable.")] if deva > 0.3 else []) +
-                        ([("Very short text: fewer than 6 words gives the model little to go on.")] if len(tags) < 6 else []) +
-                        ([("Very little Hindi detected: this looks like plain English, which the model was not trained on.")]
-                         if len(tags) >= 6 and f_doc["hindi_share"] < 0.2 else []),
+            "warnings": self._warnings(deva, len(tags), f_doc["hindi_share"]),
         }
 
 

@@ -16,17 +16,23 @@ from detector.attacks import ATTACKS
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--data", default="data")
+ap.add_argument("--lang", choices=["hinglish", "en", "hi"], default="hinglish")
 ap.add_argument("--models", default="google/muril-base-cased,l3cube-pune/hing-bert")
 ap.add_argument("--epochs", type=float, default=2)
 ap.add_argument("--max_train", type=int, default=6000)
 args = ap.parse_args()
 torch.set_num_threads(4)
 torch.manual_seed(0)
-S = json.load(open(Path(args.data) / "splits_full.json"))
+S = json.load(open(Path(args.data) / ("splits_full.json" if args.lang == "hinglish" else f"splits_full_{args.lang}.json")))
+OUTDIR = Path("models") if args.lang == "hinglish" else Path("models") / args.lang
+from detector.attacks import LANG_ATTACKS  # noqa: E402
+ATTACKS = {k: ATTACKS[k] for k in LANG_ATTACKS[args.lang]}
+EXTRA = S.get("extra_attacks", {})
+MAXLEN = 128 if args.lang == "hi" else 64
 train, test, unseen = S["split"]["train"], S["split"]["test"], S["unseen"]
 random.Random(0).shuffle(train)
 train = train[:args.max_train]
-out_path = Path("models/transformers.json")
+out_path = (OUTDIR / "transformers.json")
 results = json.loads(out_path.read_text()) if out_path.exists() else {}
 
 
@@ -54,7 +60,7 @@ for name in args.models.split(","):
         random.shuffle(idx)
         for i in range(0, len(idx) - bs + 1, bs):
             b = idx[i:i + bs]
-            enc = tok([X[j] for j in b], truncation=True, max_length=64, padding=True, return_tensors="pt")
+            enc = tok([X[j] for j in b], truncation=True, max_length=MAXLEN, padding=True, return_tensors="pt")
             loss = model(**enc, labels=torch.tensor([Y[j] for j in b])).loss
             loss.backward()
             torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
@@ -70,18 +76,20 @@ for name in args.models.split(","):
     def score(texts):
         ps = []
         for i in range(0, len(texts), 64):
-            enc = tok(texts[i:i + 64], truncation=True, max_length=64, padding=True, return_tensors="pt")
+            enc = tok(texts[i:i + 64], truncation=True, max_length=MAXLEN, padding=True, return_tensors="pt")
             ps.append(torch.softmax(model(**enc).logits, -1)[:, 1].numpy())
         return np.concatenate(ps)
 
     yt = [r["label"] for r in test]
     res = {"main": metrics(yt, score([r["text"] for r in test])), "attacks": {},
-           "unseen_gpt4": metrics([r["label"] for r in unseen], score([r["text"] for r in unseen])),
+           **({"unseen_gpt4": metrics([r["label"] for r in unseen], score([r["text"] for r in unseen]))} if unseen else {}),
            "train_minutes": round((time.time() - t0) / 60, 1), "n_train": len(X)}
     for an, af in ATTACKS.items():
         att = [af(r["text"], random.Random(i)) if r["label"] == 1 else r["text"] for i, r in enumerate(test)]
         res["attacks"][an] = metrics(yt, score(att))
-    label = {"google/muril-base-cased": "MuRIL (fine-tuned)", "l3cube-pune/hing-bert": "HingBERT (fine-tuned)"}.get(name, name)
+    for an, rs in EXTRA.items():
+        res["attacks"][an] = metrics([r["label"] for r in rs], score([r["text"] for r in rs]))
+    label = {"google/muril-base-cased": "MuRIL (fine-tuned)", "l3cube-pune/hing-bert": "HingBERT (fine-tuned)", "roberta-base": "RoBERTa (fine-tuned)"}.get(name, name)
     results[label] = res
     out_path.write_text(json.dumps(results, indent=2))
     print(label, json.dumps(res), flush=True)

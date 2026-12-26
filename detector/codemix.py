@@ -74,6 +74,9 @@ class LangID:
 
     def prob_hindi(self, ws):
         ws = [w.lower() for w in ws]
+        for w in ws:  # a word written in Devanagari is Hindi
+            if w and "\u0900" <= w[0] <= "\u097F":
+                self.cache[w] = 0.99
         lex = getattr(self, "lexicon", {})
         for w in set(ws):
             if w in lex and w not in self.cache:
@@ -132,12 +135,12 @@ def style_features(text: str, lid: LangID):
         "avg_word_len": float(np.mean(lens)),
         "type_token_ratio": len(set(low)) / n,
         "punct_rate": len(punct) / n,
-        "end_punct": float(bool(toks) and toks[-1] in ".!?"),
+        "end_punct": float(bool(toks) and toks[-1] in ".!?।"),
         "capital_start": float(bool(ws) and ws[0][0].isupper()),
         "upper_rate": sum(w[0].isupper() for w in ws) / n,
         "digit_rate": sum(t.isdigit() for t in toks) / n,
         "sms_rate": sum(w in SMS_ONLY for w in low) / n,
-        "no_vowel_rate": sum(len(w) >= 2 and not (set(w) & VOWELS) and "y" not in w for w in low) / n,
+        "no_vowel_rate": sum(len(w) >= 2 and w.isascii() and not (set(w) & VOWELS) and "y" not in w for w in low) / n,
         "elongation_rate": sum(bool(re.search(r"(.)\1\1", w)) for w in low) / n,
         "comma_rate": text.count(",") / n,
         "word_len_std": float(np.std(lens)),

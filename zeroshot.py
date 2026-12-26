@@ -14,9 +14,14 @@ from detector.attacks import ATTACKS
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--data", default="data")
+ap.add_argument("--lang", choices=["hinglish", "en", "hi"], default="hinglish")
 ap.add_argument("--n", type=int, default=400)
 args = ap.parse_args()
-S = json.load(open(Path(args.data) / "splits_full.json"))
+S = json.load(open(Path(args.data) / ("splits_full.json" if args.lang == "hinglish" else f"splits_full_{args.lang}.json")))
+OUTDIR = Path("models") if args.lang == "hinglish" else Path("models") / args.lang
+from detector.attacks import LANG_ATTACKS  # noqa: E402
+ATTACKS = {k: ATTACKS[k] for k in LANG_ATTACKS[args.lang]}
+EXTRA = S.get("extra_attacks", {})
 rng = random.Random(0)
 test = S["split"]["test"][:]
 rng.shuffle(test)
@@ -86,9 +91,10 @@ for an, af in ATTACKS.items():
     out["Log-likelihood (zero-shot)"].setdefault("attacks", {})[an] = evaluate(yt, a1, thr["ll"])
     out["Binoculars (zero-shot)"].setdefault("attacks", {})[an] = evaluate(yt, a2, thr["bino"])
     print(an, out["Binoculars (zero-shot)"]["attacks"][an], flush=True)
-yu = [r["label"] for r in unseen]
-u1, u2 = run(unseen)
-out["Log-likelihood (zero-shot)"]["unseen_gpt4"] = evaluate(yu, u1, thr["ll"])
-out["Binoculars (zero-shot)"]["unseen_gpt4"] = evaluate(yu, u2, thr["bino"])
-Path("models/zeroshot.json").write_text(json.dumps(out, indent=2))
+if unseen:
+    yu = [r["label"] for r in unseen]
+    u1, u2 = run(unseen)
+    out["Log-likelihood (zero-shot)"]["unseen_gpt4"] = evaluate(yu, u1, thr["ll"])
+    out["Binoculars (zero-shot)"]["unseen_gpt4"] = evaluate(yu, u2, thr["bino"])
+(OUTDIR / "zeroshot.json").write_text(json.dumps(out, indent=2))
 print(json.dumps(out, indent=1))

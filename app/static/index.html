@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HinglishGuard · AI-text detector for Hinglish</title>
+<title>HinglishGuard · AI-text detector for Hinglish, Hindi and English</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/static/style.css">
@@ -14,7 +14,7 @@
   <div class="wrap top-inner">
     <a class="brand" href="#detect" data-tab="detect">
       <span class="logo">HG</span>
-      <span><b>HinglishGuard</b><small>AI-text detector for Hinglish</small></span>
+      <span><b>HinglishGuard</b><small>AI-text detector · Hinglish · हिंदी · English</small></span>
     </a>
     <nav id="tabs">
       <a href="#detect" data-tab="detect" class="active">Detect</a>
@@ -31,8 +31,8 @@
 <!-- ============================== DETECT ============================== -->
 <section id="tab-detect" class="tab active">
   <div class="hero">
-    <h1>Was this Hinglish written by a person or by AI?</h1>
-    <p>Paste Hindi written in English letters (like <i>"yaar kal ka plan cancel ho gaya"</i>). HinglishGuard checks every sentence, shows which words gave it away, and says <b>Uncertain</b> when it is not sure.</p>
+    <h1>Was this written by a person or by AI?</h1>
+    <p>Paste <b>Hinglish</b> (<i>"yaar kal ka plan cancel ho gaya"</i>), <b>Hindi</b> (<i>"कल का प्लान रद्द हो गया"</i>) or <b>English</b>. HinglishGuard detects the language, uses the detector trained for it, checks every sentence, shows which words gave it away, and says <b>Uncertain</b> when it is not sure.</p>
   </div>
   <div class="grid-2">
     <div class="card">
@@ -40,7 +40,10 @@
         <h2>Your text</h2>
         <span id="count" class="muted">0 words</span>
       </div>
-      <textarea id="input" placeholder="Yahan apna Hinglish text paste karo..."></textarea>
+      <div class="lang-row"><span class="muted small">Language</span>
+        <div class="seg" id="lang-pick"><button data-l="auto" class="on">Auto-detect</button><button data-l="hinglish">Hinglish</button><button data-l="hi">हिंदी Hindi</button><button data-l="en">English</button></div>
+      </div>
+      <textarea id="input" placeholder="Paste Hinglish, Hindi or English text here… / Yahan apna text paste karo… / यहाँ अपना टेक्स्ट लिखें…"></textarea>
       <div class="chips" id="examples"><span class="muted">Try an example:</span></div>
       <div class="controls">
         <label class="slider">
@@ -58,13 +61,13 @@
       <div class="empty" id="empty">
         <div class="empty-art">🔍</div>
         <p>Results will appear here.</p>
-        <p class="muted small">Works best on 1–10 sentences of casual Hinglish: tweets, chats, messages, short posts.</p>
+        <p class="muted small">Hinglish and English: tweets, chats, messages, short posts. Hindi: news, stories, reviews, essays. The language is detected automatically.</p>
       </div>
       <div id="result" hidden>
         <div class="verdict-row">
           <div class="gauge" id="gauge"><svg viewBox="0 0 120 70"><path d="M10 60 A50 50 0 0 1 110 60" class="g-bg"/><path id="g-arc" d="M10 60 A50 50 0 0 1 110 60" class="g-fg"/></svg><div class="g-num" id="g-num">–</div><div class="g-cap">AI probability</div></div>
           <div class="verdict-text">
-            <span class="pill" id="verdict">–</span>
+            <span class="pill" id="verdict">–</span> <span class="lang-badge" id="lang-badge"></span>
             <p id="verdict-line"></p>
             <p class="muted small" id="timing"></p>
           </div>
@@ -93,7 +96,7 @@
     <div class="grid-2 mt">
       <div>
         <h3>Why? Top writing-style signals</h3>
-        <p class="muted small">Compared with real human Hinglish. Red bars pushed the score towards AI, green towards human.</p>
+        <p class="muted small">Compared with real human text in the same language. Red bars pushed the score towards AI, green towards human.</p>
         <div id="signals"></div>
       </div>
       <div>
@@ -109,11 +112,11 @@
 <section id="tab-attack" class="tab">
   <div class="hero">
     <h1>Attack lab</h1>
-    <p>People try to fool detectors by editing AI text: writing in chat short forms (<i>nahi → nhi, hai → h</i>), removing punctuation, or adding typos. Try an edit and see whether HinglishGuard still catches it, compared with a simple word-based detector.</p>
+    <p>People try to fool detectors by editing AI text: writing in chat short forms (<i>nahi → nhi, you → u</i>), removing punctuation, or adding typos. Try an edit and see whether HinglishGuard still catches it, compared with a simple word-based detector.</p>
   </div>
   <div class="card">
-    <div class="card-head"><h2>AI-written text to edit</h2><button class="ghost small" id="atk-sample">Use an AI example</button></div>
-    <textarea id="atk-input" rows="4" placeholder="Paste AI-generated Hinglish here..."></textarea>
+    <div class="card-head"><h2>AI-written text to edit</h2><div class="btns"><div class="seg" id="atk-lang"><button data-l="hinglish" class="on">Hinglish</button><button data-l="hi">हिंदी Hindi</button><button data-l="en">English</button></div><button class="ghost small" id="atk-sample">Use an AI example</button></div></div>
+    <textarea id="atk-input" rows="4" placeholder="Paste AI-generated text here..."></textarea>
     <div class="controls">
       <div class="seg" id="atk-type"></div>
       <div class="btns"><button class="ghost" id="atk-reroll" title="Apply the edit again with different random choices">↻ Re-roll</button><button class="primary" id="atk-go">Apply edit &amp; compare</button></div>
@@ -136,7 +139,7 @@
 <section id="tab-batch" class="tab">
   <div class="hero">
     <h1>Batch check</h1>
-    <p>Upload a <b>.txt</b> file (one text per line) or a <b>.csv</b> file with a <code>text</code> column. Up to 500 texts.</p>
+    <p>Upload a <b>.txt</b> file (one text per line) or a <b>.csv</b> file with a <code>text</code> column. Up to 500 texts, in any mix of Hinglish, Hindi and English: each text is routed to its own detector.</p>
   </div>
   <div class="card">
     <label class="drop" id="drop">
@@ -156,22 +159,24 @@
 <section id="tab-results" class="tab">
   <div class="hero">
     <h1>Results</h1>
-    <p>All numbers are measured on a held-out test set the model never saw during training. Human text comes from real Hinglish tweets, chats and voice-assistant requests; AI text was written by three open LLMs with matched prompts.</p>
+    <p id="res-intro">All numbers are measured on a held-out test set the model never saw during training.</p>
+    <div class="seg mt" id="res-lang"><button data-l="hinglish" class="on">Hinglish</button><button data-l="hi">हिंदी Hindi</button><button data-l="en">English</button><button data-l="router">Language detection</button></div>
   </div>
   <div id="res-loading" class="muted">Loading results…</div>
+  <div id="res-router" class="card" hidden><h2>Automatic language detection</h2><p class="muted small">How often the router sends a test text to the right detector. Rule: mostly Devanagari letters → Hindi; otherwise at least 30% of words tagged Hindi by the word-level language identifier → Hinglish; else English.</p><table class="tbl" id="tbl-router"></table></div>
   <div id="res" hidden>
     <div class="kpis" id="res-kpis"></div>
     <div class="card"><h2>Model comparison (clean test set)</h2><p class="muted small">Macro-F1, higher is better. Bars show the 95% bootstrap interval.</p><div id="chart-main"></div></div>
     <div class="card"><h2>Robustness to evasion edits</h2><p class="muted small">Only the AI texts are edited (an attacker trying to pass AI text as human). Macro-F1.</p><div id="chart-attacks"></div></div>
     <div class="grid-2">
-      <div class="card"><h2>Unseen generator: GPT-4</h2><p class="muted small">AI text from GPT-4 (never used in training) vs. human chat. AUROC.</p><div id="chart-gpt"></div></div>
+      <div class="card" id="card-unseen"><h2 id="unseen-title">Unseen generator</h2><p class="muted small" id="unseen-help">AI text from a model never used in training vs. human text. AUROC.</p><div id="chart-gpt"></div></div>
       <div class="card"><h2>Leave one generator out</h2><p class="muted small">Train without one LLM, test on that LLM. Macro-F1.</p><div id="chart-logo"></div></div>
     </div>
     <div class="grid-2">
-      <div class="card"><h2>By text type</h2><div id="chart-style"></div></div>
+      <div class="card"><h2>By text type</h2><p class="muted small">Macro-F1 of HinglishGuard on each kind of text.</p><div id="chart-style"></div></div>
       <div class="card"><h2>The Uncertain band</h2><p class="muted small">When the model abstains, how much it labels and how often those labels are wrong.</p><table class="tbl" id="tbl-selective"></table></div>
     </div>
-    <div class="card"><h2>How human and AI Hinglish differ</h2><p class="muted small">Average of each writing-style feature over the whole dataset.</p><table class="tbl" id="tbl-features"></table></div>
+    <div class="card"><h2>How human and AI text differ</h2><p class="muted small">Average of each writing-style feature over the whole dataset.</p><table class="tbl" id="tbl-features"></table></div>
     <div class="card"><h2>Dataset</h2><div id="dataset"></div></div>
   </div>
 </section>
@@ -183,18 +188,19 @@
     <p>A short tour of the method. The project report has the full details and references.</p>
   </div>
   <div class="steps">
-    <div class="card step"><span class="num">1</span><h3>Clean &amp; split</h3><p>Links, @mentions, emojis and hashtags are removed the same way for human and AI text, so the model cannot cheat on formatting. Text is split into sentences.</p></div>
-    <div class="card step"><span class="num">2</span><h3>Word language tags</h3><p>A character n-gram classifier tags each word as Hindi or English (trained on 87k words from SentiMix tags, transliteration lists and an English word list). From the tags we compute the <b>Code-Mixing Index</b> and language switches.</p></div>
+    <div class="card step"><span class="num">1</span><h3>Detect the language</h3><p>Mostly Devanagari letters → <b>Hindi</b>. Otherwise, if at least 30% of the words are Hindi words in English letters → <b>Hinglish</b>; else <b>English</b>. Each language has its own detector, trained the same way. You can also pick the language yourself.</p></div>
+    <div class="card step"><span class="num">2</span><h3>Clean, split and tag words</h3><p>Links, @mentions, emojis and hashtags are removed the same way for human and AI text, and text is split into sentences (including the Hindi <b>।</b>).</p><p class="mt">A character n-gram classifier tags each word as Hindi or English (trained on 87k words from SentiMix tags, transliteration lists and an English word list). From the tags we compute the <b>Code-Mixing Index</b> and language switches.</p></div>
     <div class="card step"><span class="num">3</span><h3>Two views of the text</h3><p><b>What it says:</b> character 2–5-grams and word 1–2-grams (TF-IDF, logistic regression). <b>How it is written:</b> 16 code-mixing and style features, such as chat short forms, vowel-dropped words, punctuation and capitalisation.</p></div>
     <div class="card step"><span class="num">4</span><h3>Fusion</h3><p>A small logistic-regression layer, trained on separate data, combines both views. Training includes edited copies (short forms, no punctuation, typos) so simple edits don't fool it.</p></div>
     <div class="card step"><span class="num">5</span><h3>Uncertain band</h3><p>Learn-then-Test risk control picks a confidence threshold so that, with 90% confidence, at most α of the labelled sentences are wrong. Below it the answer is <b>Uncertain</b>.</p></div>
-    <div class="card step"><span class="num">6</span><h3>Explain</h3><p>Every word's influence is computed from the n-gram weights, and the style signals are shown against real human Hinglish averages.</p></div>
+    <div class="card step"><span class="num">6</span><h3>Explain</h3><p>Every word's influence is computed from the n-gram weights, and the style signals are shown against real human averages for the same language.</p></div>
   </div>
   <div class="card">
     <h2>Limitations</h2>
     <ul class="list">
-      <li>Trained on short, casual Hinglish (tweets, chats, assistant requests). Long formal essays, pure English or Devanagari Hindi are out of scope.</li>
-      <li>AI text came from three open 3–4B-parameter LLMs, and GPT-4 was used only as an unseen test. Newer or larger models may write differently.</li>
+      <li>Hinglish and English models are trained on short, casual text (tweets, chats, assistant requests). The Hindi model is trained on 25–60-word passages of news, academic, creative and review writing.</li>
+      <li>Hinglish and English AI text came from three open 3–4B-parameter LLMs; GPT-4 (Hinglish) and ChatGPT (English) were used only as unseen tests. Hindi AI text comes from GPT-4.1, DeepSeek-V3 and Qwen-Plus. Newer models may write differently.</li>
+      <li>Text that mixes Devanagari and English letters in one sentence is routed by its main script.</li>
       <li>No detector is proof. Use the result as one signal, never as the only evidence against a person.</li>
     </ul>
   </div>
@@ -209,6 +215,9 @@
       <li>Mitchell et al. (2023). DetectGPT; Hans et al. (2024). Binoculars: zero-shot detection of machine-generated text.</li>
       <li>Hasan &amp; Hossain (2026). Can AI-Text Detectors Handle Code-Mixed Language? A Cross-Dataset Study on Hinglish and Spanglish.</li>
       <li>Khanuja et al. (2021). MuRIL: Multilingual Representations for Indian Languages.</li>
+      <li>IndicDetect (NLP2CT): Hindi human vs GPT-4.1, DeepSeek-V3 and Qwen-Plus text, with adversarial test sets. github.com/NLP2CT/IndicDetect</li>
+      <li>Guo et al. (2023). How Close is ChatGPT to Human Experts? (HC3 corpus).</li>
+      <li>Barbieri et al. (2020). TweetEval; Li et al. (2017). DailyDialog.</li>
     </ol>
   </div>
 </section>

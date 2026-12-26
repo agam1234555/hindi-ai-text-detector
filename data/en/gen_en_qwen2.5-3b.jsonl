@@ -1,0 +1,401 @@
+{"text": "Set an alarm for when I get back from the gym.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Check if there are any concerts happening tonight in the city.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Remove the reminder about my birthday party.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Set an alarm for 2 hours after I finish work.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Send a quick reminder to call my mom.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Shawn's first real relationship, sitting on a bench after a date. So awkward, he texted his bestie.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Walking home after that first date, Shawn found himself on a bench. It was love at first bench, apparently.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Got a call from my bestie, said \"you sat on a bench after a date - looks like you found your first love.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "First date, first bench. Shawn's new favorite spot to think about her, and maybe that Netflix date.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Shawn's first date, first bench. Looks like he found his future love seat in the hallway.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Got 2 Ed Sheeran tickets @ Gillette Stadium this weekend! $200 total, let me know if u're in!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Anyone want to score some game tickets? $50 each, only 10 left @StadiumName", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "2 free concert tickets for next month. EDM festival. Let me know if u're in!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Selling 2 tickets for a local band show. Last call @VenueName for $20 each!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Got 2 discounted movie tickets @Cinemark. $10 each, only 5 left. Let me know if u're interested!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Remind me to text Paul at 10pm", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "What's the chance of rain tonight?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Check Paul's schedule for tomorrow", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Can you play some soft rock?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Give me directions to Pizza Palace", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Will it be freezing tomorrow? Check the weather", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Hey, can you set a reminder for me to drink water today", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "I need directions to the museum, can you help with that?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "What's the high temperature tomorrow? Will it be freezing?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Check if it's going to snow this weekend, please", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "What's the temp in LA today?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Can you play some tunes from my playlist?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "What's the temp in my hometown?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Set an alarm for when the temp hits 75.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "What's the temp forecast for tomorrow?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Hey, set an alarm for 2 pm please", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "What's the weather forecast for tomorrow?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Can you remind me to water the plants?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Play some oldies by the Beach Boys", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Give me directions to the nearest coffee shop", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Yeah, let's get started on that order.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Negotiations are on hold until next week.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Send over the terms and we'll look into it.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "We're really interested in working with you.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Can we schedule a call this week?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Oh no! The power cord won't plug in.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "I keep pushing the power button, but nothing.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Maybe it's the cord, trying to swap it out.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Or maybe it's the outlet, that's the problem.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Checking the settings, I think I found the issue.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "🤯BJ Penn vs Nick Diaz on FuelTV! I'd pay to watch it a 2nd time! So epic, can't get enough.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Just watched the BJ Penn vs Nick Diaz FuelTV replay. Can you believe it's been 10 years? Still so intense.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "FuelTV got itself a winner with BJ Penn vs Nick Diaz. Replay is sick. Watching it over and over.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "BJ Penn vs Nick Diaz FuelTV rematch? Yessir, I'd pay to watch it again. Just the way I like it.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "FuelTV saved the best for last with BJ Penn vs Nick Diaz. Replay is insane. Can't get enough of it.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "I remember being an 8th grader & soon to be Jr's, it was a crazy time! 🌟", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Still remember being an 8th grader and about to be Jr's, so many changes happening!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "I was an 8th grader and about to be Jr's, feels like yesterday. 🤯", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "8th grader to Jr's in a blink of an eye, time flew by so fast. 😱", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Remember being an 8th grader and then a Jr, it was all so quick & crazy! 💪", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "remind me to uninstall malware on office computer", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "set reminder for next Friday", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "find me a nearby Italian restaurant", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "play me some chill music", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "check traffic for my office drop-off", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "🤔 Chris Brown hosting Spirit Awards? Is it time to re-examine the double standard? #JusticeForChris", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Chris Brown vs double standards debate. Who's really being treated unfairly here? #EndTheControversy", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Chris Brown at the Independent Spirit Awards - a case study in media coverage. #DoubleStandards", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Has the media finally caught up with Chris Brown's case? A double standard saga unfolds at the Spirit Awards. #MediaMatters", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Chris Brown at the Spirit Awards: Is it a case of media double standards? #ChrisBrown #MediaBias", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Can you remind me to call the plumber", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "What's the weather forecast for tomorrow", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Can you play some chill music", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "How do I get to the mall from here", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Reply to the neighbors thread with a funny video message", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Can't wait for the match tomorrow! Bring on Barnet and Edgar Davids!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Can't wait for tomorrow's match. Barnet and Edgar Davids rocking!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Match tomorrow with Barnet and Edgar Davids. Can't wait!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Edgar Davids and Barnet, let's see some fire tomorrow's match!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Edgar Davids and Barnet, match to look forward to tomorrow!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Set alarm for 7 pm", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Check weather for tomorrow", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Set reminder to call mom", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Play some old jazz tunes", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Can you send me directions to the new Thai place", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Sounds like a fun project, why are you stressing?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "I finally fixed my printer. Yay!", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "This curry is amazing, why did you make it spicy?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "The hike was tiring, why do you call it easy?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Your idea rocks, why do you say it's not worth it?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "What's the traffic like on the thruway?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "What's the forecast for tomorrow's weather?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Set an alarm for 6 AM.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Play some oldies by the Beatles.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Remind me to pick up groceries on the way home.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Sounds good, I might just catch it.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Nah, I'm still working. Can I come next time?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "I saw it last week, already? Too bad.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "That's cool, I'm free. Looking forward to it!", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Yeah, I'm in. Can't wait!", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Right, you're right. But what about the consequences?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "So, you think she deserves punishment?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Maybe we should talk to her first?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Sounds like someone needs to stand up to her.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Want to discuss how we could do that safely?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Sure, say it another way?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "I missed that, could you repeat?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "I don't get it, can you explain?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Sorry, I didn't catch that.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Huh? Can you repeat that, please?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Okay. The model number is 6594 - c.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Almost forgot to grab the milk.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Cool. I'll head to the gym after work.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Yeah, I'm feeling pretty good today.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "I totally get what you're saying now.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Haha saw that Packers player wearing the super cozy scarf today. Perfect for a chilly game!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "My buddy was talking about that Packers player and their awesome scarf. I gotta see it for myself this game!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Saw a Packers player in that scarf today. Looks like they're about to have a great game ahead of them.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "That Packers player looking snazzy in that scarf today. Can't wait to see them in action.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Packers player rocking that scarf today. Hope it keeps them nice and warm during the game.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Man, I haven't slept well for a week now.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Yeah, been rough. I'm exhausted.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "I keep waking up in the middle of the night.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Coffee helps, but not much.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Trying to catch up on weekends.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Can't wait for the Apple event, fingers crossed for at least a 6s reveal.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Hope tomorrow's Apple event brings something mind-blowing like the 6s.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Apple event tomorrow, fingers crossed it's a 6s or maybe something even better.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Can't wait for Apple. A 6s would be dope for fall refresh.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Apple event coming up, hoping for a 6s to round out the lineup.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Definitely will, can't wait to work with you!", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Sure, looking forward to meeting up.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "I'd love it, let's make it happen.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Sounds good, can't wait to see you.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Count me in, excited to work with you.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "No problem, glad to help!", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Sure thing! What’s up?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "My name is John, thanks!", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Nice to meet you, Sarah.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Got it, I’ll send it over.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "🎧 What Makes You Beautiful is still rocking the radio. Feeling so cool man!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "☕ I woke up to a beautiful day and a delicious cup of coffee. Just perfect.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "🎉 My best friend's wedding this weekend, so excited for a fun day ahead!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "🏀 Watching my favorite team play today. The thrill of the game never gets old.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "🎧 Just listened to Adele's new album. Every song is a masterpiece, seriously.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Just finished my painting. Can't wait to hit up the today show tomorrow. Can't wait to see Justin! 😊", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Finished my drawing of Justin. Today show tomorrow. Can't wait! 🎶", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Justin's drawing looks sick. Can't wait for tomorrow's today show! 🎤🎵", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Justin's new art piece is amazing. Hoping to see him on today show tomorrow 🙌", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Justin's art is incredible. Can't wait to see him and watch today show tomorrow! 📺", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Have you tried the new shampoo yet?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "My favorite is the Head & Shoulders.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Just went with the cheapo cheap shampoo.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "My scalp needs something more intense.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Nah, still using my old reliable.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Cool, catch you later!", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Later, have a great day!", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "See you after work, okay?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Catch you later, love you!", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Talk to you soon, bye!", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Any Christmas party plans in Tampa this December?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Looking for Christmas party times in Tampa.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Need reminders for Christmas party outfits.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Want to listen to holiday music playlists.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "How far is the best Christmas party from here?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Got $1250 ready for the big purchase!", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Hey, I forgot to tell you - we did that last week.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Feeling good, finally got some savings settled.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Can't wait to see how the stock market moves.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Thought it would be wise to spread it out.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Totally, we aim for everyone!", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "No problem, let's make it happen.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Sounds good, see you soon!", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "We adjust, we make sure!", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Arranging for all, always.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Call mom and remind her of the theater show.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Set alarm for 3:35 PM - jog reminder.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Play \"I Will Survive\" by Gloria Gaynor.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Send mom a text: \"It'll take 25 mins to get to the theater.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Check the weather for tonight in Los Angeles.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Can't wait to watch all the foreign movies with my bestie tomorrow &amp; next week! 🍿Netflix", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Reuniting with my bestie for more late-night binges! 🍎Netflix vibes", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Can't believe we'll be watching foreign movies together for 2.5 more weeks! 🤗Netflix", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Sitting all night with my bestie, watching foreign Netflix. Can't wait! 🌅", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Best friend and late-night Netflix adventures tomorrow &amp; next week. Can't wait! 📺", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "To be honest, I've never been to an Asian country before though I've visited many in Europe.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Yeah, I've only been to Europe. What's the most interesting place you've been to?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Heard Europe is amazing. You must explore more places there!", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Planning a trip to Asia soon. Europe was great but different experiences await.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Asia sounds so cool, been to Europe. What was the most unique experience there?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "You never know when it's time to join Allah. Don't wait til there's no tomorrows!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Enter Islam, life's meaning might be right around the corner!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Islam is a time to turn to the divine, don't delay!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Time to return to Allah, don't hold off, life is precious!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Enter the fold, life might be waiting for you, don't miss it!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "How much rain has Lubbock gotten this month?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Reminder: Buy groceries after work today.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "What's the forecast for tomorrow's weather in Chicago?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Play some old rock songs from the 90s.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "How do I get to the nearest coffee shop from here?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Can you remind me to send out the report at 5 pm?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "What's the weather forecast for next Saturday?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Can you play some old country music please?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "How far is the nearest coffee shop from here?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Can you check if there's a flight leaving for Denver in the afternoon?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Oh man, I totally agree with you. 2. Yeah, maybe we should all take a day off. 3. I'll try to rest more tonight. 4. I feel like I've been running on fumes lately. 5. I think I'll get some Z's tonight.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Ugh, can't this Wookie kid just grow up? Wants to hear his bday song first. 😂", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Gotta love a kid who knows his favorite song though. He played 1+1 by Beyoncé next. 💕", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "My kid just wanted to hear \"I Gotta End\" first. He's got a great taste in music though. 🎵", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Kids these days, they have specific tastes. My kid loves \"1+1\" by Beyoncé. Can't argue with that one. 🎵💖", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "My kid insists on Beyoncé's \"1+1\" first. I guess it's his bday song now. 😅", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Pope ain't just a figurehead! He's the real boss of the Catholic Church. Real power, just gotta follow the rules.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Pope is no joke, he's the real leader. Just gotta follow the church's rules, but still, he's powerful.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "The Pope, not just a figurehead. He's the real deal. Power, but limited to church rules.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Pope is more than a figurehead. Real leader of Catholic Church, real power. Just gotta follow the rules.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Pope ain't no joke. He's the leader of the Catholic Church. Power, just gotta follow the rules.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "How long do I wait for the Mackinac Bridge toll?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Can you check the traffic on the Mackinac Bridge?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "How many minutes until the Mackinac Bridge toll opens?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "How many minutes until the Mackinac Bridge toll closes?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "How many hours until I cross the Mackinac Bridge toll?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Set an alarm for Wednesday at 2 pm, please.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Can you please play some jazz music for me?", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Remind me to call John at 5:30 pm.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Turn on the news channel, I wanna hear the weather update.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Give me directions to the nearest coffee shop, please.", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Just got 2 free tickets to Leonard Cohen! Anyone wanna grab them with me? Face value about $300.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "I got 2 tickets to Leonard Cohen! Anyone wanna grab them with me? Face value is around $300.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Got 2 tickets to Leonard Cohen coming up Nov 23, face value about $300. Anyone wanna join?", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Anyone interested in grabbing these 2 tickets to Leonard Cohen? They're free but face value is around $300.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "2 tickets to Leonard Cohen on Nov 23, face value about $300. Anyone wanna grab these?", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "I heard some big names might be in a tricky spot regarding Hillary's server. Rumor is true or fake? Time will tell 🤔", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Big names behind Hillary's classified server. A potential cover-up? Something tells me this is more than a tweet 🤔", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Seems we might have a major server scandal. Who’s the big name involved and what does it mean for Hillary’s chances? 🔍", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Hillary’s server issue. If it’s true, could be a massive problem for her campaign. Someone’s gonna get a lot of heat 🤮", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Hillary’s server situation. Big names behind it. Cover-up? Speculation galore. Rumor mill gonna be spinning like mad 🔄", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Turn off alarm please", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "When does my flight leave", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Can you play some country music", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "What's the weather like in LA", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Set reminder to call mom", "label": 1, "source": "qwen2.5-3b", "style": "command"}
+{"text": "Yeah, I know. They're really cool too.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "They're great, I agree totally.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "I think so too. They're awesome.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "They're really nice, totally spot on.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "They're great, I can't agree more.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Gotta get to the theater! Movie's about to start.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "I'm already at the door, almost there!", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Did you see when they announced the movie re-run?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Let's grab a drink and watch it together!", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "I'm texting everyone to meet at the theater!", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Hey, I'm free Friday night. You?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Busy this week, but I'm clear next weekend.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Not this week, but maybe next month?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Let's chat when you're free?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "I'm available in an hour if that works for you.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "A LFC vs Bolton win would make their season, if we can win tomorrow though 🏅", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "LFC vs Bolton is a must win, our away game tally is low 🏆", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "LFC vs Bolton tomorrow, can we get that win to top last season's tally? #LFC", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "LFC vs Bolton, gotta win to top last season's tally 🏆 #Bolton", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "LFC vs Bolton, need a win to top last season's tally 🏆", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Just listened to \"Song of Da'nite\" by Iron Maiden, classic power metal. Jus' Blabbin' got it back in my headphones. Peace out!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Heard \"Song of Da'nite\" and it's pure awesomeness. Perfect Friday night soundtrack!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Played \"Song of Da'nite\" on repeat, it's been a great Friday night so far.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Just saw Iron Maiden's \"Song of Da'nite\" on Jus' Blabbin'. Classic stuff, eh?", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Enjoyed Iron Maiden's \"Song of Da'nite\" on a Friday night. Great tune to end the work week with!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Yeah, I totally agree. Clear communication is key.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "So, what’s the plan for the meeting tomorrow?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "I’m out of coffee. Want some?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "That’s a tricky one. Let me think about it.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Don’t worry, I’ve got this under control.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Carly Fiorina in 2nd place in Michigan poll, ahead of Trump soon. She's crushing the competition!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Carly Fiorina at 2nd place in Michigan poll, looks like she's going to be in the lead soon.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Carly Fiorina now in 2nd place in Michigan poll, could be leading Trump in no time!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Carly Fiorina on top in Michigan poll, about to pass Trump.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Carly Fiorina 2nd in Michigan poll, could be passing Trump soon - she's on a roll!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "I've seen the British version and loved it, but have never seen the American version.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Hey, you ever watch the American remake? It's different.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Saw the British one, didn't get around to watching the American one yet.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Heard the American version is better. You seen that one?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "The British version was great, but the American one sounds interesting.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "What's up? Need any help?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Feeling stuck on something? Let me know.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "I'm not sure about this. Maybe you can explain?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Just brainstorming ideas. What do you think?", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Think I might know a solution. Let's talk.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Sharknado and a panda with ice cream, Twitter was totally distracted today! #distracted", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Had enough of Sharknado? At least the panda cake eating was less mind-blowing.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Just watched a panda with ice cream. Sharknado looked like a highlight reel compared to that. #TwitterDay", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Sharknado or panda eating? Panda eating won today. Twitter was a bit wack though.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Panda eating ice cream + Sharknado? Twitter was busy today, but the panda took the cake. #PandaPrime", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Can't wait for the bachelor party tonight, the first song is 'Ain't No Mountain High Enough' by Marvin Gaye. Can't wait!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Tonight's bachelor party kicks off with Bon Jovi's 'It's My Life'. Can't wait for the drinks to start flowing! #bachelorparty", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "My bachelor party is about to kick off. First song is 'You Drive Me Crazy' by Donna Summer. Can't wait for the good times! 🎶", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Bachelorette party vibes. First song is 'I Will Always Love You' by Whitney Houston. Can't wait for the night to start! 💕", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "First song at my bachelor party is 'Livin' On a Prayer' by Bon Jovi. Can't wait for the fun to begin! #partytime", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "C'mon guys, I voted for Jennifer Lawrence Homecoming Queen. Can we just all be nice about it?", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Mockingjay is the way to go! Can't wait for the dress rehearsal for tonight.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "C'mon, let's just enjoy the fact that I voted for the best actress of all time.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Jennifer Lawrence is lit. I can't wait to see her in this year's awards.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Can we all just agree that Jennifer Lawrence is the best and move on?", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Oh, yeah, Alex. Thanks for approving my job.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Yeah, I did. You got the promotion.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Oh, yeah. I approved your job. Congrats!", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Yeah, I approved it. Congrats on the new role!", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Oh, yeah. Approved your job. Good luck!", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Wisconsin today's the day! VOTE DEMOCRAT for a better tomorrow 🗣️ #GoWisconsin", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Don't miss out today! Its critical to vote, its our chance to make a change 🗿 #WIunion", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "VOTE TODAY! Democrat cause is just a phone call away 🙌 #VoteWisconsin", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Its time to show those GOP's who's boss, VOTE DEMOCRAT for a better state 🗺️ #GoWisconsin", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Don't forget to cast your ballot 🗿 #VOTE for a brighter Wisconsin. GOP might not like it. 🏆", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "SBYBuzz: This Labor Day weekend, violence continued in the District. Tuesday morning, public officials commented. #DistrictNews", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "SBYBuzz: This Labor Day violence continued, District public officials commenting. #StayInformed", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "SBYBuzz: Labor Day violence rages on in DC. Officials weigh in. #DistrictUpdates", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "SBYBuzz: More violence in DC this Labor Day weekend. Officials weigh in. #StayAlert", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "SBYBuzz: Violence continues in District this Labor Day weekend. Public officials weigh in. #DistrictSafety", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "No worries, it's okay!", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Don't mention it, it's small stuff.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "I'm glad it didn't affect you too much.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "You have a great day ahead!", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Let's grab a drink to cheer you up!", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Not really many? Let's check it out.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Heard flea markets on weekends. Think I'll hit one.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Sounds like fun. I might hit up a flea market.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Heard flea markets on weekends. Decided to check it out.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Heard flea markets are fun. Figured I'd stop by one.", "label": 1, "source": "qwen2.5-3b", "style": "chat"}
+{"text": "Can't wait to see how brutha Falcao and James Rodriguez gonna run through us on Saturday! Great stuff keep it up!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Falcao and James Rodriguez, man. They're gonna be a tough matchup, but I'm sure we'll find a way to keep up.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Falcao and James Rodriguez, they got moves. Can't wait to see us defending them on Saturday. Good luck guys!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Falcao and James Rodriguez are a beast combo. Hopefully, we find a way to stop them this Saturday. Good stuff keep it up!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Falcao and James Rodriguez are a force. Can't wait to see how we handle them on Saturday. Good stuff brutha, keep it up!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Belief in football truth is law, I'm in. Tom Brady believed, kinda got fired for it. 🏈👨🏼‍💼", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Tom Brady believed in deflated balls, now he's got a $5 mil fine. Belief got law now. #TomBrady", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Believing deflated balls was law, Tom Brady got fined. Law of belief, not a fun one. 🏈💸", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Tom Brady believed balls were deflated, now he's got $5 mil. Belief became law, a costly one. 🏈💰", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Tom Brady believed in deflated balls, got fined. Belief became law, now he's a billionaire in fines. 🏈💰", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Got a coffee spill on my shirt from a coworker's mistake. It's Monday, so no big deal.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Remember that time a co-worker accidentally spilled coffee all over them? It happens.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Workday stress eased when I saw a coworker spill their coffee on themselves. Monday magic!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Monday morning blues? Just remember the time someone spilled an entire coffee all over themselves.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Work stress went away when I saw a coworker spill their coffee all over themselves. It's Monday, right?", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "GrantatDigifest please she's gotta digi and see you c'mon her bbday is the day be4!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Grantat's birthday is today, gotta see her and digi, c'mon already!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Grantat's birthday is today, gotta see her and digi, c'mon already! Can't wait.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Grantat's birthday is today, gotta see her and digi, c'mon already! Let's go!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Grantat's birthday is today, gotta see her and digi, c'mon already! Can't wait, let's do this!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Entry now open for Random Giveaway! Win $25 Nike gift card. 🎉 Entry deadline: 3rd Sep. Enter now!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "🎉Enter our Random Daily Giveaway for a chance to win $25 Nike e-Gift Card. Don't miss out, entry closes soon.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Time to enter the Random Daily Giveaway for a chance to win $25 Nike e-Gift Card. 🎉 Entry opens Sep 3rd.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Heading over to the Random Daily Giveaway. Entry for $25 Nike e-Gift Card open. Don't miss out, enter now!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Got a chance to win $25 Nike e-Gift Card in the Random Daily Giveaway? Entry opens Sep 3rd. Don't wait, enter now!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Dude, you're the only one who hasn't seen True Blood? You need to watch it. We had pole dancers at the UK party this year.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "True Blood reunion is next, need to get a part. Watched pole dancers at our party this year.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "True Blood is a game changer. Need to be in it. At our party tonight, saw pole dancers.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "True Blood is dope. Need to be in it. Party last night, pole dancers were the best part.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "True Blood reunion coming up. I need to be in it. Party last night, saw pole dancers.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Why take the elevator from 1st to 2nd? You can walk and get some fresh air.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Why take the elevator? Stairs are like a mild workout you can do in public.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Why take the elevator? Stairs are like a little adventure in your day.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Why take the elevator? You can always sneak a peek at the 2nd floor artwork.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Why take the elevator? It's like saving steps and saving a bit of cash.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Can't stop watching Nash's new Skylynn video tomorrow! #YTAddict", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Nash and Skylynn's collaboration is lit, subscribe now!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "If you haven't caught Nash's latest with Skylynn, you're missing out!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Skylynn's back with Nash, no time like the present, subscribe!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Nash's channel is lit, Skylynn's in the mix - subscribe now!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Think I might pop down to LHR with BA this Sat/Sun for some IRA shots. Can't wait!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Planning a quick LHR trip with BA this weekend, just to grab some IRA shots.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Thought about popping down to LHR with BA this weekend for some IRA action.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Weekend plans: might pop down to LHR with BA to get some IRA shots.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Weekend getaway to LHR with BA looking to snag some IRA shots.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Scotland on Sunday 🏴‍☠️, can't wait. History in the making. #ForTheBridge", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Just saw the Forth Bridge pics, mind blown. Scotland on Sunday can't come quick enough #HistoryInTheMaking", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "For the Forth Bridge 🏴‍☠️. Scotland on Sunday is the highlight of my week. #BridgeLove #HistoryInTheMaking", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Scotland on Sunday is the best way to see the Forth Bridge. Can't wait for the next one 🚀 #ForTheBridge", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "For the Forth Bridge 🏴‍☠️. Scotland on Sunday is a must see. History in the making 🇬🇧 #ForTheBridge", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "S.L. Back to Edmonton! Anyone excited to see them?", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Can't wait for S.L. in Edmonton next week.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "S.L. Edmonton show, July 21st - muddafuggaz! 🎤😍", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Shannon Leto's coming, finally. S.L. fans are hyped.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "S.L. Edmonton gig - muddafuggaz, see you there!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Still waiting on my Netflix 🍪 for that 6 month break 📅, fingers crossed 🙃", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Netflix renewal still eluding me, got to hope they keep my account active 😅", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Netflix renewal saga continues, still no sign of that renewal 📅👀", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Netflix renewal is delayed, fingers crossed it’s not a rerun 🍿", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Netflix renewal still missing, hoping it’s not a rerun of August 28th 😅", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Just realized Batman's no-smoking message hit home. Weird connection tho.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Batman's no-smoking speech made me kick the habit. Interesting twist.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Realized why I never smoked. Maybe Batman's dark philosophy.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "I stopped smoking, just realized Batman's ideology matches my quitting.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Batman's anti-smoking message finally hit home, I guess his dark side works.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Pausing today to yell at my iPad. Pandora won't play Carpenters' Superstar. 🎶", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "31st birthday, Pandora's not having it today. Carpenters' Superstar stuck in shuffle. 🎵🎂", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Yelling at my iPad for not playing Carpenters' hit. 31st birthday, no fun. 🎶🎂", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Feeling old today, Pandora won't play Carpenters' Superstar. 31st birthday blues. 🎶", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "On this day, my 31st, Pandora refuses to play the Carpenters' Superstar. Not having a good day. 😤", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Win 3 for Bowyer. Can't wait for the 4th time to come around!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Third time's the charm for Bowyer. Can't wait for victory lane next!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Bowyer's 3rd win is a step closer to Victory Lane glory!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Win 3 for Bowyer. Final lap, let's see if he takes the checkers!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Bowyer's 3rd win! Hope he keeps it up and makes it 4 this year!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "La Liga update: Betis climb, Malaga stay put. Betis now 4th!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Real Betis take it up a notch in La Liga - 4th spot now!", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Real Betis rocking it in La Liga, Malaga just got a draw.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Betis moving up, Malaga stay in the middle - La Liga action.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}
+{"text": "Real Betis keep climbing, Malaga's game ends in a draw.", "label": 1, "source": "qwen2.5-3b", "style": "tweet"}

@@ -1,0 +1,66 @@
+{
+  "sets": [
+    {
+      "name": "Hinglish requests (Hinglish-TOP, code-switched)",
+      "true": "hinglish",
+      "n": 1000,
+      "to": {
+        "hinglish": 986,
+        "hi": 0,
+        "en": 14
+      },
+      "acc": 98.6,
+      "in_total": true
+    },
+    {
+      "name": "Same requests in English (Hinglish-TOP)",
+      "true": "en",
+      "n": 1000,
+      "to": {
+        "hinglish": 34,
+        "hi": 0,
+        "en": 966
+      },
+      "acc": 96.6,
+      "in_total": true
+    },
+    {
+      "name": "English tweets and chat (TweetEval, DailyDialog)",
+      "true": "en",
+      "n": 1000,
+      "to": {
+        "hinglish": 25,
+        "hi": 0,
+        "en": 975
+      },
+      "acc": 97.5,
+      "in_total": true
+    },
+    {
+      "name": "Hindi passages (IndicDetect)",
+      "true": "hi",
+      "n": 1000,
+      "to": {
+        "hinglish": 0,
+        "hi": 1000,
+        "en": 0
+      },
+      "acc": 100.0,
+      "in_total": true
+    },
+    {
+      "name": "Hinglish social media (SentiMix, hinglishNorm), noisy labels",
+      "true": "hinglish",
+      "n": 1000,
+      "to": {
+        "hinglish": 766,
+        "hi": 0,
+        "en": 234
+      },
+      "acc": 76.6,
+      "in_total": false
+    }
+  ],
+  "n": 4000,
+  "acc": 98.2
+}

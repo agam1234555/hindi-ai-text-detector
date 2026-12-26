@@ -1,4 +1,5 @@
-"""FastAPI backend for the HinglishGuard web app."""
+"""FastAPI backend for the HinglishGuard web app: one detector per language (Hinglish, English,
+Hindi) and a router that picks the right one for each text."""
 import csv
 import io
 import json
@@ -7,37 +8,63 @@ import time
 from pathlib import Path
 
 import joblib
+import numpy as np
 from fastapi import FastAPI, File, HTTPException, UploadFile
-from fastapi.responses import FileResponse, JSONResponse, StreamingResponse
+from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
-from detector.attacks import ATTACK_LABELS, ATTACKS
+from detector.attacks import ATTACK_LABELS, ATTACKS, LANG_ATTACKS
+from detector.router import LANGS, detect_language
 
 ROOT = Path(__file__).resolve().parent.parent
 MODEL_DIR = ROOT / "models"
-app = FastAPI(title="HinglishGuard", version="1.0")
+PATHS = {"hinglish": MODEL_DIR, "en": MODEL_DIR / "en", "hi": MODEL_DIR / "hi"}
+app = FastAPI(title="HinglishGuard", version="2.0")
 app.mount("/static", StaticFiles(directory=ROOT / "app" / "static"), name="static")
 
-_det = None
+_dets = {}
 MAX_CHARS = 5000
 
 
-def det():
-    global _det
-    if _det is None:
-        _det = joblib.load(MODEL_DIR / "detector.joblib")
-    return _det
+def det(lang="hinglish"):
+    if lang not in _dets:
+        _dets[lang] = joblib.load(PATHS[lang] / "detector.joblib")
+    return _dets[lang]
+
+
+def available():
+    return [l for l in LANGS if (PATHS[l] / "detector.joblib").exists()]
+
+
+def route(text, lang):
+    """Return (language used, was it chosen automatically, router evidence)."""
+    if lang in LANGS and lang in available():
+        return lang, False, None
+    found, ev = detect_language(text, det("hinglish").lid)
+    if found not in available():
+        found = "hinglish"
+    return found, True, ev
 
 
 class AnalyzeIn(BaseModel):
     text: str = Field(..., max_length=20000)
     alpha: float = Field(0.1, ge=0.005, le=0.25)
+    lang: str = "auto"
 
 
 class AttackIn(AnalyzeIn):
     attack: str = "humanise"
     seed: int = 0
+
+
+def run(text, alpha, lang):
+    used, auto, ev = route(text, lang)
+    out = det(used).analyze(text, alpha=alpha)
+    if "error" in out:
+        raise HTTPException(400, out["error"])
+    out.update({"lang": used, "lang_name": LANGS[used], "lang_auto": auto, "lang_evidence": ev})
+    return out
 
 
 @app.get("/")
@@ -47,7 +74,12 @@ def index():
 
 @app.get("/api/health")
 def health():
-    return {"ok": True, "model_loaded": _det is not None}
+    return {"ok": True, "models_loaded": sorted(_dets), "languages": available()}
+
+
+@app.get("/api/languages")
+def languages():
+    return [{"key": l, "name": LANGS[l]} for l in available()]
 
 
 @app.post("/api/analyze")
@@ -56,17 +88,16 @@ def analyze(body: AnalyzeIn):
     if not text:
         raise HTTPException(400, "Please enter some text.")
     t = time.perf_counter()
-    out = det().analyze(text[:MAX_CHARS], alpha=body.alpha)
-    if "error" in out:
-        raise HTTPException(400, out["error"])
+    out = run(text[:MAX_CHARS], body.alpha, body.lang)
     out["truncated"] = len(text) > MAX_CHARS
     out["ms"] = round(1000 * (time.perf_counter() - t), 1)
     return out
 
 
 @app.get("/api/attacks")
-def attacks():
-    return [{"key": k, "label": v} for k, v in ATTACK_LABELS.items()]
+def attacks(lang: str = "hinglish"):
+    keys = LANG_ATTACKS.get(lang, list(ATTACKS))
+    return [{"key": k, "label": ATTACK_LABELS[k]} for k in keys]
 
 
 @app.post("/api/attack")
@@ -76,21 +107,21 @@ def attack(body: AttackIn):
     text = body.text.strip()[:MAX_CHARS]
     if not text:
         raise HTTPException(400, "Please enter some text.")
+    used, auto, _ = route(text, body.lang)
     edited = ATTACKS[body.attack](text, random.Random(body.seed))
-    d = det()
+    d = det(used)
     a, b = d.analyze(text, alpha=body.alpha), d.analyze(edited, alpha=body.alpha)
-    # what a detector that never saw edited text would say (the plain n-gram baseline)
-    base = d.meta.get("baseline")
-    resp = {"original": text, "edited": edited, "before": a, "after": b}
+    resp = {"original": text, "edited": edited, "before": a, "after": b, "lang": used, "lang_name": LANGS[used],
+            "lang_auto": auto}
+    base = d.meta.get("baseline")   # the plain word n-gram model, never trained on edited text
     if base is not None:
-        import numpy as np
         resp["baseline_before"] = round(float(1 / (1 + np.exp(-base.logit([text])[0]))), 4)
         resp["baseline_after"] = round(float(1 / (1 + np.exp(-base.logit([edited])[0]))), 4)
     return resp
 
 
 @app.post("/api/batch")
-async def batch(file: UploadFile = File(...), alpha: float = 0.1):
+async def batch(file: UploadFile = File(...), alpha: float = 0.1, lang: str = "auto"):
     raw = await file.read()
     if len(raw) > 2_000_000:
         raise HTTPException(400, "File too large (limit 2 MB).")
@@ -99,7 +130,6 @@ async def batch(file: UploadFile = File(...), alpha: float = 0.1):
     except UnicodeDecodeError:
         raise HTTPException(400, "Please upload a UTF-8 text or CSV file.")
     name = (file.filename or "").lower()
-    items = []
     if name.endswith(".csv"):
         rdr = csv.DictReader(io.StringIO(content))
         cols = rdr.fieldnames or []
@@ -108,25 +138,34 @@ async def batch(file: UploadFile = File(...), alpha: float = 0.1):
             raise HTTPException(400, "CSV needs a header row with a 'text' column.")
         items = [r.get(col, "") or "" for r in rdr]
     else:
-        items = [l for l in content.splitlines()]
+        items = content.splitlines()
     items = [t.strip() for t in items if t and t.strip()][:500]
     if not items:
         raise HTTPException(400, "No text found in the file.")
-    d = det()
     rows = []
     for i, t in enumerate(items, 1):
-        r = d.analyze(t[:MAX_CHARS], alpha=alpha)
-        if "error" in r:
+        try:
+            r = run(t[:MAX_CHARS], alpha, lang)
+        except HTTPException:
             continue
-        rows.append({"id": i, "text": t, "verdict": r["verdict"], "p_ai": r["p_ai"], "cmi": r["codemix"]["cmi"],
-                     "hindi_share": r["codemix"]["hindi_share"], "warning": " ".join(r["warnings"])})
+        rows.append({"id": i, "text": t, "language": r["lang_name"], "verdict": r["verdict"], "p_ai": r["p_ai"],
+                     "cmi": r["codemix"]["cmi"], "hindi_share": r["codemix"]["hindi_share"],
+                     "warning": " ".join(r["warnings"])})
     return {"n": len(rows), "rows": rows,
-            "summary": {k: sum(r["verdict"] == k for r in rows) for k in ("AI", "Human", "Uncertain")}}
+            "summary": {k: sum(r["verdict"] == k for r in rows) for k in ("AI", "Human", "Uncertain")},
+            "languages": {LANGS[l]: sum(r["language"] == LANGS[l] for r in rows) for l in LANGS}}
 
 
 @app.get("/api/metrics")
-def metrics():
-    return JSONResponse(json.loads((MODEL_DIR / "metrics.json").read_text()))
+def metrics(lang: str = "hinglish"):
+    if lang not in LANGS or not (PATHS[lang] / "metrics.json").exists():
+        raise HTTPException(404, "No results for that language.")
+    return JSONResponse(json.loads((PATHS[lang] / "metrics.json").read_text()))
+
+
+@app.get("/api/router")
+def router_results():
+    return JSONResponse(json.loads((MODEL_DIR / "router.json").read_text()))
 
 
 @app.get("/api/examples")
@@ -136,4 +175,5 @@ def examples():
 
 @app.on_event("startup")
 def warm():
-    det()
+    for l in available():
+        det(l)

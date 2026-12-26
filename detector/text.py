@@ -1,4 +1,5 @@
-"""Text cleaning, sentence splitting and tokenisation for Roman-script Hinglish."""
+"""Text cleaning, sentence splitting and tokenisation for Hinglish (Roman script), English and
+Hindi (Devanagari)."""
 import re
 import unicodedata
 
@@ -6,7 +7,8 @@ URL = re.compile(r"https?\s*:?\s*/\s*/\s*\S+|www\.\S+|\b(?:t|pic\.twitter)\s*\.\
 MENTION = re.compile(r"@\s*_?\s*\w+")
 EMOJI_NAME = re.compile(r":[A-Za-z0-9_\-]+:")
 EMOJI = re.compile("[\U0001F000-\U0001FAFF\u2600-\u27BF\uFE0F\u200d]")
-TOKEN = re.compile(r"[A-Za-z]+(?:'[A-Za-z]+)?|\d+|[^\sA-Za-z\d]")
+L = "A-Za-z\u0900-\u0963\u0971-\u097F"   # Latin letters plus Devanagari letters, vowel signs and virama
+TOKEN = re.compile(rf"[{L}]+(?:'[A-Za-z]+)?|\d+|[^\s{L}\d]")
 SENT_END = re.compile(r"(?<=[.!?।])\s+|\n+")
 
 

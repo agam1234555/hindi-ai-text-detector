@@ -1,52 +1,128 @@
 {
-  "detect": [
-    {
-      "title": "Human tweet",
-      "text": "Buddhi Maryam Suno Pakistanio ke LANAT tumarre CHOR khandan per = From A Proud Pakistani Pukhtun"
-    },
-    {
-      "title": "AI tweet",
-      "text": "Seriously tho, lifetime ban karo Godi media aur BJPigs. Total disgrace! And that Shehzaad, just leave him to discuss himself, yaar."
-    },
-    {
-      "title": "Human chat",
-      "text": "arey to block krdena mujhse dikkat lge to"
-    },
-    {
-      "title": "AI chat",
-      "text": "koi bhi main karta hoon lekin main khaas hoon"
-    },
-    {
-      "title": "Mixed: human + AI",
-      "text": "Good Morning sagi akka and priya Happy Morning Happy Sunday ADV H. Main kuchh bhi kar sakta hoon lekin meri maa kaha hai meri zindagi ki sabse badi zaroorat hai ek acchi biwi th kya kr liya? thk thk thk mere baare me kuch bhi jhoot bologe to q baat karu."
-    }
-  ],
-  "ai_samples": [
-    "LuV Piti Sumiran pray for more sewa aadha more blessings good morning prayerinLotusFeet",
-    "Tumhari khushi mere liye sab ka mukhya hai, main har pal tumhare liye sochta rehta, aapke liye sab kuch kar sakta hu",
-    "Ye verdict 2019 kuchh na kuchh logon ko chinta de raha hai par main toh khud ko feel kar raha hoon",
-    "15DaysToBHARAT se pahle maine socha tha ki main apni zindagi ko kuchh alag banayunga par abhi toh woh sahi hua hai",
-    "Main apne dil ko 15DaysToBHARAT ke saath hi leke aata hoon aur kahaani bhi uski zindagi ke saath hi badal gayi hai",
-    "Har din pehli baar kyu dhoondhate hain log meri pasandida profile pe toh kabhi log meri vajahon ko samajhte nhi",
-    "Jab maine apne friend se poocha ki meri biwi kaisi hai to unhone kaha \"wah to wo ek bahut hi achchi lady hai",
-    "Bina pani ke palwal kaise banti, is baat par socho koi bhi, kisano ko pani milti hai ya fir unhein bani karni padti hai",
-    "Mujhe lagta hai ki parivahan vibhag ko ek simple app banaiye jismein aap sabhi data ek jagah par ho",
-    "Main kahaan tha ki Hinduism aisi hi rehti hai? Tumhe pata hai kya koi baat hai?",
-    "Prtk Bhai kya apne ghar me famous ho paaye. Aur kya Modi ji ki bandh karne se kam ho paaye.",
-    "Sir congrats pashupaalan ministry. Is ministry ke liye humara India kya karega, ye koi new innovation karo."
-  ],
+  "detect": {
+    "hinglish": [
+      {
+        "title": "Human tweet",
+        "text": "Buddhi Maryam Suno Pakistanio ke LANAT tumarre CHOR khandan per = From A Proud Pakistani Pukhtun"
+      },
+      {
+        "title": "AI tweet",
+        "text": "Seriously tho, lifetime ban karo Godi media aur BJPigs. Total disgrace! And that Shehzaad, just leave him to discuss himself, yaar."
+      },
+      {
+        "title": "Human chat",
+        "text": "arey to block krdena mujhse dikkat lge to"
+      },
+      {
+        "title": "AI chat",
+        "text": "koi bhi main karta hoon lekin main khaas hoon"
+      },
+      {
+        "title": "Mixed: human + AI",
+        "text": "Good Morning sagi akka and priya Happy Morning Happy Sunday ADV H. Main kuchh bhi kar sakta hoon lekin meri maa kaha hai meri zindagi ki sabse badi zaroorat hai ek acchi biwi th kya kr liya? thk thk thk mere baare me kuch bhi jhoot bologe to q baat karu"
+      }
+    ],
+    "en": [
+      {
+        "title": "Human tweet",
+        "text": "Find us at Arrington this Saturday 11/3 at 5pm... Bring a picnic... a blanket... and cozy up with some Wine and Jazz"
+      },
+      {
+        "title": "AI tweet",
+        "text": "Anyone else think family religion is basically just a really strong suggestion? It's kinda intense how easily it sticks."
+      },
+      {
+        "title": "Human chat",
+        "text": "I'm really going to miss you.Take care of yourself."
+      },
+      {
+        "title": "AI chat",
+        "text": "Almost there! He's coming, don't move."
+      },
+      {
+        "title": "Mixed: human + AI",
+        "text": "WVU goes for it on every 4th down. Is our kicker worst than Cundiff?. Found the BEST thrift store haul today! Seriously, so many gems. Just checking in - still waiting to hear back! Things are going fairly well. How about you?"
+      }
+    ],
+    "hi": [
+      {
+        "title": "Human news",
+        "text": "इसमें ये भी कहा गया, अभियान को पूरा करने के लिए तय की समयसीमा जो कि अक्टूबर तक इसे पूरा किया जाना है काफी चुनौतीपूर्ण है."
+      },
+      {
+        "title": "AI news",
+        "text": "नई दिल्ली। भारत सरकार ने महिलाओं के लिए विशेष रुप से विकसित नारी पोर्टल का शुभारंभ किया। केंद्रीय मंत्री स्मृति ईरानी ने राजधानी के विज्ञान भवन में आयोजित समारोह में इस तकनीकी नवाचार का उद्घाटन किया।"
+      },
+      {
+        "title": "Human review",
+        "text": "नई दुल्हन उमा का नए शहर में न ढल पाना और फिर जंगली ख्यालों का पैदा होना जिसे उसको सुनसान रातों में पूरा करते दिखाया गया है।"
+      },
+      {
+        "title": "AI review",
+        "text": "'अभिनय' के क्षेत्र में यह चलचित्र एक उत्कृष्ट उदाहरण प्रस्तुत करता है। मुख्य भूमिका में अभिनेता ने अपने पात्र के आंतरिक द्वंद्व को इतनी सूक्ष्मता से चित्रित किया है कि दर्शक उसकी पीड़ा से सहज ही जुड़ जाते हैं।"
+      },
+      {
+        "title": "Mixed: human + AI",
+        "text": "अहमद ने कहा कि अहमदाबाद में दलितों और मुसलमानों की बड़ी आबादी ऐसी ही बस्तियों और ऐसी ही परिस्थितियों में रहती है. वहां एक छोटी मोबाइल लैट्रिन वैन जिसके पीछे दो केबिन लगे थे पास में ही खड़ी थी, इसके भी चरों ओर मल पसरा था । राज्य सरकारों को भी इस संदर्भ में तैयारियाँ करने के निर्देश दिए जाएंगे। डाकघर एवं बैंक इसके क्रियान्वयन में महत्वपूर्ण भूमिका निभाएंगे। डिजिटल प्लेटफॉर्म के माध्यम से आवेदन प्रक्रिया सरल बनाई जाएगी। सुरों का ऐसा सुमेल दुर्लभ है जो दर्शक को फिल्म के भावुक क्षणों में पूरी तरह डुबो देता है। संगीतकार की धुनें चित्रपट के दृश्यों के साथ पूर्णतः एकाकार हो गई हैं। लाइव हिन्दुस्तान मोना सिंह ने टीवी से अपने करियर की शुरुआत की थी और आज वह ना सिर्फ बड़े पर्दे पर बल्कि ओटीटी पर भी कमाल कर रही हैं।"
+      }
+    ]
+  },
+  "ai_samples": {
+    "hinglish": [
+      "LuV Piti Sumiran pray for more sewa aadha more blessings good morning prayerinLotusFeet",
+      "Tumhari khushi mere liye sab ka mukhya hai, main har pal tumhare liye sochta rehta, aapke liye sab kuch kar sakta hu",
+      "Ye verdict 2019 kuchh na kuchh logon ko chinta de raha hai par main toh khud ko feel kar raha hoon",
+      "15DaysToBHARAT se pahle maine socha tha ki main apni zindagi ko kuchh alag banayunga par abhi toh woh sahi hua hai",
+      "Main apne dil ko 15DaysToBHARAT ke saath hi leke aata hoon aur kahaani bhi uski zindagi ke saath hi badal gayi hai",
+      "Har din pehli baar kyu dhoondhate hain log meri pasandida profile pe toh kabhi log meri vajahon ko samajhte nhi",
+      "Bina pani ke palwal kaise banti, is baat par socho koi bhi, kisano ko pani milti hai ya fir unhein bani karni padti hai",
+      "Mujhe lagta hai ki parivahan vibhag ko ek simple app banaiye jismein aap sabhi data ek jagah par ho",
+      "kaise aapka real name toh kahaan pata kiya?",
+      "Hey u, Akash! What's up today?",
+      "yeh building design ka paper, totally confusing, man!",
+      "ok fine, but let's chat tomorrow, okay? promise?"
+    ],
+    "en": [
+      "just realized my cat's been watching me for years and it's kinda unsettling",
+      "I got 2 tickets to Leonard Cohen! Anyone wanna grab them with me? Face value is around $300.",
+      "gonna give it my best shot tomorrow, hope the crowd loves me just as much as they love Shawn",
+      "Okay, seriously, a snow goose migration... I'm in. Let's do this Saturday!",
+      "My brain is fried. Need a serious escape. Mount Snowdon here I come! Let's go, tiny mountain, let's go!",
+      "Skylynn's back with Nash, no time like the present, subscribe!",
+      "Two days until NE Fitness Weekend! Seriously hyped for this, check-in starts Friday at 4pm - don't be late!",
+      "Netflix renewal is delayed, fingers crossed it's not a rerun",
+      "Just saying, that table's blocking the light.",
+      "Busy this week, but I'm clear next weekend.",
+      "Could be, honestly. Worth a look, I reckon.",
+      "Just landed a super lucrative project, can't wait to start working on it."
+    ],
+    "hi": [
+      "इनके माध्यम से महिलाओं को स्वरोजगार की दिशा में प्रोत्साहन मिला, जिससे उनकी स्वयं सहायता समूहों की गतिशीलता में तेजी आई। इस पहल ने स्थानीय स्तर पर रोजगार के अवसर बाए, खासतौर से उन क्षेत्रों में जहाँ पारंपरिक नौकरियाँ उपलब्ध नहीं थीं।",
+      "स्थानीय पुलिस ने जलभराव वाले इलाकों में गश्त बढ़ा दी है। दिल्ली के मुख्यमंत्री ने आज दोपहर में आपात स्थिति की समीक्षा की। केंद्रीय गृह मंत्रालय ने दिल्ली प्रशासन के साथ समन्वय",
+      "एक प्रमुख विपक्षी दल के नेता ने राज्यसभा में कहा कि सरकार को अपनी नीतियों पर पुनर्विचार करना चाहिए। किसान आंदोलन के समर्थन में कला के क्षेत्र से आए कई कलाकारों ने नाटक, गीत और कविताओं के माध्यम से जनजागरण का प्रयास किया।",
+      "इस अभियान का मुख्य लक्ष्य देश को खुले में शौच से मुक्त करना था। अब समूचे राष्ट्र में इस दिशा में अभूतपूर्व सफलता दर्ज की गई है।",
+      "एक गाँव की युवा महिला ने आज अपने गाँव में ही एक स्वयं सहायता समूह शुरू किया है, जिसका उद्देश्य महिला सशक्तिकरण के माध्यम से आर्थिक स्वतंत्रता प्राप्त करना है।",
+      "मध्य प्रदेश ने स्वच्छता के क्षेत्र में ऐतिहासिक उपलब्धि हासिल करते हुए पूरे राज्य को खुले में शौच से मुक्त घोषित किया है। अनेक सरकारी और सामाजिक संगठनों के संयुक्त प्रयासों के चलते जागरूकता अभियानों को तेज़ किया गया, जिससे ग्रामीण तथा शहरी क्षेत्रों में व्यक्तिगत शौचालयों का तेजी से निर्माण हुआ।",
+      "स्थानीय स्वयंसेवी संस्थाओं के योगदान से शिविर, रैली एवं नुक्कड़ नाटक जैसी पहलों ने लोगों की सोच में महत्वपूर्ण बदलाव लाने का कार्य किया। इसके परिणामस्वरूप कन्या भ्रूण हत्या की घटनाओं में उल्लेखनीय गिरावट दर्ज की गई।",
+      "खबर है कि नई व्यवस्था में समय से पहले एक्जिट लेने वाले लाभार्थियों को अधिकतर योगदान वापस मिलने की संभावना है, हालांकि पूर्ण पेंशन लाभ का त्याग करना पड़ सकता है।",
+      "कथानक की संरचना अत्यंत संयमित है—कोई अचानक मोड़, कोई जबरदस्त ट्विस्ट नहीं; पर यही संयम इसे एक अद्वितीय वास्तविकता का रूप देता है। घटनाएँ एक-दूसरे से स्वाभाविक रूप से जुड़ी हैं, जैसे कि जीवन के प्रवाह में छोटे-छोटे क्षणों का संगम।",
+      "निर्देशन की बात करें तो निर्देशक ने इस कठिन विषय को बड़ी सरलता और प्रौढ़ता के साथ चित्रित किया है। उन्होंने इन पात्रों के भावनात्मक आयामों को गहराई से उजागर किया, जिसकी वजह से फिल्म कहीं भी कृत्रिम या ओवरड्रामैटिक नहीं लगती।",
+      "है। सहायक कलाकारों ने कोई ओवर-एक्सप्रेशन नहीं किया; उनके प्रदर्शन में एक अदृश्य तनाव छिपा है, जो कभी भी विस्फोटित नहीं होता, परंतु सदैव मौजूद रहता है।",
+      "अभिनय की दुनिया में यह फिल्म एक अद्वितीय उदाहरण है, जहाँ प्रत्येक कलाकार ने अपने पात्र को जीवंत करने के लिए शारीरिक भाषा को अपना मुख्य साधन बनाया है।"
+    ]
+  },
   "batch_sample": [
-    "Good Morning sagi akka and priya Happy Morning Happy Sunday ADV H",
-    "Buddhi Maryam Suno Pakistanio ke LANAT tumarre CHOR khandan per = From A Proud Pakistani Pukhtun",
     "I WISH VERY HAPPY AND BLESSED RAMADAN OR RAMJAAN MONTH TO THE ALMOST MOST POWERFUL CELEBRITY TABU G OF BOLLYWOOD",
-    "Main kuchh bhi kar sakta hoon lekin meri maa kaha hai meri zindagi ki sabse badi zaroorat hai ek acchi biwi",
-    "Seriously tho, lifetime ban karo Godi media aur BJPigs. Total disgrace! And that Shehzaad, just leave him to discuss himself, yaar.",
     "Yaaro, tere heart ki zaroorat bullet ke bad hoti hai, bura hai yaar, tere logon ko dekha do.",
-    "mere baare me kuch bhi jhoot bologe to q baat karu",
-    "arey to block krdena mujhse dikkat lge to",
     "achha han isme sirf msg send ho sakte",
-    "th kya kr liya? thk thk thk",
-    "koi bhi main karta hoon lekin main khaas hoon",
-    "yeh toh tumhare life ka ek aisa phase h"
+    "yeh toh tumhare life ka ek aisa phase h",
+    "Everton FC transfer rumours: Blues to make January move for Arsenal man, Moyes' Premier League..",
+    "Skylynn's back with Nash, no time like the present, subscribe!",
+    "You mean, you like the pictures of the beautiful models... Hello?",
+    "Friday morning works for me, totally!",
+    "इसमें ये नहीं बताया गया कि जारी की गई रकम में से कितने का इस्तेमाल किया गया. स्वच्छ भारत मिशन से सीधे तौर पर जुड़े दस्तावेजों ने भी ये सवाल खड़े किए कि ये मिशन मैन्युअल स्कैवेंजिंग को कितनी गंभीरता से ले रहा है.",
+    "निर्माण कार्यों में गुणवत्ता की भारी कमी पाई गई है। ठेकेदारों द्वारा घटिया सामग्री के प्रयोग के आरोप लगे हैं। निगरानी तंत्र की पूर्णतः विफलता स्पष्ट दिखाई देती है।",
+    "उन्होंने जिस सादगी ईमानदारी और गहराई से इस कहानी को दिखाया है वो काबिल ए तारीफ है। फिल्म की रफ्तार एक पल के लिए भी ढीली नहीं पड़ती और हर सीन दिल से जुड़ता है।",
+    "सिनेमाटोग्राफी अत्यंत आकर्षक है, जिसमें हर फ्रेम एक चित्र की तरह सजकर सामने आता है। प्रकाश और रंगों का संतुलन माहौल को और भी सजीव बनाता है।"
   ]
 }
