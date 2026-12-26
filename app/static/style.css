@@ -129,6 +129,7 @@ button{font:inherit}
 .spinner{display:inline-block;width:14px;height:14px;border:2px solid currentColor;border-right-color:transparent;border-radius:50%;animation:spin .7s linear infinite;vertical-align:-2px;margin-right:6px}
 @keyframes spin{to{transform:rotate(360deg)}}
 @media (max-width:900px){.grid-2,.steps{grid-template-columns:1fr}.kpis,.stats{grid-template-columns:repeat(2,1fr)}.brow{grid-template-columns:130px 1fr 54px}.top-inner{height:auto;flex-wrap:wrap;padding:10px 20px}nav{margin-left:0}}
+@media (max-width:600px){.brand{flex:1}.top-inner nav{order:3;width:100%;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}nav a{white-space:nowrap}}
 @media print{.top,.controls,#tabs,.foot,.btns,.chips,#theme{display:none!important}.tab{display:none!important}#tab-detect{display:block!important}.card{box-shadow:none;break-inside:avoid}}
 .lang-row{display:flex;align-items:center;gap:10px;margin:0 0 10px;flex-wrap:wrap}
 .lang-badge{display:inline-block;margin-left:6px;padding:4px 10px;border-radius:999px;font-size:.8rem;font-weight:700;background:var(--bg);border:1px solid var(--line);color:var(--muted);vertical-align:middle}

@@ -3,13 +3,13 @@ __pycache__/
 .venv/
 models_smoke/
 *.gguf
+dist-web/
 
 # local files on the dev PC
 IndicDetect/
 docs/
 train.log
 .streamlit/
-models_smoke/
 models/*/test_split.json
 data/en/raw/
 data/en/data_human_en.json

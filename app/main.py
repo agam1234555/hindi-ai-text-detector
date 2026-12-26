@@ -111,6 +111,8 @@ def attack(body: AttackIn):
     edited = ATTACKS[body.attack](text, random.Random(body.seed))
     d = det(used)
     a, b = d.analyze(text, alpha=body.alpha), d.analyze(edited, alpha=body.alpha)
+    if "error" in a or "error" in b:   # e.g. only numbers and punctuation, which the edit removes
+        raise HTTPException(400, a.get("error") or b["error"])
     resp = {"original": text, "edited": edited, "before": a, "after": b, "lang": used, "lang_name": LANGS[used],
             "lang_auto": auto}
     base = d.meta.get("baseline")   # the plain word n-gram model, never trained on edited text
@@ -160,17 +162,17 @@ async def batch(file: UploadFile = File(...), alpha: float = 0.1, lang: str = "a
 def metrics(lang: str = "hinglish"):
     if lang not in LANGS or not (PATHS[lang] / "metrics.json").exists():
         raise HTTPException(404, "No results for that language.")
-    return JSONResponse(json.loads((PATHS[lang] / "metrics.json").read_text()))
+    return JSONResponse(json.loads((PATHS[lang] / "metrics.json").read_text(encoding="utf-8")))
 
 
 @app.get("/api/router")
 def router_results():
-    return JSONResponse(json.loads((MODEL_DIR / "router.json").read_text()))
+    return JSONResponse(json.loads((MODEL_DIR / "router.json").read_text(encoding="utf-8")))
 
 
 @app.get("/api/examples")
 def examples():
-    return JSONResponse(json.loads((MODEL_DIR / "examples.json").read_text()))
+    return JSONResponse(json.loads((MODEL_DIR / "examples.json").read_text(encoding="utf-8")))
 
 
 @app.on_event("startup")
