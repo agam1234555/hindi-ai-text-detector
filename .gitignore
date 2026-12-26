@@ -9,3 +9,4 @@ IndicDetect/
 docs/
 train.log
 .streamlit/
+dist-web/

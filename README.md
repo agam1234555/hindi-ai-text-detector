@@ -1,44 +1,116 @@
-# HinglishGuard: detecting AI-written Hinglish
+# HinglishGuard
 
-HinglishGuard is a sentence-level detector for **Hinglish**: Hindi written in English (Roman) letters, mixed with English, the way people in India text and tweet. It labels each sentence as **AI**, **Human** or **Uncertain**, and explains its decision word by word.
+Finds AI-written text in **Hinglish**: Hindi typed in English letters and mixed with English, the way people in India text and tweet. It labels each sentence **AI**, **Human** or **Uncertain**, and shows which words gave it away.
 
-## What is new
-1. **Matched-prompt Hinglish corpus.**
-   - Human text comes from three public corpora: SentiMix tweets, hinglishNorm chats and Google Hinglish-TOP assistant requests.
-   - AI text comes from three open LLMs (Llama-3.2-3B, Qwen2.5-3B, Gemma-3-4B). Each LLM was prompted with real human examples of the same text type and topic.
-   - Human texts are length-matched to the AI texts, so length cannot give the answer away.
-   - GPT-4 Hinglish conversations are kept as a test set from a generator the model never saw.
-2. **Code-mixing-aware features.**
-   - A Hindi/English word tagger supplies the Code-Mixing Index (Das & Gambäck 2014) and the rate of language switches.
-   - Chat short forms (nhi, kr, h), vowel-dropped words, punctuation habits and other style signals make up 16 features.
-   - These features are fused with character and word n-grams.
-3. **Hardened against evasion.** Training includes copies edited in three ways: humaniser short forms, removed punctuation and case, and typos.
-4. **Honest abstention.** Learn-then-Test risk control (Angelopoulos et al. 2021) decides when to say *Uncertain*.
-5. **Strong baselines.** The project compares against:
-   - word and character n-grams;
-   - fine-tuned MuRIL and HingBERT;
-   - zero-shot log-likelihood and Binoculars.
+**[Open the live demo](https://agam1234555.github.io/hindi-ai-text-detector/)**. It runs fully in your browser, so your text is not sent anywhere.
+
+![HinglishGuard checking a message, sentence by sentence](assets/detect.png)
+
+Python · scikit-learn · FastAPI · plain JavaScript · 9 tests
+
+## Contents
+
+- [Why](#why)
+- [What it does](#what-it-does)
+- [Results](#results)
+- [How it works](#how-it-works)
+- [Run locally](#run-locally)
+- [Project layout](#project-layout)
+- [Tests](#tests)
+- [Reproduce training](#reproduce-training)
+- [Limitations](#limitations)
+- [References](#references)
+
+## Why
+
+Most AI-text detectors are built for clean English. Hinglish has no fixed spelling (*nahi*, *nhi*, *nai*), switches language mid-sentence, and is easy to disguise with chat short forms. I built a matched dataset for it and tested what survives those edits.
+
+## What it does
+
+- **Detect.** Scores every sentence, tags each word as Hindi or English, and highlights the words behind the score.
+- **Attack lab.** Edits AI text the way people try to hide it, then compares the detector with a simple word-based one.
+- **Batch check.** Up to 500 texts from a `.txt` or `.csv` file.
+- **Results.** Every number below, with charts.
+
+| Word influence | Attack lab |
+|---|---|
+| ![Words coloured by how far they pushed the score](assets/words.png) | ![AI text rewritten with chat short forms and scored again](assets/attack.png) |
+
+## Results
+
+Test set: 589 texts the model never saw. "AI missed" is the share of AI texts called human, so lower is better.
+
+| Detector | Accuracy | AI missed | AI missed after chat short forms |
+|---|---:|---:|---:|
+| Word n-grams | 88.5% | 12.5% | 45.4% |
+| Character n-grams | 91.0% | 8.8% | 29.8% |
+| **HinglishGuard** | **91.0%** | **8.5%** | **14.9%** |
+
+- **On clean text it only ties** with character n-grams. The gain is in robustness: it misses half as many disguised texts.
+- **It wrongly flags 9.5% of human texts.** That is too high to accuse anyone on.
+- **New AI models are harder.** With Llama 3.2 or Qwen 2.5 held out of training, accuracy falls to 82.9% and 81.4%, and it misses 37% and 47% of that model's text.
+- **Removing case and punctuation still hurts.** Misses rise to 16.6%, and the word baseline does better there (12.2%).
+- **Saying "Uncertain" works.** At the strictest setting it labels 61% of texts and gets 0.8% of those wrong.
+
+It also beats fine-tuned MuRIL (83.7 macro-F1) and slightly beats HingBERT (90.0) on the clean test, against 91.0 here. All figures are in [`models/metrics.json`](models/metrics.json).
+
+## How it works
+
+```mermaid
+flowchart LR
+  T[Text] --> C[Clean and split<br/>into sentences]
+  C --> N[Character and word<br/>n-grams]
+  C --> L[Hindi / English<br/>word tagger]
+  L --> S[16 style features<br/>code-mixing, short forms,<br/>punctuation]
+  N --> F[Fusion<br/>logistic regression]
+  S --> F
+  F --> R[Risk control] --> O[AI / Human / Uncertain]
+```
+
+1. **Matched data.** 1,949 human texts from three public corpora, and 1,949 from Llama 3.2 3B, Qwen 2.5 3B and Gemma 3 4B. The AI texts were prompted with real examples of the same type and topic, and lengths match (13.8 and 14.1 words), so length cannot give the answer away.
+2. **Code-mixing features.** The word tagger gives the Code-Mixing Index [1] and the rate of language switches. Short forms, dropped vowels and punctuation habits make up the rest.
+3. **Training on edited copies.** The model sees short forms, missing punctuation and typos during training.
+4. **Honest abstention.** Learn-then-Test [2] picks the confidence needed to keep errors under the chosen limit.
+
+### The browser demo
+
+`web/build.py` exports the trained model to about 2.7 MB (1.2 MB when compressed), and `web/detector.js` repeats the Python maths in JavaScript. A test runs both on 798 texts and fails if any score differs by more than 0.00001.
+
+## Run locally
+
+Python 3.13. No keys or accounts.
+
+```bash
+git clone https://github.com/agam1234555/hindi-ai-text-detector.git
+cd hindi-ai-text-detector
+pip install -r requirements.txt
+uvicorn app.main:app --reload      # http://localhost:8000
+```
+
+To build the browser version instead: `python web/build.py`, then serve `dist-web/` with any static server.
 
 ## Project layout
+
 | Path | What it is |
 |---|---|
 | `detector/text.py` | cleaning, tokenising, sentence splitting |
-| `detector/codemix.py` | Hindi/English word tagger, CMI and style features |
-| `detector/model.py` | n-gram model, fusion, Learn-then-Test threshold, `analyze()` |
-| `detector/attacks.py` | humaniser, normalisation and typo edits |
-| `train.py` | builds the dataset, trains every model, evaluates, saves `models/` |
-| `finetune.py` | MuRIL / HingBERT fine-tuning baselines |
-| `zeroshot.py` | log-likelihood and Binoculars baselines |
-| `merge_results.py` | adds the transformer and zero-shot results to `models/metrics.json` |
-| `make_examples.py` | picks demo examples from the test split |
-| `app/` | FastAPI backend and the web UI (HTML/CSS/JS) |
+| `detector/codemix.py` | Hindi/English word tagger and style features |
+| `detector/model.py` | n-gram model, fusion, risk control, `analyze()` |
+| `detector/attacks.py` | the three evasion edits |
+| `app/` | FastAPI backend and the web UI |
+| `web/` | browser version: model export, JavaScript detector, API stand-in |
+| `train.py`, `finetune.py`, `zeroshot.py` | the model, the transformer baselines, the zero-shot baselines |
+| `merge_results.py`, `make_examples.py` | combine the results, pick demo examples |
+| `tests/` | API tests and the Python/JavaScript comparison |
 
-## Run locally
+## Tests
+
 ```bash
-pip install -r requirements.txt
-uvicorn app.main:app --reload
-# open http://localhost:8000
+pip install pytest httpx
+python -m pytest        # the comparison test also needs Node.js
 ```
+
+They run on every push before the demo is deployed.
 
 ## Reproduce training
 The AI-generated texts made for this project are included in `data/gen_*.jsonl`. The human corpora are public but not copied here; clone them into `data/raw/`:
@@ -65,3 +137,10 @@ python train.py && python finetune.py && python zeroshot.py && python merge_resu
 - The model covers short, casual Hinglish only. It is not built for long essays, pure English or Devanagari script.
 - The AI text comes from small open models. Newer or larger models may write differently.
 - A detector score is evidence, not proof. Never use it alone to accuse anyone.
+
+## References
+
+1. Das, A. and Gambäck, B. (2014). Identifying Languages at the Word Level in Code-Mixed Indian Social Media Text. *ICON 2014*.
+2. Angelopoulos, A. N., Bates, S., Candès, E. J., Jordan, M. I. and Lei, L. (2021). Learn then Test: Calibrating Predictive Algorithms to Achieve Risk Control. *arXiv:2110.01052*.
+3. Patwa, P. et al. (2020). SemEval-2020 Task 9: Sentiment Analysis for Code-Mixed Social Media Text. *SemEval 2020*. Source of the tweets and word-level language tags.
+4. Hans, A. et al. (2024). Spotting LLMs With Binoculars: Zero-Shot Detection of Machine-Generated Text. *ICML 2024*. One of the baselines.
