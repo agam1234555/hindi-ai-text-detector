@@ -2,11 +2,11 @@
   "detect": [
     {
       "title": "Human tweet",
-      "text": "Buddhi Maryam Suno Pakistanio ke LANAT tumarre CHOR khandan per = From A Proud Pakistani Pukhtun"
+      "text": "Tatkal to hum kya book karte Website to GolGol ghumna hi band nahi kiya IRCTC Sir"
     },
     {
       "title": "AI tweet",
-      "text": "Seriously tho, lifetime ban karo Godi media aur BJPigs. Total disgrace! And that Shehzaad, just leave him to discuss himself, yaar."
+      "text": "Yeh tweet dekh ke pata chala ki koi bhi game mein, consistency important hai. Don't give up!"
     },
     {
       "title": "Human chat",
@@ -22,26 +22,22 @@
     }
   ],
   "ai_samples": [
-    "LuV Piti Sumiran pray for more sewa aadha more blessings good morning prayerinLotusFeet",
+    "Yeh tweet dekh ke pata chala ki koi bhi game mein, consistency important hai. Don't give up!",
+    "Sab kuch theek karta hai lekin ek baat sach hai apke fans ka pyaar sach hai",
+    "Kisi bhi prayaas ki koshish karein aur kisi bhi tanav par chhod dein, tumhara sapna sach ho jayega aur mujhe bhi aapki safalta ka khushi mehsoos hogi.",
     "Tumhari khushi mere liye sab ka mukhya hai, main har pal tumhare liye sochta rehta, aapke liye sab kuch kar sakta hu",
-    "Ye verdict 2019 kuchh na kuchh logon ko chinta de raha hai par main toh khud ko feel kar raha hoon",
-    "15DaysToBHARAT se pahle maine socha tha ki main apni zindagi ko kuchh alag banayunga par abhi toh woh sahi hua hai",
-    "Main apne dil ko 15DaysToBHARAT ke saath hi leke aata hoon aur kahaani bhi uski zindagi ke saath hi badal gayi hai",
     "Har din pehli baar kyu dhoondhate hain log meri pasandida profile pe toh kabhi log meri vajahon ko samajhte nhi",
-    "Jab maine apne friend se poocha ki meri biwi kaisi hai to unhone kaha \"wah to wo ek bahut hi achchi lady hai",
-    "Bina pani ke palwal kaise banti, is baat par socho koi bhi, kisano ko pani milti hai ya fir unhein bani karni padti hai",
+    "Kabhi kabhi maine socha ki har rasta hi badla avsar hai, lekin jahan se tum aaye woh kuch bhi nahi hai, kya isse suna hai?",
     "Mujhe lagta hai ki parivahan vibhag ko ek simple app banaiye jismein aap sabhi data ek jagah par ho",
-    "Main kahaan tha ki Hinduism aisi hi rehti hai? Tumhe pata hai kya koi baat hai?",
-    "Prtk Bhai kya apne ghar me famous ho paaye. Aur kya Modi ji ki bandh karne se kam ho paaye.",
-    "Sir congrats pashupaalan ministry. Is ministry ke liye humara India kya karega, ye koi new innovation karo."
+    "Main bhi aisa hi socha tha, lekin toh sahi nahi kyu kiye, ab aaj se nahi."
   ],
   "batch_sample": [
     "Good Morning sagi akka and priya Happy Morning Happy Sunday ADV H",
-    "Buddhi Maryam Suno Pakistanio ke LANAT tumarre CHOR khandan per = From A Proud Pakistani Pukhtun",
-    "I WISH VERY HAPPY AND BLESSED RAMADAN OR RAMJAAN MONTH TO THE ALMOST MOST POWERFUL CELEBRITY TABU G OF BOLLYWOOD",
+    "Tatkal to hum kya book karte Website to GolGol ghumna hi band nahi kiya IRCTC Sir",
+    "Maine Nahi dekhi... but in raaz everything is superb... Song best the Sabhi Horror b Shandar tha",
     "Main kuchh bhi kar sakta hoon lekin meri maa kaha hai meri zindagi ki sabse badi zaroorat hai ek acchi biwi",
-    "Seriously tho, lifetime ban karo Godi media aur BJPigs. Total disgrace! And that Shehzaad, just leave him to discuss himself, yaar.",
-    "Yaaro, tere heart ki zaroorat bullet ke bad hoti hai, bura hai yaar, tere logon ko dekha do.",
+    "Yeh tweet dekh ke pata chala ki koi bhi game mein, consistency important hai. Don't give up!",
+    "Sab kuch theek karta hai lekin ek baat sach hai apke fans ka pyaar sach hai",
     "mere baare me kuch bhi jhoot bologe to q baat karu",
     "arey to block krdena mujhse dikkat lge to",
     "achha han isme sirf msg send ho sakte",

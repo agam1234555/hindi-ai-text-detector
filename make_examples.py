@@ -1,45 +1,60 @@
-"""Pick demo examples for the web app from the held-out test split (never seen in training)."""
+"""Write the demo examples. Every text comes from the held-out test split (never seen in training).
+
+They are chosen by hand: the source tweets include abuse and politics, which do not belong in a demo.
+They are clear-cut cases, so they do not show typical accuracy. See models/metrics.json for that.
+"""
 import json
-import random
 from pathlib import Path
 
-import joblib
-
 M = Path("models")
-det = joblib.load(M / "detector.joblib")
-split = json.load(open(M / "test_split.json"))
-test = split["test"]
-rng = random.Random(7)
+test = json.load(open(M / "test_split.json", encoding="utf-8"))["test"]
+label = {r["text"]: r["label"] for r in test}
 
+human_tweets = [
+    "Good Morning sagi akka and priya Happy Morning Happy Sunday ADV H",
+    "Tatkal to hum kya book karte Website to GolGol ghumna hi band nahi kiya IRCTC Sir",
+    "Maine Nahi dekhi... but in raaz everything is superb... Song best the Sabhi Horror b Shandar tha",
+]
+ai_tweets = [
+    "Main kuchh bhi kar sakta hoon lekin meri maa kaha hai meri zindagi ki sabse badi zaroorat hai ek acchi biwi",
+    "Yeh tweet dekh ke pata chala ki koi bhi game mein, consistency important hai. Don't give up!",
+    "Sab kuch theek karta hai lekin ek baat sach hai apke fans ka pyaar sach hai",
+]
+human_chats = [
+    "mere baare me kuch bhi jhoot bologe to q baat karu",
+    "arey to block krdena mujhse dikkat lge to",
+    "achha han isme sirf msg send ho sakte",
+]
+ai_chats = [
+    "th kya kr liya? thk thk thk",
+    "koi bhi main karta hoon lekin main khaas hoon",
+    "yeh toh tumhare life ka ek aisa phase h",
+]
+ai_samples = [
+    ai_tweets[1],
+    ai_tweets[2],
+    "Kisi bhi prayaas ki koshish karein aur kisi bhi tanav par chhod dein, tumhara sapna sach ho jayega aur mujhe bhi aapki safalta ka khushi mehsoos hogi.",
+    "Tumhari khushi mere liye sab ka mukhya hai, main har pal tumhare liye sochta rehta, aapke liye sab kuch kar sakta hu",
+    "Har din pehli baar kyu dhoondhate hain log meri pasandida profile pe toh kabhi log meri vajahon ko samajhte nhi",
+    "Kabhi kabhi maine socha ki har rasta hi badla avsar hai, lekin jahan se tum aaye woh kuch bhi nahi hai, kya isse suna hai?",
+    "Mujhe lagta hai ki parivahan vibhag ko ek simple app banaiye jismein aap sabhi data ek jagah par ho",
+    "Main bhi aisa hi socha tha, lekin toh sahi nahi kyu kiye, ab aaj se nahi.",
+]
 
-def pick(label, style, n, min_words=8, confident=True):
-    pool = [r for r in test if r["label"] == label and r["style"] == style and len(r["text"].split()) >= min_words]
-    rng.shuffle(pool)
-    out = []
-    for r in pool:
-        p = det.proba([r["text"]])[0]
-        if not confident or (p > 0.8 if label else p < 0.2):
-            out.append(r["text"])
-        if len(out) >= n:
-            break
-    if len(out) < n and confident:
-        out += [x for x in pick(label, style, n, min_words, confident=False) if x not in out][:n - len(out)]
-    return out
+assert all(label[t] == 0 for t in human_tweets + human_chats)
+assert all(label[t] == 1 for t in ai_tweets + ai_chats + ai_samples)
 
-
-ht, at = pick(0, "tweet", 3), pick(1, "tweet", 3)
-hc, ac = pick(0, "chat", 3, 5), pick(1, "chat", 3, 5)
-mixed = " ".join([ht[0].rstrip(".") + ".", at[0], ac[0], hc[0].rstrip(".") + "."])
+mixed = " ".join([human_tweets[0] + ".", ai_tweets[0], ai_chats[0], human_chats[0] + "."])
 ex = {
     "detect": [
-        {"title": "Human tweet", "text": ht[1]},
-        {"title": "AI tweet", "text": at[1]},
-        {"title": "Human chat", "text": hc[1]},
-        {"title": "AI chat", "text": ac[1]},
+        {"title": "Human tweet", "text": human_tweets[1]},
+        {"title": "AI tweet", "text": ai_tweets[1]},
+        {"title": "Human chat", "text": human_chats[1]},
+        {"title": "AI chat", "text": ai_chats[1]},
         {"title": "Mixed: human + AI", "text": mixed},
     ],
-    "ai_samples": pick(1, "tweet", 12, 10),
-    "batch_sample": ht + at + hc + ac,
+    "ai_samples": ai_samples,
+    "batch_sample": human_tweets + ai_tweets + human_chats + ai_chats,
 }
-json.dump(ex, open(M / "examples.json", "w"), ensure_ascii=False, indent=2)
-print(json.dumps(ex, ensure_ascii=False, indent=1)[:1500])
+with open(M / "examples.json", "w", encoding="utf-8", newline="\n") as f:
+    json.dump(ex, f, ensure_ascii=False, indent=2)
