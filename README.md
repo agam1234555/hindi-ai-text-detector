@@ -1,31 +1,35 @@
 # HinglishGuard
 
+[![Test and deploy](https://github.com/agam1234555/hindi-ai-text-detector/actions/workflows/pages.yml/badge.svg)](https://github.com/agam1234555/hindi-ai-text-detector/actions/workflows/pages.yml)
+
 Finds AI-written text in **Hinglish**: Hindi typed in English letters and mixed with English, the way people in India text and tweet. It labels each sentence **AI**, **Human** or **Uncertain**, and shows which words gave it away.
 
 **[Open the live demo](https://agam1234555.github.io/hindi-ai-text-detector/)**. It runs fully in your browser, so your text is not sent anywhere.
 
 ![HinglishGuard checking a message, sentence by sentence](assets/detect.png)
 
-Python · scikit-learn · FastAPI · plain JavaScript · 9 tests
+**Stack:** Python 3.13, scikit-learn, FastAPI, plain JavaScript, pytest, GitHub Actions, live demo on GitHub Pages. MuRIL and HingBERT as baselines. 9 tests.
 
 ## Contents
 
-- [Why](#why)
-- [What it does](#what-it-does)
-- [Results](#results)
-- [How it works](#how-it-works)
-- [Run locally](#run-locally)
-- [Project layout](#project-layout)
-- [Tests](#tests)
-- [Reproduce training](#reproduce-training)
-- [Limitations](#limitations)
-- [References](#references)
+1. [Why](#1-why)
+2. [What it does](#2-what-it-does)
+3. [Results](#3-results)
+4. [How it works](#4-how-it-works)
+5. [Run locally](#5-run-locally)
+6. [Project layout](#6-project-layout)
+7. [Tests](#7-tests)
+8. [Reproduce training](#8-reproduce-training)
+9. [Limitations](#9-limitations)
+10. [Roadmap](#10-roadmap)
+11. [Interview cheat sheet](#11-interview-cheat-sheet)
+12. [References](#12-references)
 
-## Why
+## 1. Why
 
 Most AI-text detectors are built for clean English. Hinglish has no fixed spelling (*nahi*, *nhi*, *nai*), switches language mid-sentence, and is easy to disguise with chat short forms. I built a matched dataset for it and tested what survives those edits.
 
-## What it does
+## 2. What it does
 
 - **Detect.** Scores every sentence, tags each word as Hindi or English, and highlights the words behind the score.
 - **Attack lab.** Edits AI text the way people try to hide it, then compares the detector with a simple word-based one.
@@ -36,7 +40,7 @@ Most AI-text detectors are built for clean English. Hinglish has no fixed spelli
 |---|---|
 | ![Words coloured by how far they pushed the score](assets/words.png) | ![AI text rewritten with chat short forms and scored again](assets/attack.png) |
 
-## Results
+## 3. Results
 
 Test set: 589 texts the model never saw. "AI missed" is the share of AI texts called human, so lower is better.
 
@@ -54,7 +58,7 @@ Test set: 589 texts the model never saw. "AI missed" is the share of AI texts ca
 
 It also beats fine-tuned MuRIL (83.7 macro-F1) and slightly beats HingBERT (90.0) on the clean test, against 91.0 here. All figures are in [`models/metrics.json`](models/metrics.json).
 
-## How it works
+## 4. How it works
 
 ```mermaid
 flowchart LR
@@ -76,7 +80,7 @@ flowchart LR
 
 `web/build.py` exports the trained model to about 2.7 MB (1.2 MB when compressed), and `web/detector.js` repeats the Python maths in JavaScript. A test runs both on 798 texts and fails if any score differs by more than 0.00001.
 
-## Run locally
+## 5. Run locally
 
 Python 3.13. No keys or accounts.
 
@@ -89,7 +93,7 @@ uvicorn app.main:app --reload      # http://localhost:8000
 
 To build the browser version instead: `python web/build.py`, then serve `dist-web/` with any static server.
 
-## Project layout
+## 6. Project layout
 
 | Path | What it is |
 |---|---|
@@ -103,7 +107,7 @@ To build the browser version instead: `python web/build.py`, then serve `dist-we
 | `merge_results.py`, `make_examples.py` | combine the results, pick demo examples |
 | `tests/` | API tests and the Python/JavaScript comparison |
 
-## Tests
+## 7. Tests
 
 ```bash
 pip install pytest httpx
@@ -112,7 +116,7 @@ python -m pytest        # the comparison test also needs Node.js
 
 They run on every push before the demo is deployed.
 
-## Reproduce training
+## 8. Reproduce training
 The AI-generated texts made for this project are included in `data/gen_*.jsonl`. The human corpora are public but not copied here; clone them into `data/raw/`:
 
 ```bash
@@ -133,12 +137,28 @@ pip install -r requirements-train.txt
 python train.py && python finetune.py && python zeroshot.py && python merge_results.py && python make_examples.py
 ```
 
-## Limitations
+## 9. Limitations
 - The model covers short, casual Hinglish only. It is not built for long essays, pure English or Devanagari script.
 - The AI text comes from small open models. Newer or larger models may write differently.
 - A detector score is evidence, not proof. Never use it alone to accuse anyone.
 
-## References
+## 10. Roadmap
+
+- [ ] Test against larger and newer AI models
+- [ ] Lower the 9.5% of human texts that are wrongly flagged
+- [ ] Cover longer text
+
+## 11. Interview cheat sheet
+
+**Why not just fine-tune a transformer?** I compared it. MuRIL reached 83.7 macro-F1 and HingBERT 90.0, against 91.0 for this much smaller model, which also runs in a browser.
+
+**How do you know it is not using text length?** The human and AI sets have matching lengths: 13.8 and 14.1 words on average.
+
+**How does it resist disguised text?** Short forms, typos and missing punctuation are added to the training data.
+
+**How do you know the browser version is right?** A test compares its scores with Python on 798 texts.
+
+## 12. References
 
 1. Das, A. and Gambäck, B. (2014). Identifying Languages at the Word Level in Code-Mixed Indian Social Media Text. *ICON 2014*.
 2. Angelopoulos, A. N., Bates, S., Candès, E. J., Jordan, M. I. and Lei, L. (2021). Learn then Test: Calibrating Predictive Algorithms to Achieve Risk Control. *arXiv:2110.01052*.
