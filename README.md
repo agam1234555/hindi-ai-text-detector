@@ -12,6 +12,8 @@ It detects the language, uses the detector trained for it, labels each sentence 
 
 **[Open the live demo](https://agam1234555.github.io/hindi-ai-text-detector/)**. It runs fully in your browser, so your text is not sent anywhere.
 
+**[Open the live server version](https://hinglishguard-y336.onrender.com)**. This one sends your text to the FastAPI server to be scored; the server does not store it. It runs on a free plan, so the first visit can take about a minute while it wakes up.
+
 ![HinglishGuard checking a message, sentence by sentence](assets/detect.png)
 
 **Stack:** Python 3.13, scikit-learn, FastAPI, plain JavaScript, pytest, Docker, GitHub Actions, live demo on GitHub Pages. MuRIL, HingBERT and RoBERTa as baselines. 23 tests.
