@@ -128,6 +128,24 @@ class Detector:
             w.append("This text is mostly in English letters; the Hinglish or English model fits it better.")
         return w
 
+    # ---- many texts at once ----------------------------------------------------------
+    def classify_many(self, texts, alpha=0.1):
+        """Whole-text result for each text, scored as one matrix. Same numbers as analyze(), without the
+        per-sentence and per-word detail. A text with nothing left after cleaning gives None."""
+        out = [None] * len(texts)
+        kept = [(i, c) for i, c in enumerate(map(clean, texts)) if c]
+        if not kept:
+            return out
+        cleaned = [c for _, c in kept]
+        styled = [style_features(c, self.lid) for c in cleaned]
+        feats = np.array([[f[k] for k in FEATURE_NAMES] for f, _ in styled], dtype=np.float32)
+        for (i, c), (f, tags), p in zip(kept, styled, self.proba(cleaned, feats)):
+            p = float(p)
+            out[i] = {"verdict": self.label(p, alpha), "p_ai": round(p, 4), "cmi": round(f["cmi"] * 100, 1),
+                      "hindi_share": round(f["hindi_share"], 3),
+                      "warnings": self._warnings(is_devanagari(c), len(tags), f["hindi_share"])}
+        return out
+
     # ---- full analysis for the app -------------------------------------------------
     def analyze(self, text, alpha=0.1):
         raw = text

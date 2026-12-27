@@ -14,7 +14,7 @@ It detects the language, uses the detector trained for it, labels each sentence 
 
 ![HinglishGuard checking a message, sentence by sentence](assets/detect.png)
 
-**Stack:** Python 3.13, scikit-learn, FastAPI, plain JavaScript, pytest, GitHub Actions, live demo on GitHub Pages. MuRIL, HingBERT and RoBERTa as baselines. 21 tests.
+**Stack:** Python 3.13, scikit-learn, FastAPI, plain JavaScript, pytest, Docker, GitHub Actions, live demo on GitHub Pages. MuRIL, HingBERT and RoBERTa as baselines. 23 tests.
 
 ## Contents
 
@@ -103,6 +103,17 @@ Each language has its own detector with this same design.
 
 `web/build.py` exports the three trained models, and `web/detector.js` repeats the Python maths in JavaScript, including the language router. A visitor downloads the shared word tagger (about 1.4 MB) and then only the detectors they use (1.1 to 2.3 MB each), roughly half that when compressed. Tests run both versions on more than 1,100 texts and fail if any score differs by more than 0.00001.
 
+### Batch speed
+
+A file is scored as one matrix per language, on a worker thread. Measured with 500 Hinglish texts, median of five runs on a 4-core Linux machine:
+
+| | Before | Now |
+|---|---|---|
+| Time for the file | 3.92 s | 0.16 s |
+| Slowest health check meanwhile | 3.87 s | 0.05 s |
+
+Health checks waited because the old version ran on the event loop. The verdicts and scores were identical.
+
 ## 5. Run locally
 
 Python 3.13. No keys or accounts.
@@ -112,6 +123,13 @@ git clone https://github.com/agam1234555/hindi-ai-text-detector.git
 cd hindi-ai-text-detector
 pip install -r requirements.txt
 uvicorn app.main:app --reload      # http://localhost:8000
+```
+
+Or with Docker:
+
+```bash
+docker build -t hinglishguard .
+docker run -p 8000:8000 hinglishguard      # http://localhost:8000
 ```
 
 To build the browser version instead: `python web/build.py`, then serve `dist-web/` with any static server.

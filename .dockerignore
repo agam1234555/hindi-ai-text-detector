@@ -1,0 +1,6 @@
+*
+!requirements.txt
+!app
+!detector
+!models
+**/__pycache__

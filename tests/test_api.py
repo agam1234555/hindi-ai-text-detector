@@ -1,10 +1,12 @@
 import sys
+import threading
 from pathlib import Path
 
 import pytest
 from fastapi.testclient import TestClient
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+from app import main  # noqa: E402
 from app.main import app  # noqa: E402
 
 
@@ -38,6 +40,32 @@ def test_batch_reads_the_text_column(client):
     r = client.post("/api/batch", files={"file": ("a.csv", csv, "text/csv")}).json()
     assert [x["text"] for x in r["rows"]] == ["kya hua, bhai", "sab theek hai yaar"]
     assert sum(r["summary"].values()) == r["n"] == 2
+
+
+def test_batch_gives_the_same_result_as_one_text_at_a_time(client):
+    lines = ["Yaar kal ka plan kya hai? Please confirm kar do.", "कल का प्लान रद्द हो गया है।", "@someone",
+             "The plan for tomorrow is cancelled.", "kya hua"]
+    rows = client.post("/api/batch", files={"file": ("a.txt", "\n".join(lines).encode(), "text/plain")}).json()["rows"]
+    assert [r["id"] for r in rows] == [1, 2, 4, 5]
+    assert {r["language"] for r in rows} == {"Hinglish", "Hindi", "English"}
+    for r in rows:
+        assert r["text"] == lines[r["id"] - 1]
+        one = client.post("/api/analyze", json={"text": r["text"]}).json()
+        assert (r["language"], r["verdict"], r["cmi"]) == (one["lang_name"], one["verdict"], one["codemix"]["cmi"])
+        assert r["p_ai"] == pytest.approx(one["p_ai"], abs=1e-4)
+        assert r["warning"] == " ".join(one["warnings"])
+
+
+def test_batch_is_scored_off_the_event_loop(client, monkeypatch):
+    threads, real = [], main.score_batch
+
+    def spy(*args):
+        threads.append(threading.current_thread().name)
+        return real(*args)
+
+    monkeypatch.setattr(main, "score_batch", spy)
+    assert client.post("/api/batch", files={"file": ("a.txt", "kya hua bhai", "text/plain")}).status_code == 200
+    assert len(threads) == 1 and threads[0].startswith("AnyIO worker thread")
 
 
 @pytest.mark.parametrize("text,lang", [("Yaar kal ka plan kya hai? Mujhe batao.", "hinglish"), ("कल का प्लान रद्द हो गया है।", "hi"),

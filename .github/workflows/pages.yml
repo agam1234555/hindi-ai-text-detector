@@ -22,6 +22,7 @@ jobs:
         with: { node-version: 22 }
       - run: pip install -r requirements.txt pytest httpx
       - run: python -m pytest -q
+      - run: docker build -t hinglishguard .
       - run: python web/build.py
       - uses: actions/upload-pages-artifact@v3
         with: { path: dist-web }

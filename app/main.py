@@ -10,6 +10,7 @@ from pathlib import Path
 import joblib
 import numpy as np
 from fastapi import FastAPI, File, HTTPException, UploadFile
+from fastapi.concurrency import run_in_threadpool
 from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
@@ -122,6 +123,21 @@ def attack(body: AttackIn):
     return resp
 
 
+def score_batch(items, alpha, lang):
+    """One row per text, in the order of the file. Texts are grouped by language and scored together."""
+    groups = {}
+    for i, t in enumerate(items):
+        groups.setdefault(route(t[:MAX_CHARS], lang)[0], []).append(i)
+    rows = [None] * len(items)
+    for used, idx in groups.items():
+        for i, r in zip(idx, det(used).classify_many([items[i][:MAX_CHARS] for i in idx], alpha)):
+            if r:
+                rows[i] = {"id": i + 1, "text": items[i], "language": LANGS[used], "verdict": r["verdict"],
+                           "p_ai": r["p_ai"], "cmi": r["cmi"], "hindi_share": r["hindi_share"],
+                           "warning": " ".join(r["warnings"])}
+    return [r for r in rows if r]
+
+
 @app.post("/api/batch")
 async def batch(file: UploadFile = File(...), alpha: float = 0.1, lang: str = "auto"):
     raw = await file.read()
@@ -144,15 +160,8 @@ async def batch(file: UploadFile = File(...), alpha: float = 0.1, lang: str = "a
     items = [t.strip() for t in items if t and t.strip()][:500]
     if not items:
         raise HTTPException(400, "No text found in the file.")
-    rows = []
-    for i, t in enumerate(items, 1):
-        try:
-            r = run(t[:MAX_CHARS], alpha, lang)
-        except HTTPException:
-            continue
-        rows.append({"id": i, "text": t, "language": r["lang_name"], "verdict": r["verdict"], "p_ai": r["p_ai"],
-                     "cmi": r["codemix"]["cmi"], "hindi_share": r["codemix"]["hindi_share"],
-                     "warning": " ".join(r["warnings"])})
+    # Scoring is CPU work: on the event loop it would freeze every other request until the file is done.
+    rows = await run_in_threadpool(score_batch, items, alpha, lang)
     return {"n": len(rows), "rows": rows,
             "summary": {k: sum(r["verdict"] == k for r in rows) for k in ("AI", "Human", "Uncertain")},
             "languages": {LANGS[l]: sum(r["language"] == LANGS[l] for r in rows) for l in LANGS}}
