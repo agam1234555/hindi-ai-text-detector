@@ -3,3 +3,5 @@ wordfreq
 llama-cpp-python
 torch
 transformers
+pandas
+pyarrow

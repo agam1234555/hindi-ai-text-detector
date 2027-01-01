@@ -68,12 +68,22 @@ def export_tagger(blob, lid):
     return {"coef": blob.add(lid.clf.coef_.ravel(), "<f4"), "bias": float(lid.clf.intercept_[0])}
 
 
+def export_gate(blob):
+    """The supported-language gate (detector/langgate.py), whole: dense IDF and weights over its 65,536 buckets."""
+    f = MODELS / "langgate.joblib"
+    if not f.exists():
+        return None
+    g = joblib.load(f)
+    return {k: {"size": len(m.tf_char.idf_), "idf": blob.add(m.tf_char.idf_, "<f4"), "coef": blob.add(m.clf.coef_.ravel(), "<f4"),
+                "bias": float(m.clf.intercept_[0]), "tau": float(g.tau[k])} for k, m in g.gates.items()}
+
+
 def export_shared(blob, lid):
     """The word tagger's vocabulary is the same in every model. The router uses the Hinglish model's tagger."""
     return {
         "grams": lid.vec.get_feature_names_out().tolist(), "idf": blob.add(lid.vec.idf_, "<f4"),
         "hi": " ".join(w for w, y in lid.lexicon.items() if y), "en": " ".join(w for w, y in lid.lexicon.items() if not y),
-        "router": export_tagger(blob, lid), "langs": LANGS,
+        "router": export_tagger(blob, lid), "langs": LANGS, "gate": export_gate(blob),
         "features": [[k, FEATURE_LABELS[k]] for k in FEATURE_NAMES], "smsOnly": sorted(SMS_ONLY), "short": SHORT,
     }
 

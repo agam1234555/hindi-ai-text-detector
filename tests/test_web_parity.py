@@ -16,11 +16,24 @@ from app.main import app  # noqa: E402
 from detector.attacks import normalise, typos  # noqa: E402
 from detector.router import detect_language  # noqa: E402
 
+
+def test_other_languages_rejected():
+    gate = joblib.load(ROOT / "models" / "langgate.joblib")
+    lid = joblib.load(DIRS["hinglish"] / "detector.joblib").lid
+    for t in ODD[-5:]:
+        assert detect_language(t, lid, gate)[0] == "other", t
+    for t, want in (("yaar kal milte hain, bahut kaam hai", "hinglish"), ("See you tomorrow, I have a lot of work.", "en"),
+                    ("मैं कल दिल्ली जा रहा हूँ।", "hi")):
+        assert detect_language(t, lid, gate)[0] == want, t
+
 DIRS = {"hinglish": ROOT / "models", "hi": ROOT / "models" / "hi", "en": ROOT / "models" / "en"}
 ODD = ["ok", "Kya!!! http://t.co/abc @user_1 RT yaar… 😂 #mast 12,000 rupaye", "यह हिंदी है aur yeh nahi, samjhe?", "The meeting is at five tomorrow evening.",
        "sooooo gooood yr bht mst", "“Haan” bola usne’ — naïve café Ünal\n\nchal thik h. Phir milte hain! Kal?", "a", "x " * 95, "١٢٣ number test kar rahe hai bhai",
        "क्या हुआ? कुछ नहीं। सब ठीक है॥ १२३ और 45, ज़रूर!", "हाँ", "मैंने meeting cancel कर दी। Please बता देना।", "ि अजीब शुरुआत", "फ़िल्म क़रीब-क़रीब ख़त्म… बहुऽऽऽत अच्छी थी",
-       "you're right, don't worry", "12 34 theek !!"]
+       "you're right, don't worry", "12 34 theek !!",
+       # other languages: the gate must reject them the same way in both versions
+       "Bonjour, je voudrais réserver une table pour deux personnes ce soir.", "मी उद्या पुण्याला जाणार आहे आणि तिथे माझ्या मित्राला भेटणार आहे.",
+       "আমি আজ বাজারে যাব এবং মাছ কিনব।", "நான் நாளை சென்னைக்கு போகிறேன்", "Saya akan pergi ke pasar besok pagi bersama ibu."]
 NODE = """
 const fs=require('fs'),dir=process.argv[1],H=require(dir+'/detector.js');
 const load=n=>{const b=fs.readFileSync(dir+'/'+n+'.bin');return [JSON.parse(fs.readFileSync(dir+'/'+n+'.json')),b.buffer.slice(b.byteOffset,b.byteOffset+b.length)]};
@@ -104,9 +117,10 @@ def test_normalise_edit_matches(results):
 def test_router_matches(all_results):
     texts, js = all_results
     lid = joblib.load(DIRS["hinglish"] / "detector.joblib").lid
+    gate = joblib.load(ROOT / "models" / "langgate.joblib")
     for lang in DIRS:
         for text, r in zip(texts[lang], js[lang]):
-            assert same(r["r"], list(detect_language(text, lid))), text
+            assert same(r["r"], list(detect_language(text, lid, gate))), text
 
 
 def test_browser_api_matches_server(site):

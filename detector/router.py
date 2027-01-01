@@ -5,10 +5,17 @@ rule used to build the Hinglish and English datasets)."""
 from .text import clean, is_devanagari, words
 
 LANGS = {"hinglish": "Hinglish", "en": "English", "hi": "Hindi"}
+UNSUPPORTED = "other"
 
 
-def detect_language(text, lid):
+def detect_language(text, lid, gate=None):
+    """gate: an optional detector.langgate.LangGate. When it says the text is in another language,
+    the result is "other" and info["reason"] says why."""
     t = clean(text)
+    if gate is not None:
+        g = gate.check(t)
+        if not g["supported"]:
+            return UNSUPPORTED, {"script": g["script"], "p_supported": g["p_supported"], "reason": g["reason"]}
     deva = is_devanagari(t)
     ws = [w for w in words(t) if w.isascii()]
     tags = lid.tag(ws) if ws else []

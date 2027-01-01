@@ -16,7 +16,7 @@ from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
 from detector.attacks import ATTACK_LABELS, ATTACKS, LANG_ATTACKS
-from detector.router import LANGS, detect_language
+from detector.router import LANGS, UNSUPPORTED, detect_language
 
 ROOT = Path(__file__).resolve().parent.parent
 MODEL_DIR = ROOT / "models"
@@ -26,6 +26,15 @@ app.mount("/static", StaticFiles(directory=ROOT / "app" / "static"), name="stati
 
 _dets = {}
 MAX_CHARS = 5000
+_gate = []
+
+
+def gate():
+    """The supported-language gate (models/langgate.joblib); None if that file is missing."""
+    if not _gate:
+        f = MODEL_DIR / "langgate.joblib"
+        _gate.append(joblib.load(f) if f.exists() else None)
+    return _gate[0]
 
 
 def det(lang="hinglish"):
@@ -42,7 +51,9 @@ def route(text, lang):
     """Return (language used, was it chosen automatically, router evidence)."""
     if lang in LANGS and lang in available():
         return lang, False, None
-    found, ev = detect_language(text, det("hinglish").lid)
+    found, ev = detect_language(text, det("hinglish").lid, gate())
+    if found == UNSUPPORTED:
+        return found, True, ev
     if found not in available():
         found = "hinglish"
     return found, True, ev
@@ -61,6 +72,9 @@ class AttackIn(AnalyzeIn):
 
 def run(text, alpha, lang):
     used, auto, ev = route(text, lang)
+    if used == UNSUPPORTED:
+        return {"unsupported": True, "lang": used, "lang_name": "Not supported", "lang_auto": True, "lang_evidence": ev,
+                "reason": ev["reason"]}
     out = det(used).analyze(text, alpha=alpha)
     if "error" in out:
         raise HTTPException(400, out["error"])
@@ -108,7 +122,9 @@ def attack(body: AttackIn):
     text = body.text.strip()[:MAX_CHARS]
     if not text:
         raise HTTPException(400, "Please enter some text.")
-    used, auto, _ = route(text, body.lang)
+    used, auto, ev = route(text, body.lang)
+    if used == UNSUPPORTED:
+        raise HTTPException(400, ev["reason"] + " Pick a language above to try anyway.")
     edited = ATTACKS[body.attack](text, random.Random(body.seed))
     d = det(used)
     a, b = d.analyze(text, alpha=body.alpha), d.analyze(edited, alpha=body.alpha)
@@ -129,6 +145,9 @@ def score_batch(items, alpha, lang):
     for i, t in enumerate(items):
         groups.setdefault(route(t[:MAX_CHARS], lang)[0], []).append(i)
     rows = [None] * len(items)
+    for i in groups.pop(UNSUPPORTED, []):
+        rows[i] = {"id": i + 1, "text": items[i], "language": "Not supported", "verdict": "Skipped", "p_ai": None,
+                   "cmi": None, "hindi_share": None, "warning": "Not Hinglish, English or Hindi, so it was not scored."}
     for used, idx in groups.items():
         for i, r in zip(idx, det(used).classify_many([items[i][:MAX_CHARS] for i in idx], alpha)):
             if r:
@@ -164,7 +183,8 @@ async def batch(file: UploadFile = File(...), alpha: float = 0.1, lang: str = "a
     rows = await run_in_threadpool(score_batch, items, alpha, lang)
     return {"n": len(rows), "rows": rows,
             "summary": {k: sum(r["verdict"] == k for r in rows) for k in ("AI", "Human", "Uncertain")},
-            "languages": {LANGS[l]: sum(r["language"] == LANGS[l] for r in rows) for l in LANGS}}
+            "languages": {**{LANGS[l]: sum(r["language"] == LANGS[l] for r in rows) for l in LANGS},
+                          "Not supported": sum(r["language"] == "Not supported" for r in rows)}}
 
 
 @app.get("/api/metrics")

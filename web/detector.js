@@ -42,6 +42,14 @@
     return letters.length ? letters.filter(isDevanagari).length / letters.length : 0;
   }
 
+  // Same list as SCRIPTS in detector/langgate.py
+  const SCRIPTS = [["Latin", "Latin"], ["Devanagari", "Devanagari"], ["Bengali", "Bengali"], ["Tamil", "Tamil"], ["Telugu", "Telugu"],
+    ["Kannada", "Kannada"], ["Malayalam", "Malayalam"], ["Gujarati", "Gujarati"], ["Gurmukhi", "Gurmukhi"], ["Oriya", "Odia"],
+    ["Arabic", "Arabic"], ["Cyrillic", "Cyrillic"], ["Greek", "Greek"], ["Han", "Chinese"], ["Hiragana", "Japanese"],
+    ["Katakana", "Japanese"], ["Hangul", "Korean"], ["Thai", "Thai"], ["Hebrew", "Hebrew"], ["Sinhala", "Sinhala"],
+    ["Tibetan", "Tibetan"], ["Georgian", "Georgian"], ["Armenian", "Armenian"], ["Ethiopic", "Ethiopic"]].map(([k, v]) => [new RegExp(`\\p{Script=${k}}`, "u"), v]);
+  const scriptOf = (c) => { for (const [re, v] of SCRIPTS) if (re.test(c)) return v; return "Other"; };
+
   /* ---------- hashed n-grams (scikit-learn's HashingVectorizer + TfidfTransformer) ---------- */
   const enc = new TextEncoder();
   function murmur3(str) { // MurmurHash3 x86 32-bit, seed 0, signed result
@@ -118,7 +126,30 @@
       };
     };
     const tag = tagger(arr(Float32Array, data.router.coef), data.router.bias);
+    const gate = data.gate && Object.fromEntries(Object.entries(data.gate).map(([k, g]) => {
+      const idf = arr(Float32Array, g.idf), coef = arr(Float32Array, g.coef);
+      return [k, { ...g, p: (t) => sigmoid(score(count(charGrams(t, 2, 5).map((x) => Math.abs(murmur3(x)) % g.size)), (i) => [idf[i], coef[i]], 0) + g.bias) }];
+    }));
+    function checkGate(t) { // detector/langgate.py
+      const letters = t.match(/\p{L}/gu) || [];
+      if (!letters.length) return { supported: true };
+      const cnt = new Map();
+      for (const c of letters) { const sc = scriptOf(c); cnt.set(sc, (cnt.get(sc) || 0) + 1); }
+      let top = null; for (const [k, v] of cnt) if (top === null || v > cnt.get(top)) top = k;
+      const share = (k) => (cnt.get(k) || 0) / letters.length;
+      if (!gate[top] || share("Latin") + share("Devanagari") < 0.5)
+        return { supported: false, script: top, p_supported: 0, reason: `This text is written in ${top} script. HinglishGuard supports Hinglish, English and Hindi only.` };
+      const p = gate[top].p(t);
+      if (p >= gate[top].tau) return { supported: true };
+      const other = top === "Devanagari" ? "another language written in Devanagari (for example Marathi, Nepali or Sanskrit)"
+        : "a language other than English or Hinglish (for example French, Spanish or Indonesian)";
+      return { supported: false, script: top, p_supported: round(p, 3), reason: `This looks like ${other}. HinglishGuard supports Hinglish, English and Hindi only.` };
+    }
     function detectLanguage(text) { // detector/router.py
+      if (gate) {
+        const g = checkGate(clean(text));
+        if (!g.supported) return ["other", { script: g.script, p_supported: g.p_supported, reason: g.reason }];
+      }
       const t = clean(text), deva = devanagariShare(t), ws = words(t).filter((w) => /^[\x00-\x7F]+$/.test(w));
       const hindi = ws.length ? ws.filter((w) => tag(w) === "hi").length / ws.length : 0;
       return [deva >= 0.5 ? "hi" : hindi >= 0.3 ? "hinglish" : "en", { devanagari_share: round(deva, 3), roman_hindi_share: round(hindi, 3) }];

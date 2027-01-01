@@ -2,7 +2,7 @@
 const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 const esc = s => String(s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
-const pct = (x, d = 0) => (100 * x).toFixed(d) + "%";
+const pct = (x, d = 0) => x == null ? "–" : (100 * x).toFixed(d) + "%";
 const ALPHAS = [[0.05, "Strict (≤5% errors)"], [0.075, "Careful (≤7.5% errors)"], [0.1, "Balanced (≤10% errors)"], [0.15, "Relaxed (≤15% errors)"]];
 const curAlpha = () => ALPHAS[$("#alpha").value][0];
 let last = null, view = "label", examples = null, metrics = {}, batchRows = null;
@@ -44,7 +44,7 @@ $("#theme").onclick = () => { const t = document.documentElement.dataset.theme =
 const input = $("#input");
 input.addEventListener("input", () => { const n = input.value.trim().split(/\s+/).filter(Boolean).length; $("#count").textContent = n + (n === 1 ? " word" : " words"); });
 $("#alpha").addEventListener("input", e => { $("#alpha-label").textContent = ALPHAS[e.target.value][1]; if (last) analyze(); });
-$("#clear").onclick = () => { input.value = ""; input.dispatchEvent(new Event("input")); $("#result").hidden = true; $("#empty").hidden = false; $("#detail").hidden = true; last = null; };
+$("#clear").onclick = () => { input.value = ""; input.dispatchEvent(new Event("input")); $("#result").hidden = true; $("#empty").innerHTML = EMPTY_HTML; $("#empty").hidden = false; $("#detail").hidden = true; last = null; };
 $("#go").onclick = () => analyze();
 input.addEventListener("keydown", e => { if ((e.ctrlKey || e.metaKey) && e.key === "Enter") analyze(); });
 
@@ -77,8 +77,14 @@ async function analyze() {
   finally { busy(btn, false); }
 }
 
+const EMPTY_HTML = $("#empty").innerHTML;
 function render(r) {
-  $("#empty").hidden = true; $("#result").hidden = false; $("#detail").hidden = false;
+  if (r.unsupported) { // another language: no detector fits it, so say so instead of guessing
+    $("#result").hidden = true; $("#detail").hidden = true; $("#empty").hidden = false;
+    $("#empty").innerHTML = `<div class="warn">⚠ ${esc(r.reason)}</div><p class="muted small">Detected script: ${esc(r.lang_evidence.script || "unknown")}. If this is wrong, pick Hinglish, Hindi or English above instead of Auto.</p>`;
+    return;
+  }
+  $("#empty").innerHTML = EMPTY_HTML; $("#empty").hidden = true; $("#result").hidden = false; $("#detail").hidden = false;
   const p = r.p_ai;
   $("#g-num").textContent = pct(p);
   const arc = $("#g-arc"); arc.style.strokeDashoffset = 157 * (1 - p);

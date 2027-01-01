@@ -21,10 +21,12 @@
     const s = await shared();
     if (LANGS.includes(picked)) return { lang: picked, lang_name: s.langs[picked], lang_auto: false, lang_evidence: null };
     const [lang, evidence] = s.detectLanguage(text);
-    return { lang, lang_name: s.langs[lang], lang_auto: true, lang_evidence: evidence };
+    return { lang, lang_name: lang === "other" ? "Not supported" : s.langs[lang], lang_auto: true, lang_evidence: evidence };
   }
   async function analyze(text, alpha, picked) {
-    const info = await route(text, picked), t = text.slice(0, MAX_CHARS), d = await detector(info.lang), t0 = performance.now();
+    const info0 = await route(text, picked);
+    if (info0.lang === "other") return { unsupported: true, ...info0, reason: info0.lang_evidence.reason };
+    const info = info0, t = text.slice(0, MAX_CHARS), d = await detector(info.lang), t0 = performance.now();
     const out = d.analyze(t, alpha);
     return { ...out, ...info, truncated: text.length > MAX_CHARS, ms: Math.round(10 * (performance.now() - t0)) / 10 };
   }
@@ -62,6 +64,7 @@
     "/api/attack": async (_, body) => {
       const { text, attack = "humanise", seed = 0, alpha = 0.1, lang: picked } = JSON.parse(body);
       const t = input(text).slice(0, MAX_CHARS), info = await route(t, picked);
+      if (info.lang === "other") throw new Error(info.lang_evidence.reason + " Pick a language above to try anyway.");
       return { ...(await detector(info.lang)).attack(t, attack, seed, alpha), lang: info.lang, lang_name: info.lang_name, lang_auto: info.lang_auto };
     },
     "/api/batch": async (url, form) => {
@@ -71,11 +74,17 @@
       if (!items.length) throw new Error("No text found in the file.");
       const s = await shared(), rows = [], summary = { AI: 0, Human: 0, Uncertain: 0 }, languages = {};
       for (const l of LANGS) languages[s.langs[l]] = 0;
+      languages["Not supported"] = 0;
       for (const [i, text] of items.entries()) {
         if (i % 25 === 0) await new Promise((r) => setTimeout(r)); // keep the page responsive
         const t = text.slice(0, MAX_CHARS);
         if (!HinglishGuard.clean(t)) continue; // nothing left after cleaning
         const r = await analyze(t, alpha, picked);
+        if (r.unsupported) {
+          languages["Not supported"]++;
+          rows.push({ id: i + 1, text, language: "Not supported", verdict: "Skipped", p_ai: null, cmi: null, hindi_share: null, warning: "Not Hinglish, English or Hindi, so it was not scored." });
+          continue;
+        }
         summary[r.verdict]++; languages[r.lang_name]++;
         rows.push({ id: i + 1, text, language: r.lang_name, verdict: r.verdict, p_ai: r.p_ai, cmi: r.codemix.cmi, hindi_share: r.codemix.hindi_share, warning: r.warnings.join(" ") });
       }

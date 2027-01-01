@@ -1,0 +1,16 @@
+{
+ "Latin": {
+  "n_train": 125640,
+  "n_val": 15883,
+  "tau": 0.22165619821574184,
+  "val_false_reject": 0.010710808179162609,
+  "val_other_caught": 0.9728056004308023
+ },
+ "Devanagari": {
+  "n_train": 10402,
+  "n_val": 1765,
+  "tau": 0.3038365601501792,
+  "val_false_reject": 0.01016260162601626,
+  "val_other_caught": 0.9756722151088348
+ }
+}
