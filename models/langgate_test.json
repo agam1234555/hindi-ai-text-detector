@@ -9,11 +9,11 @@
     }
    },
    "after": {
-    "correct": 0.905,
+    "correct": 0.935,
     "counts": {
-     "hi": 181,
-     "other": 16,
-     "en": 3
+     "hi": 187,
+     "other": 9,
+     "en": 4
     }
    }
   },
@@ -26,11 +26,11 @@
     }
    },
    "after": {
-    "correct": 0.925,
+    "correct": 0.97,
     "counts": {
-     "en": 185,
-     "hinglish": 3,
-     "other": 12
+     "en": 194,
+     "hinglish": 4,
+     "other": 2
     }
    }
   },
@@ -44,10 +44,11 @@
     }
    },
    "after": {
-    "correct": 0.98,
+    "correct": 0.965,
     "counts": {
-     "other": 196,
-     "en": 4
+     "other": 193,
+     "en": 5,
+     "hi": 2
     }
    }
   },
@@ -60,10 +61,10 @@
     }
    },
    "after": {
-    "correct": 0.995,
+    "correct": 0.98,
     "counts": {
-     "other": 199,
-     "hi": 1
+     "other": 196,
+     "hi": 4
     }
    }
   },
@@ -77,9 +78,10 @@
     }
    },
    "after": {
-    "correct": 1.0,
+    "correct": 0.995,
     "counts": {
-     "other": 200
+     "other": 199,
+     "en": 1
     }
    }
   },
@@ -92,11 +94,11 @@
     }
    },
    "after": {
-    "correct": 0.765,
+    "correct": 0.67,
     "counts": {
-     "other": 153,
-     "hi": 41,
-     "en": 6
+     "other": 134,
+     "hi": 59,
+     "en": 7
     }
    }
   },
@@ -110,10 +112,10 @@
     }
    },
    "after": {
-    "correct": 0.95,
+    "correct": 0.925,
     "counts": {
-     "other": 190,
-     "hi": 5,
+     "other": 185,
+     "hi": 10,
      "en": 5
     }
    }
@@ -143,10 +145,11 @@
     }
    },
    "after": {
-    "correct": 0.95,
+    "correct": 0.92,
     "counts": {
-     "other": 190,
-     "en": 10
+     "other": 184,
+     "en": 15,
+     "hinglish": 1
     }
    }
   },
@@ -174,10 +177,10 @@
     }
    },
    "after": {
-    "correct": 0.93,
+    "correct": 0.925,
     "counts": {
-     "other": 186,
-     "en": 13,
+     "other": 185,
+     "en": 14,
      "hinglish": 1
     }
    }
@@ -207,10 +210,10 @@
     }
    },
    "after": {
-    "correct": 0.995,
+    "correct": 0.99,
     "counts": {
-     "other": 199,
-     "en": 1
+     "other": 198,
+     "en": 2
     }
    }
   },
@@ -223,10 +226,10 @@
     }
    },
    "after": {
-    "correct": 0.965,
+    "correct": 0.945,
     "counts": {
-     "other": 193,
-     "en": 7
+     "other": 189,
+     "en": 11
     }
    }
   },
@@ -255,10 +258,10 @@
     }
    },
    "after": {
-    "correct": 0.975,
+    "correct": 0.97,
     "counts": {
-     "other": 195,
-     "en": 5
+     "other": 194,
+     "en": 6
     }
    }
   },
@@ -271,10 +274,10 @@
     }
    },
    "after": {
-    "correct": 0.985,
+    "correct": 0.975,
     "counts": {
-     "other": 197,
-     "en": 3
+     "other": 195,
+     "en": 5
     }
    }
   },
@@ -287,9 +290,10 @@
     }
    },
    "after": {
-    "correct": 0.995,
+    "correct": 0.99,
     "counts": {
-     "other": 199,
+     "other": 198,
+     "hinglish": 1,
      "en": 1
     }
    }
@@ -303,10 +307,10 @@
     }
    },
    "after": {
-    "correct": 0.975,
+    "correct": 0.965,
     "counts": {
-     "other": 195,
-     "en": 4,
+     "other": 193,
+     "en": 6,
      "hinglish": 1
     }
    }
@@ -320,10 +324,11 @@
     }
    },
    "after": {
-    "correct": 0.995,
+    "correct": 0.985,
     "counts": {
-     "other": 199,
-     "en": 1
+     "other": 197,
+     "hinglish": 1,
+     "en": 2
     }
    }
   },
@@ -336,10 +341,11 @@
     }
    },
    "after": {
-    "correct": 0.99,
+    "correct": 0.97,
     "counts": {
-     "other": 198,
-     "en": 2
+     "other": 194,
+     "hinglish": 3,
+     "en": 3
     }
    }
   },
@@ -352,10 +358,10 @@
     }
    },
    "after": {
-    "correct": 0.975,
+    "correct": 0.95,
     "counts": {
-     "other": 195,
-     "en": 5
+     "other": 190,
+     "en": 10
     }
    }
   },
@@ -368,10 +374,11 @@
     }
    },
    "after": {
-    "correct": 0.975,
+    "correct": 0.955,
     "counts": {
-     "other": 195,
-     "en": 5
+     "other": 191,
+     "en": 6,
+     "hinglish": 3
     }
    }
   },
@@ -384,9 +391,10 @@
     }
    },
    "after": {
-    "correct": 1.0,
+    "correct": 0.995,
     "counts": {
-     "other": 200
+     "other": 199,
+     "hinglish": 1
     }
    }
   },
@@ -399,10 +407,11 @@
     }
    },
    "after": {
-    "correct": 0.99,
+    "correct": 0.97,
     "counts": {
-     "other": 198,
-     "hinglish": 2
+     "other": 194,
+     "hinglish": 4,
+     "en": 2
     }
    }
   },
@@ -415,10 +424,10 @@
     }
    },
    "after": {
-    "correct": 0.95,
+    "correct": 0.935,
     "counts": {
-     "other": 190,
-     "en": 8,
+     "other": 187,
+     "en": 11,
      "hinglish": 2
     }
    }
@@ -432,10 +441,10 @@
     }
    },
    "after": {
-    "correct": 0.955,
+    "correct": 0.95,
     "counts": {
-     "other": 191,
-     "hinglish": 6,
+     "other": 190,
+     "hinglish": 7,
      "en": 3
     }
    }
@@ -449,8 +458,8 @@
     "n": 589
    },
    "after": {
-    "correct": 0.9966044142614601,
-    "rejected": 0.003395585738539898,
+    "correct": 1.0,
+    "rejected": 0.0,
     "n": 589
    }
   },
@@ -480,5 +489,5 @@
   }
  },
  "other_caught_before": 0.0,
- "other_caught_after": 0.9702
+ "other_caught_after": 0.9556
 }

@@ -27,6 +27,7 @@ BITS = 16  # 65,536 buckets: small enough to ship whole to the browser demo (abo
 W, S = Path(sys.argv[1]), Path(sys.argv[2])
 rng = random.Random(0)
 labels = {int(a): b for a, b in (l.split(" ", 1) for l in (W / "labels.txt").read_text().split("\n") if l)}
+POS_BOOST = int(__import__("os").environ.get("POS_BOOST", "8"))
 SKIP = {"hif"}  # Fiji Hindi is Hindi in Roman letters: neither clearly "other" nor one of our sets
 
 
@@ -60,7 +61,8 @@ def build(script, wdf, our_splits, k):
     keep_lang, our = POS[script]
     X, y = [], []
     for t, lang in zip(wdf.sentence[wdf.script == script], wdf.lang[wdf.script == script]):
-        for s in snippets(t, k):
+        # the supported language gets more snippets per paragraph: one language against ~100 others
+        for s in snippets(t, k * POS_BOOST if lang == keep_lang else k):
             X.append(s); y.append(int(lang == keep_lang))
     for l in our:
         for sp in our_splits:
